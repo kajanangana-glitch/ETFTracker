@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:57+00:00",
+ "generated_at": "2026-12-29T20:16+00:00",
  "groups": [
   "Countries",
   "Regions",
@@ -11,25 +11,21 @@
    "ticker": "EWJ",
    "name": "Japan",
    "group": "Countries",
-   "price": 89.5,
-   "chg_1d": -0.41,
-   "chg_1w": 0.98,
-   "chg_1m": 3.0,
-   "chg_3m": -7.19,
-   "chg_ytd": 11.09,
-   "chg_6m": -3.59,
-   "chg_1y": 11.54,
-   "sma50": 90.14,
-   "sma200": 91.47,
-   "rsi14": 52.1,
-   "off_52w_high": -9.52,
+   "price": 89.64,
+   "chg_1d": 0.16,
+   "chg_1w": 0.22,
+   "chg_1m": 1.05,
+   "chg_3m": -6.74,
+   "chg_ytd": 11.27,
+   "chg_6m": -3.5,
+   "chg_1y": 11.76,
+   "sma50": 90.05,
+   "sma200": 91.51,
+   "rsi14": 52.7,
+   "off_52w_high": -9.38,
    "trend": "Downtrend",
-   "momentum": -2.1,
+   "momentum": -2.85,
    "history": [
-    [
-     "2026-06-30",
-     92.89
-    ],
     [
      "2026-07-01",
      92.67
@@ -529,6 +525,10 @@
     [
      "2026-12-28",
      89.5
+    ],
+    [
+     "2026-12-29",
+     89.64
     ]
    ],
    "signal": "Neutral",
@@ -551,7 +551,7 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -1.99,
+   "sma50_slope": -1.83,
    "rsi_low_3m": 25.5,
    "news": [
     {
@@ -582,7 +582,7 @@
      "title": "SPY, QQQ, DIA Post Gains In 2026 Despite Lagging Most Asian Peers: This Market Is The Best Performer This Year",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG83M1JKOFY0eVFjdG1odmFRS1dvOWEzcnhYUjNGSVI3V3JUMmhGeXMzZmg3VlVCWUdfSFdwWHUwakRNZjlaMkVYN2RrM1VQeEp2Y245MDczc3FONnZhekhqRXZuRUJrazlYSHRIS2NVa1dzWTNyYXJMWE9KZlFaS2FtTS0xc29CbWtmYXJjVXdvSXZENkdjTEZ5dDFVSHNEMmtvb25BYUpobDl0QnppNWtmZ3RpdGllTEF1anA3M1Yyb1ZCSUhDOTR2SHc3RFF3UlZxb2JR?oc=5",
      "source": "Stocktwits",
-     "published": "2026-12-28T07:11:00+00:00",
+     "published": "2026-12-28T15:15:44+00:00",
      "tone": 1,
      "political": false
     },
@@ -603,19 +603,19 @@
      "political": false
     },
     {
+     "title": "Invest Like Billionaires With These 4 Developed Market ETFs",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTRFRkluSlVPQUl5SlEzZmJYWHZCMkpuVTJwU2wxX2dVRmJYSlNOOHZ0U0RocGFSLTRzeVFubmNLSzZYYWE3RmdvSEVkcDZYOVJDRkZwS0wxVnVrTkgwd3J6dnFObFh2di0xZzlhNXdjN3F6bHRnbFpOdU1MRFpzeHRTTFNMeWM5V0drNlRPRDBaTnZCemlRTExFR3VTSFU0Y2RTai0tVmhqZXdxMjVoWms3TlRpdw?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-29T12:06:00+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
      "title": "Wall Street Eyes Santa Rally As Taiwan Stocks Lag Behind South Korea, Japan And China",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcE53Y3RqeVpVT1VtaVQweGdrTzBRQ3IzbFVKdUhyNTFMMVNoa3ZqMnNFM3Jzbkwzakc5Q0QwcUJLNjJ0SFNGMW9zOEktYmt5MGpDNk92Sl9oOVk1QUxJU3VOSFpQWExjOG5oUFBwM3kxYWpoMGVkcG9UUklsV2YwcjdxSTFFbzRtcUZwRDBySHJtUjY5NDhhM3JEN3I1bkdhejRTVlM2a3UzY0ZfNTF2V1FfcEx0QW5rT0xJYXROWlh2TjVBUzhYRTU4ZDRRYUJNenBNSVFJNGRyQXZS?oc=5",
      "source": "TradingView",
      "published": "2026-12-24T07:16:10+00:00",
      "tone": 1,
-     "political": false
-    },
-    {
-     "title": "Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUThEVGx6amVhWjUtYVNFN0RzQ2J2ejlIaUx6eWNWZnZpSjVzWmMxa2VUdjJkblhWREJDc1pNZjRVQUJiZHFFTzNTclY0SUtmTlFGNVl3Wl9MS1BXb3JmQ3pwUFZtVDNDaEs4MzJqcHNkdHVieUtWR3VEQnFqYjhJX09ET2FxWlhVemJBekdDQkJTZkVsSWpuMnd1MFNVbnVQazFpY2YyVm1BSkN2bm1NUl92NnUzeVMweTNHMEZiOGhpdEVFY0Z4MXRJTmdOSDg?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-23T06:42:38+00:00",
-     "tone": 0,
      "political": false
     }
    ],
@@ -626,25 +626,21 @@
    "ticker": "MCHI",
    "name": "China",
    "group": "Countries",
-   "price": 46.89,
-   "chg_1d": -1.49,
-   "chg_1w": 1.03,
-   "chg_1m": 2.34,
-   "chg_3m": -9.56,
-   "chg_ytd": -23.15,
-   "chg_6m": -6.45,
-   "chg_1y": -21.09,
-   "sma50": 47.85,
-   "sma200": 52.47,
-   "rsi14": 48.4,
-   "off_52w_high": -25.57,
+   "price": 46.62,
+   "chg_1d": -0.59,
+   "chg_1w": -0.31,
+   "chg_1m": -1.57,
+   "chg_3m": -9.33,
+   "chg_ytd": -23.6,
+   "chg_6m": -7.43,
+   "chg_1y": -22.39,
+   "sma50": 47.77,
+   "sma200": 52.42,
+   "rsi14": 46.0,
+   "off_52w_high": -26.0,
    "trend": "Downtrend",
-   "momentum": -3.61,
+   "momentum": -5.45,
    "history": [
-    [
-     "2026-06-30",
-     50.36
-    ],
     [
      "2026-07-01",
      50.85
@@ -1144,9 +1140,13 @@
     [
      "2026-12-28",
      46.89
+    ],
+    [
+     "2026-12-29",
+     46.62
     ]
    ],
-   "signal": "Turnaround",
+   "signal": "Falling",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -1158,15 +1158,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -1.88,
+   "recovery_score": 1,
+   "sma50_slope": -1.86,
    "rsi_low_3m": 23.2,
    "news": [
     {
@@ -1201,25 +1201,21 @@
    "ticker": "INDA",
    "name": "India",
    "group": "Countries",
-   "price": 51.74,
-   "chg_1d": -0.39,
-   "chg_1w": -2.23,
-   "chg_1m": -2.74,
-   "chg_3m": 9.87,
-   "chg_ytd": -5.17,
-   "chg_6m": 5.21,
-   "chg_1y": -4.2,
-   "sma50": 51.02,
-   "sma200": 49.19,
-   "rsi14": 44.2,
-   "off_52w_high": -5.17,
+   "price": 51.53,
+   "chg_1d": -0.42,
+   "chg_1w": -2.12,
+   "chg_1m": -2.36,
+   "chg_3m": 9.77,
+   "chg_ytd": -5.56,
+   "chg_6m": 4.32,
+   "chg_1y": -4.3,
+   "sma50": 51.1,
+   "sma200": 49.21,
+   "rsi14": 42.0,
+   "off_52w_high": -5.56,
    "trend": "Uptrend",
-   "momentum": 3.56,
+   "momentum": 3.71,
    "history": [
-    [
-     "2026-06-30",
-     49.39
-    ],
     [
      "2026-07-01",
      49.21
@@ -1719,6 +1715,10 @@
     [
      "2026-12-28",
      51.74
+    ],
+    [
+     "2026-12-29",
+     51.53
     ]
    ],
    "signal": "Turnaround",
@@ -1741,7 +1741,7 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": 2.41,
+   "sma50_slope": 2.29,
    "rsi_low_3m": 26.8,
    "news": [
     {
@@ -1768,25 +1768,21 @@
    "ticker": "EWG",
    "name": "Germany",
    "group": "Countries",
-   "price": 40.92,
-   "chg_1d": -0.78,
-   "chg_1w": 3.96,
-   "chg_1m": 2.1,
-   "chg_3m": -2.87,
-   "chg_ytd": -1.92,
-   "chg_6m": -0.02,
-   "chg_1y": -1.95,
-   "sma50": 41.02,
-   "sma200": 41.53,
-   "rsi14": 55.2,
-   "off_52w_high": -8.23,
+   "price": 40.74,
+   "chg_1d": -0.45,
+   "chg_1w": 1.94,
+   "chg_1m": 0.53,
+   "chg_3m": -2.78,
+   "chg_ytd": -2.37,
+   "chg_6m": -1.53,
+   "chg_1y": -2.57,
+   "sma50": 41.01,
+   "sma200": 41.54,
+   "rsi14": 53.2,
+   "off_52w_high": -8.65,
    "trend": "Downtrend",
-   "momentum": -0.39,
+   "momentum": -1.12,
    "history": [
-    [
-     "2026-06-30",
-     41.37
-    ],
     [
      "2026-07-01",
      41.21
@@ -2286,6 +2282,10 @@
     [
      "2026-12-28",
      40.92
+    ],
+    [
+     "2026-12-29",
+     40.74
     ]
    ],
    "signal": "Turnaround",
@@ -2308,44 +2308,31 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -0.62,
+   "sma50_slope": -0.56,
    "rsi_low_3m": 29.3,
-   "news": [
-    {
-     "title": "Germany (EWG): Why DAX Holds While EWG Breaks for AMEX:EWG by QuantEyeLabs",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRE5RSEhVOWRJMGtPYXZfS25nY3RtQWJRM2xpMmZwUUcycjgySGVoRVdFT2hwQm1KU0dIcENwQmNBemdyYTRCdm5UY0lISjhBM3ByOEgwYzM5b0tiVjJMSk5MVi1nc0JZaDdGTnlaU3hFN1M3cHpyQjRVY3JuZ0RJaFpkRG1rMU5KUzJQX3VDU0F1OWls?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-19T17:42:07+00:00",
-     "tone": 0,
-     "political": false
-    }
-   ],
-   "news_tone": 0.0,
+   "news": [],
+   "news_tone": 0,
    "ex_dividend": null
   },
   {
    "ticker": "EWU",
    "name": "United Kingdom",
    "group": "Countries",
-   "price": 46.49,
-   "chg_1d": -0.09,
-   "chg_1w": 3.54,
-   "chg_1m": 1.98,
-   "chg_3m": -0.5,
-   "chg_ytd": 7.3,
-   "chg_6m": 1.91,
-   "chg_1y": 8.23,
-   "sma50": 46.46,
-   "sma200": 46.24,
-   "rsi14": 54.5,
-   "off_52w_high": -4.77,
-   "trend": "Uptrend",
-   "momentum": 0.74,
+   "price": 46.15,
+   "chg_1d": -0.74,
+   "chg_1w": 1.82,
+   "chg_1m": -0.33,
+   "chg_3m": -0.35,
+   "chg_ytd": 6.51,
+   "chg_6m": 1.18,
+   "chg_1y": 7.04,
+   "sma50": 46.43,
+   "sma200": 46.25,
+   "rsi14": 51.1,
+   "off_52w_high": -5.48,
+   "trend": "Mixed",
+   "momentum": -0.34,
    "history": [
-    [
-     "2026-06-30",
-     45.61
-    ],
     [
      "2026-07-01",
      45.41
@@ -2845,13 +2832,17 @@
     [
      "2026-12-28",
      46.49
+    ],
+    [
+     "2026-12-29",
+     46.15
     ]
    ],
    "signal": "Neutral",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": true
+     "ok": false
     },
     {
      "label": "50-day average turning up",
@@ -2859,15 +2850,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 3,
-   "sma50_slope": -0.26,
+   "recovery_score": 1,
+   "sma50_slope": -0.31,
    "rsi_low_3m": 29.2,
    "news": [],
    "news_tone": 0,
@@ -2877,25 +2868,21 @@
    "ticker": "EWZ",
    "name": "Brazil",
    "group": "Countries",
-   "price": 30.12,
-   "chg_1d": -0.66,
-   "chg_1w": 1.48,
-   "chg_1m": 3.22,
-   "chg_3m": -14.03,
-   "chg_ytd": -2.4,
-   "chg_6m": -9.9,
-   "chg_1y": -0.05,
-   "sma50": 31.63,
-   "sma200": 34.7,
-   "rsi14": 48.4,
-   "off_52w_high": -28.5,
+   "price": 30.3,
+   "chg_1d": 0.6,
+   "chg_1w": 0.56,
+   "chg_1m": -5.44,
+   "chg_3m": -14.13,
+   "chg_ytd": -1.82,
+   "chg_6m": -9.23,
+   "chg_1y": -0.02,
+   "sma50": 31.42,
+   "sma200": 34.68,
+   "rsi14": 50.0,
+   "off_52w_high": -28.07,
    "trend": "Downtrend",
-   "momentum": -5.4,
+   "momentum": -9.79,
    "history": [
-    [
-     "2026-06-30",
-     33.38
-    ],
     [
      "2026-07-01",
      33.07
@@ -3395,9 +3382,13 @@
     [
      "2026-12-28",
      30.12
+    ],
+    [
+     "2026-12-29",
+     30.3
     ]
    ],
-   "signal": "Turnaround",
+   "signal": "Falling",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -3409,15 +3400,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -6.68,
+   "recovery_score": 1,
+   "sma50_slope": -6.83,
    "rsi_low_3m": 23.8,
    "news": [
     {
@@ -3436,25 +3427,21 @@
    "ticker": "EWY",
    "name": "South Korea",
    "group": "Countries",
-   "price": 124.96,
-   "chg_1d": -1.37,
-   "chg_1w": -0.33,
-   "chg_1m": 9.33,
-   "chg_3m": -23.06,
-   "chg_ytd": 38.18,
-   "chg_6m": -28.48,
-   "chg_1y": 49.31,
-   "sma50": 128.07,
-   "sma200": 146.18,
-   "rsi14": 47.8,
-   "off_52w_high": -35.56,
+   "price": 125.08,
+   "chg_1d": 0.1,
+   "chg_1w": -1.83,
+   "chg_1m": 4.06,
+   "chg_3m": -24.43,
+   "chg_ytd": 38.31,
+   "chg_6m": -29.97,
+   "chg_1y": 47.52,
+   "sma50": 127.91,
+   "sma200": 146.26,
+   "rsi14": 47.9,
+   "off_52w_high": -35.5,
    "trend": "Downtrend",
-   "momentum": -6.86,
+   "momentum": -10.19,
    "history": [
-    [
-     "2026-06-30",
-     178.62
-    ],
     [
      "2026-07-01",
      164.11
@@ -3954,6 +3941,10 @@
     [
      "2026-12-28",
      124.96
+    ],
+    [
+     "2026-12-29",
+     125.08
     ]
    ],
    "signal": "Turnaround",
@@ -3976,7 +3967,7 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -4.55,
+   "sma50_slope": -4.01,
    "rsi_low_3m": 28.2,
    "news": [
     {
@@ -3991,7 +3982,7 @@
      "title": "KORU: Why South Korea Stocks Could Stabilize In 2027 (Rating Upgrade) (NYSEARCA:KORU)",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ29EMXJZMS1YMm5neEhVZU5iZnYwSElsLUFNSTRXbEMzMlQ2MXh5UC1LMFo5VnpZOU1UXzUweGhac2d2RFVqTmJSNUkxTks5cEtackdRblB0UU5yTGtZMU1DLUtnTkhwQ3l2eE56bW9wTk1ZZkljcTV1MFJ0eUc3MjRoZ2gxSktieC1EcW9NR3pUSFB6ZjJiZkVRRDc0dlh5elE?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-21T20:23:41+00:00",
+     "published": "2026-12-21T08:00:00+00:00",
      "tone": 1,
      "political": false
     },
@@ -4011,25 +4002,21 @@
    "ticker": "EWT",
    "name": "Taiwan",
    "group": "Countries",
-   "price": 75.88,
-   "chg_1d": 0.57,
-   "chg_1w": -3.44,
-   "chg_1m": 0.16,
-   "chg_3m": -26.76,
-   "chg_ytd": 29.09,
-   "chg_6m": -20.96,
-   "chg_1y": 33.72,
-   "sma50": 83.76,
-   "sma200": 87.76,
-   "rsi14": 45.0,
-   "off_52w_high": -29.14,
+   "price": 76.5,
+   "chg_1d": 0.82,
+   "chg_1w": -3.34,
+   "chg_1m": -2.76,
+   "chg_3m": -26.13,
+   "chg_ytd": 30.15,
+   "chg_6m": -22.39,
+   "chg_1y": 33.76,
+   "sma50": 83.37,
+   "sma200": 87.83,
+   "rsi14": 46.1,
+   "off_52w_high": -28.56,
    "trend": "Downtrend",
-   "momentum": -13.3,
+   "momentum": -14.45,
    "history": [
-    [
-     "2026-06-30",
-     98.56
-    ],
     [
      "2026-07-01",
      95.91
@@ -4529,6 +4516,10 @@
     [
      "2026-12-28",
      75.88
+    ],
+    [
+     "2026-12-29",
+     76.5
     ]
    ],
    "signal": "Falling",
@@ -4543,15 +4534,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
-     "ok": false
+     "ok": true
     }
    ],
    "recovery_score": 1,
-   "sma50_slope": -6.23,
+   "sma50_slope": -5.99,
    "rsi_low_3m": 19.8,
    "news": [
     {
@@ -4571,6 +4562,14 @@
      "political": false
     },
     {
+     "title": "SPY, QQQ, DIA Post Gains In 2026 Despite Lagging Most Asian Peers: This Market Is The Best Performer This Year",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG83M1JKOFY0eVFjdG1odmFRS1dvOWEzcnhYUjNGSVI3V3JUMmhGeXMzZmg3VlVCWUdfSFdwWHUwakRNZjlaMkVYN2RrM1VQeEp2Y245MDczc3FONnZhekhqRXZuRUJrazlYSHRIS2NVa1dzWTNyYXJMWE9KZlFaS2FtTS0xc29CbWtmYXJjVXdvSXZENkdjTEZ5dDFVSHNEMmtvb25BYUpobDl0QnppNWtmZ3RpdGllTEF1anA3M1Yyb1ZCSUhDOTR2SHc3RFF3UlZxb2JR?oc=5",
+     "source": "Stocktwits",
+     "published": "2026-12-28T15:15:44+00:00",
+     "tone": 1,
+     "political": false
+    },
+    {
      "title": "CEMB - iShares, Inc. | News",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa3lPSm5UM0EybHkxY0ZxSG5zeERrc1Z2UlRuWGo4SloydXRFVGUyNVNsSXRjTU55V09FVVVQRV9UMkppbG80UGNVTjNwNHFPUHVwOEZMRXBfSjhlQjF0LWFSZkFvTlBkbVhwUU13ZlBWd3BDZlZtM0l4RkdjWUxWd0Y1N0xQVnM4cXRSY04wS3Q3OXlsS1RUQWpEek5EdG9odDVUVV9qbkJRNWV2Unc1bVA3MFpfVFE?oc=5",
      "source": "OTC Markets",
@@ -4579,11 +4578,11 @@
      "political": false
     },
     {
-     "title": "SPY, QQQ, DIA Post Gains In 2026 Despite Lagging Most Asian Peers: This Market Is The Best Performer This Year",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG83M1JKOFY0eVFjdG1odmFRS1dvOWEzcnhYUjNGSVI3V3JUMmhGeXMzZmg3VlVCWUdfSFdwWHUwakRNZjlaMkVYN2RrM1VQeEp2Y245MDczc3FONnZhekhqRXZuRUJrazlYSHRIS2NVa1dzWTNyYXJMWE9KZlFaS2FtTS0xc29CbWtmYXJjVXdvSXZENkdjTEZ5dDFVSHNEMmtvb25BYUpobDl0QnppNWtmZ3RpdGllTEF1anA3M1Yyb1ZCSUhDOTR2SHc3RFF3UlZxb2JR?oc=5",
-     "source": "Stocktwits",
-     "published": "2026-12-28T07:11:00+00:00",
-     "tone": 1,
+     "title": "Taiwan pushes back at Trump over China claims, says 'America's AI ambitions need Taiwan'",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQekVDMy1HX0RoODAtOUttMlp2SHV3T0N3NExpNkVGdm1vSlNjS2EydDFUNnlDUkdBOXY2OXNnd0tRTl9QQ1VsNlRvempPUzFDcU41YmdNM3F3d1NJNnFYNEJiWHFGQVRiUHRUbEJrcTRGZDdFdkVXMnNvdlFzSW5OMmV6OFJfRVRZaDJfWllHa3VwY3FQUHVLb3ZHeVJIbVdsWFVwSG1mUjJLNXJPa1R6WWpvTmpqWnhBOThQTEY0bjFUVHV0dUE3TmRhb3lBNmRZRU1TUlczOXZrNTNidzNUa0hVQWtFZ1JWZXRrUzJDOElCY0xCSHE1Mzl4R285SndZZ2pnLWNBVnhPa0lKVGZseU9HNVVTdw?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T10:52:32+00:00",
+     "tone": 0,
      "political": false
     },
     {
@@ -4591,6 +4590,14 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWFrZ0RsdE55VFBtc1FhTE9RMFJNTjk5LXZBNEZCcExOY2dfWDFSSlpZSGMyMXgzZWt5OEJ2TFA1QU93SEFOZDBRMHRrdXF0RXNLdl9mVTdzdF9ETkRvVDI5ZWxMbjVXR1IxZ2lpbVBJZ2M4SnNuYllINm1kTkpHMlhBbGtERDVXcllQQXFqQ2tPV0Exd0R1c2tGN2VBUGxLVVdVSnp5aHBkdjkzNThvM1hnV2FneVEtSEZGNEFxTmMwQ1ZjS3FqcDFHdENOb2kyZkNJ?oc=5",
      "source": "Kalkine",
      "published": "2026-12-23T13:01:21+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "World\u2019s Top-Performing Stock Markets In 2026 \u2014 Did Wall Street Keep Up?",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2NHLXBQd0p1VmZaTmhXeG5rc0h3V0VnN2FfdG9nT0NRNTVMZ0hRYkstYVNIZDg5UG1adTFBZHVkc1JSRnN2bndYcy1aZk5ZWW1jcjJuWnc5Vm1uUjV3QkhNM3N5RUFFYmFjMlY4ZG5IWTlKbVFzbDV5V1hlX2NUSVVZTjI5anpPbUlKRVdvV1N6b0RMQnBPaVBGXy05R3U4TldKZWxzX3UzX0dFeG1FRmR4N3I4RFhJeVBxNjJ3bURQZDNCT21R?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-28T07:11:42+00:00",
      "tone": 0,
      "political": false
     },
@@ -4603,32 +4610,28 @@
      "political": false
     }
    ],
-   "news_tone": 0.33,
+   "news_tone": 0.25,
    "ex_dividend": null
   },
   {
    "ticker": "EWC",
    "name": "Canada",
    "group": "Countries",
-   "price": 58.03,
-   "chg_1d": -0.1,
-   "chg_1w": 2.64,
-   "chg_1m": 2.83,
-   "chg_3m": -0.97,
-   "chg_ytd": 8.46,
-   "chg_6m": 1.75,
-   "chg_1y": 7.64,
-   "sma50": 58.38,
-   "sma200": 58.16,
-   "rsi14": 55.0,
-   "off_52w_high": -6.61,
+   "price": 57.9,
+   "chg_1d": -0.23,
+   "chg_1w": 1.64,
+   "chg_1m": 1.03,
+   "chg_3m": -0.96,
+   "chg_ytd": 8.21,
+   "chg_6m": 1.25,
+   "chg_1y": 7.0,
+   "sma50": 58.34,
+   "sma200": 58.18,
+   "rsi14": 53.8,
+   "off_52w_high": -6.83,
    "trend": "Mixed",
-   "momentum": 0.93,
+   "momentum": 0.04,
    "history": [
-    [
-     "2026-06-30",
-     57.18
-    ],
     [
      "2026-07-01",
      57.21
@@ -5128,6 +5131,10 @@
     [
      "2026-12-28",
      58.03
+    ],
+    [
+     "2026-12-29",
+     57.9
     ]
    ],
    "signal": "Neutral",
@@ -5150,7 +5157,7 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -0.64,
+   "sma50_slope": -0.63,
    "rsi_low_3m": 25.0,
    "news": [],
    "news_tone": 0,
@@ -5160,25 +5167,21 @@
    "ticker": "EWW",
    "name": "Mexico",
    "group": "Countries",
-   "price": 71.35,
-   "chg_1d": 0.18,
-   "chg_1w": 3.59,
-   "chg_1m": -1.08,
-   "chg_3m": 0.25,
-   "chg_ytd": 5.68,
-   "chg_6m": -4.69,
-   "chg_1y": 3.76,
-   "sma50": 72.49,
-   "sma200": 73.72,
-   "rsi14": 52.9,
-   "off_52w_high": -9.37,
+   "price": 71.18,
+   "chg_1d": -0.24,
+   "chg_1w": 2.28,
+   "chg_1m": -1.88,
+   "chg_3m": 0.45,
+   "chg_ytd": 5.43,
+   "chg_6m": -3.84,
+   "chg_1y": 3.22,
+   "sma50": 72.44,
+   "sma200": 73.73,
+   "rsi14": 51.9,
+   "off_52w_high": -9.59,
    "trend": "Downtrend",
-   "momentum": -0.42,
+   "momentum": -0.71,
    "history": [
-    [
-     "2026-06-30",
-     74.03
-    ],
     [
      "2026-07-01",
      74.03
@@ -5678,6 +5681,10 @@
     [
      "2026-12-28",
      71.35
+    ],
+    [
+     "2026-12-29",
+     71.18
     ]
    ],
    "signal": "Neutral",
@@ -5700,7 +5707,7 @@
     }
    ],
    "recovery_score": 1,
-   "sma50_slope": -0.49,
+   "sma50_slope": -0.52,
    "rsi_low_3m": 28.4,
    "news": [],
    "news_tone": 0,
@@ -5710,25 +5717,21 @@
    "ticker": "EIS",
    "name": "Israel",
    "group": "Countries",
-   "price": 112.33,
-   "chg_1d": -1.27,
-   "chg_1w": -0.96,
-   "chg_1m": 8.68,
-   "chg_3m": -6.87,
-   "chg_ytd": 1.51,
-   "chg_6m": -5.52,
-   "chg_1y": 1.08,
-   "sma50": 112.35,
-   "sma200": 120.26,
-   "rsi14": 51.6,
-   "off_52w_high": -17.43,
-   "trend": "Downtrend",
-   "momentum": 0.9,
+   "price": 112.53,
+   "chg_1d": 0.18,
+   "chg_1w": 0.32,
+   "chg_1m": 4.57,
+   "chg_3m": -6.77,
+   "chg_ytd": 1.69,
+   "chg_6m": -6.21,
+   "chg_1y": 3.82,
+   "sma50": 112.22,
+   "sma200": 120.24,
+   "rsi14": 52.1,
+   "off_52w_high": -17.29,
+   "trend": "Mixed",
+   "momentum": -1.1,
    "history": [
-    [
-     "2026-06-30",
-     119.98
-    ],
     [
      "2026-07-01",
      119.87
@@ -6228,13 +6231,17 @@
     [
      "2026-12-28",
      112.33
+    ],
+    [
+     "2026-12-29",
+     112.53
     ]
    ],
    "signal": "Turnaround",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": false
+     "ok": true
     },
     {
      "label": "50-day average turning up",
@@ -6249,8 +6256,8 @@
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -1.13,
+   "recovery_score": 3,
+   "sma50_slope": -1.05,
    "rsi_low_3m": 26.7,
    "news": [
     {
@@ -6269,25 +6276,21 @@
    "ticker": "EWQ",
    "name": "France",
    "group": "Countries",
-   "price": 42.41,
-   "chg_1d": -0.98,
-   "chg_1w": 3.34,
-   "chg_1m": 1.28,
-   "chg_3m": -2.47,
-   "chg_ytd": -3.51,
-   "chg_6m": -5.47,
-   "chg_1y": -2.8,
-   "sma50": 42.16,
+   "price": 42.17,
+   "chg_1d": -0.57,
+   "chg_1w": 1.15,
+   "chg_1m": 0.21,
+   "chg_3m": -1.88,
+   "chg_ytd": -4.06,
+   "chg_6m": -6.54,
+   "chg_1y": -3.78,
+   "sma50": 42.17,
    "sma200": 43.73,
-   "rsi14": 53.6,
-   "off_52w_high": -10.86,
+   "rsi14": 51.2,
+   "off_52w_high": -11.36,
    "trend": "Mixed",
-   "momentum": -0.6,
+   "momentum": -0.83,
    "history": [
-    [
-     "2026-06-30",
-     45.12
-    ],
     [
      "2026-07-01",
      44.65
@@ -6787,13 +6790,17 @@
     [
      "2026-12-28",
      42.41
+    ],
+    [
+     "2026-12-29",
+     42.17
     ]
    ],
    "signal": "Turnaround",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": true
+     "ok": false
     },
     {
      "label": "50-day average turning up",
@@ -6808,8 +6815,8 @@
      "ok": true
     }
    ],
-   "recovery_score": 4,
-   "sma50_slope": 0.11,
+   "recovery_score": 3,
+   "sma50_slope": 0.15,
    "rsi_low_3m": 21.0,
    "news": [],
    "news_tone": 0,
@@ -6819,25 +6826,21 @@
    "ticker": "TUR",
    "name": "Turkey",
    "group": "Countries",
-   "price": 27.76,
-   "chg_1d": -0.29,
-   "chg_1w": -0.43,
-   "chg_1m": 1.16,
-   "chg_3m": -17.0,
-   "chg_ytd": -14.72,
-   "chg_6m": -24.61,
-   "chg_1y": -14.6,
-   "sma50": 28.59,
-   "sma200": 34.77,
-   "rsi14": 46.7,
-   "off_52w_high": -31.92,
-   "trend": "Downtrend",
-   "momentum": -7.92,
+   "price": 28.7,
+   "chg_1d": 3.4,
+   "chg_1w": 2.63,
+   "chg_1m": 2.38,
+   "chg_3m": -12.47,
+   "chg_ytd": -11.82,
+   "chg_6m": -21.76,
+   "chg_1y": -11.42,
+   "sma50": 28.55,
+   "sma200": 34.73,
+   "rsi14": 57.1,
+   "off_52w_high": -29.6,
+   "trend": "Mixed",
+   "momentum": -5.04,
    "history": [
-    [
-     "2026-06-30",
-     36.69
-    ],
     [
      "2026-07-01",
      36.96
@@ -7337,13 +7340,17 @@
     [
      "2026-12-28",
      27.76
+    ],
+    [
+     "2026-12-29",
+     28.7
     ]
    ],
    "signal": "Turnaround",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": false
+     "ok": true
     },
     {
      "label": "50-day average turning up",
@@ -7358,8 +7365,8 @@
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -3.07,
+   "recovery_score": 3,
+   "sma50_slope": -2.87,
    "rsi_low_3m": 21.1,
    "news": [],
    "news_tone": 0,
@@ -7369,25 +7376,21 @@
    "ticker": "EIDO",
    "name": "Indonesia",
    "group": "Countries",
-   "price": 10.11,
-   "chg_1d": -0.79,
-   "chg_1w": 0.0,
-   "chg_1m": -1.53,
-   "chg_3m": -12.9,
-   "chg_ytd": -44.0,
-   "chg_6m": -11.25,
-   "chg_1y": -42.85,
-   "sma50": 10.13,
-   "sma200": 12.18,
-   "rsi14": 46.7,
-   "off_52w_high": -45.19,
+   "price": 10.07,
+   "chg_1d": -0.35,
+   "chg_1w": -0.15,
+   "chg_1m": -4.42,
+   "chg_3m": -12.91,
+   "chg_ytd": -44.19,
+   "chg_6m": -8.9,
+   "chg_1y": -43.11,
+   "sma50": 10.14,
+   "sma200": 12.16,
+   "rsi14": 45.6,
+   "off_52w_high": -45.38,
    "trend": "Downtrend",
-   "momentum": -7.21,
+   "momentum": -8.66,
    "history": [
-    [
-     "2026-06-30",
-     11.06
-    ],
     [
      "2026-07-01",
      11.03
@@ -7887,6 +7890,10 @@
     [
      "2026-12-28",
      10.11
+    ],
+    [
+     "2026-12-29",
+     10.07
     ]
    ],
    "signal": "Falling",
@@ -7909,7 +7916,7 @@
     }
    ],
    "recovery_score": 1,
-   "sma50_slope": -2.86,
+   "sma50_slope": -2.51,
    "rsi_low_3m": 16.4,
    "news": [
     {
@@ -7928,25 +7935,21 @@
    "ticker": "EZA",
    "name": "South Africa",
    "group": "Countries",
-   "price": 60.59,
-   "chg_1d": -1.21,
-   "chg_1w": 1.92,
-   "chg_1m": 2.64,
-   "chg_3m": -6.02,
-   "chg_ytd": -10.78,
-   "chg_6m": -4.46,
-   "chg_1y": -11.44,
-   "sma50": 62.22,
-   "sma200": 65.42,
-   "rsi14": 48.8,
-   "off_52w_high": -24.12,
+   "price": 59.88,
+   "chg_1d": -1.18,
+   "chg_1w": -0.31,
+   "chg_1m": -2.1,
+   "chg_3m": -7.67,
+   "chg_ytd": -11.83,
+   "chg_6m": -5.25,
+   "chg_1y": -12.98,
+   "sma50": 62.11,
+   "sma200": 65.39,
+   "rsi14": 45.7,
+   "off_52w_high": -25.02,
    "trend": "Downtrend",
-   "momentum": -1.69,
+   "momentum": -4.88,
    "history": [
-    [
-     "2026-06-30",
-     63.19
-    ],
     [
      "2026-07-01",
      62.73
@@ -8446,9 +8449,13 @@
     [
      "2026-12-28",
      60.59
+    ],
+    [
+     "2026-12-29",
+     59.88
     ]
    ],
-   "signal": "Turnaround",
+   "signal": "Falling",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -8460,15 +8467,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -1.19,
+   "recovery_score": 1,
+   "sma50_slope": -1.23,
    "rsi_low_3m": 26.9,
    "news": [],
    "news_tone": 0,
@@ -8478,25 +8485,21 @@
    "ticker": "EPOL",
    "name": "Poland",
    "group": "Countries",
-   "price": 40.49,
-   "chg_1d": -0.2,
-   "chg_1w": 3.45,
-   "chg_1m": 1.43,
-   "chg_3m": -7.9,
-   "chg_ytd": 14.31,
-   "chg_6m": 6.89,
-   "chg_1y": 17.88,
-   "sma50": 41.5,
-   "sma200": 40.49,
-   "rsi14": 51.2,
-   "off_52w_high": -10.12,
+   "price": 40.96,
+   "chg_1d": 1.16,
+   "chg_1w": 3.04,
+   "chg_1m": 1.41,
+   "chg_3m": -5.86,
+   "chg_ytd": 15.63,
+   "chg_6m": 7.76,
+   "chg_1y": 19.08,
+   "sma50": 41.44,
+   "sma200": 40.53,
+   "rsi14": 54.6,
+   "off_52w_high": -9.07,
    "trend": "Mixed",
-   "momentum": -3.24,
+   "momentum": -2.23,
    "history": [
-    [
-     "2026-06-30",
-     38.01
-    ],
     [
      "2026-07-01",
      38.09
@@ -8996,9 +8999,13 @@
     [
      "2026-12-28",
      40.49
+    ],
+    [
+     "2026-12-29",
+     40.96
     ]
    ],
-   "signal": "Neutral",
+   "signal": "Pullback",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -9018,7 +9025,7 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -1.79,
+   "sma50_slope": -1.76,
    "rsi_low_3m": 28.4,
    "news": [
     {
@@ -9037,25 +9044,21 @@
    "ticker": "VNM",
    "name": "Vietnam",
    "group": "Countries",
-   "price": 14.91,
-   "chg_1d": -1.65,
-   "chg_1w": -5.01,
-   "chg_1m": -8.79,
-   "chg_3m": -11.51,
-   "chg_ytd": -20.86,
-   "chg_6m": -17.99,
-   "chg_1y": -20.45,
-   "sma50": 16.19,
-   "sma200": 17.24,
-   "rsi14": 30.5,
-   "off_52w_high": -23.62,
+   "price": 14.98,
+   "chg_1d": 0.5,
+   "chg_1w": -2.12,
+   "chg_1m": -5.95,
+   "chg_3m": -11.33,
+   "chg_ytd": -20.47,
+   "chg_6m": -17.71,
+   "chg_1y": -17.4,
+   "sma50": 16.16,
+   "sma200": 17.23,
+   "rsi14": 32.8,
+   "off_52w_high": -23.24,
    "trend": "Downtrend",
-   "momentum": -10.15,
+   "momentum": -8.64,
    "history": [
-    [
-     "2026-06-30",
-     18.21
-    ],
     [
      "2026-07-01",
      18.27
@@ -9555,6 +9558,10 @@
     [
      "2026-12-28",
      14.91
+    ],
+    [
+     "2026-12-29",
+     14.98
     ]
    ],
    "signal": "Falling",
@@ -9577,7 +9584,7 @@
     }
    ],
    "recovery_score": 0,
-   "sma50_slope": -1.14,
+   "sma50_slope": -1.2,
    "rsi_low_3m": 30.5,
    "news": [],
    "news_tone": 0,
@@ -9587,25 +9594,21 @@
    "ticker": "KSA",
    "name": "Saudi Arabia",
    "group": "Countries",
-   "price": 33.51,
-   "chg_1d": -0.86,
-   "chg_1w": -1.82,
-   "chg_1m": -2.5,
-   "chg_3m": -7.86,
-   "chg_ytd": -5.99,
-   "chg_6m": -8.97,
-   "chg_1y": -5.55,
-   "sma50": 34.4,
-   "sma200": 36.51,
-   "rsi14": 35.1,
-   "off_52w_high": -14.92,
+   "price": 33.46,
+   "chg_1d": -0.15,
+   "chg_1w": -1.5,
+   "chg_1m": -2.59,
+   "chg_3m": -6.63,
+   "chg_ytd": -6.13,
+   "chg_6m": -8.88,
+   "chg_1y": -5.62,
+   "sma50": 34.38,
+   "sma200": 36.49,
+   "rsi14": 34.4,
+   "off_52w_high": -15.05,
    "trend": "Downtrend",
-   "momentum": -5.18,
+   "momentum": -4.61,
    "history": [
-    [
-     "2026-06-30",
-     36.72
-    ],
     [
      "2026-07-01",
      37.06
@@ -10105,6 +10108,10 @@
     [
      "2026-12-28",
      33.51
+    ],
+    [
+     "2026-12-29",
+     33.46
     ]
    ],
    "signal": "Falling",
@@ -10127,44 +10134,31 @@
     }
    ],
    "recovery_score": 0,
-   "sma50_slope": -0.94,
+   "sma50_slope": -0.91,
    "rsi_low_3m": 17.2,
-   "news": [
-    {
-     "title": "Six and counting",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02bDh5R1FtUHVRcDdsTERpX3dCTWZibXpucG9MczFvLVpIM1cyUkY2MjVtMzAzc09wbklwYnd1bFEyTVBob3NBeGtvdG1GOVVnT1ZkVllITHNsaFRCa0VGTE5Scw?oc=5",
-     "source": "EnterpriseAM",
-     "published": "2026-12-27T03:49:27+00:00",
-     "tone": 0,
-     "political": false
-    }
-   ],
-   "news_tone": 0.0,
+   "news": [],
+   "news_tone": 0,
    "ex_dividend": null
   },
   {
    "ticker": "ARGT",
    "name": "Argentina",
    "group": "Countries",
-   "price": 73.23,
-   "chg_1d": -0.89,
-   "chg_1w": 1.65,
-   "chg_1m": 8.55,
-   "chg_3m": -15.32,
-   "chg_ytd": -19.35,
-   "chg_6m": -19.98,
-   "chg_1y": -19.66,
-   "sma50": 74.18,
-   "sma200": 87.6,
-   "rsi14": 55.4,
-   "off_52w_high": -28.6,
+   "price": 73.11,
+   "chg_1d": -0.16,
+   "chg_1w": -0.19,
+   "chg_1m": 4.7,
+   "chg_3m": -15.1,
+   "chg_ytd": -19.48,
+   "chg_6m": -19.92,
+   "chg_1y": -20.39,
+   "sma50": 73.88,
+   "sma200": 87.54,
+   "rsi14": 54.8,
+   "off_52w_high": -28.72,
    "trend": "Downtrend",
-   "momentum": -3.38,
+   "momentum": -5.2,
    "history": [
-    [
-     "2026-06-30",
-     91.3
-    ],
     [
      "2026-07-01",
      91.11
@@ -10664,6 +10658,10 @@
     [
      "2026-12-28",
      73.23
+    ],
+    [
+     "2026-12-29",
+     73.11
     ]
    ],
    "signal": "Turnaround",
@@ -10696,25 +10694,21 @@
    "ticker": "ECH",
    "name": "Chile",
    "group": "Countries",
-   "price": 34.35,
-   "chg_1d": -0.46,
-   "chg_1w": -0.72,
-   "chg_1m": 3.91,
-   "chg_3m": -9.7,
-   "chg_ytd": -12.94,
-   "chg_6m": -13.06,
-   "chg_1y": -12.03,
-   "sma50": 34.98,
-   "sma200": 38.45,
-   "rsi14": 46.4,
-   "off_52w_high": -25.8,
+   "price": 34.04,
+   "chg_1d": -0.9,
+   "chg_1w": -1.9,
+   "chg_1m": -0.78,
+   "chg_3m": -9.62,
+   "chg_ytd": -13.72,
+   "chg_6m": -13.63,
+   "chg_1y": -13.38,
+   "sma50": 34.93,
+   "sma200": 38.43,
+   "rsi14": 43.6,
+   "off_52w_high": -26.47,
    "trend": "Downtrend",
-   "momentum": -2.89,
+   "momentum": -5.2,
    "history": [
-    [
-     "2026-06-30",
-     39.41
-    ],
     [
      "2026-07-01",
      39.1
@@ -11214,9 +11208,13 @@
     [
      "2026-12-28",
      34.35
+    ],
+    [
+     "2026-12-29",
+     34.04
     ]
    ],
-   "signal": "Turnaround",
+   "signal": "Falling",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -11228,15 +11226,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
-     "ok": true
+     "ok": false
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -1.51,
+   "recovery_score": 0,
+   "sma50_slope": -1.54,
    "rsi_low_3m": 26.7,
    "news": [],
    "news_tone": 0,
@@ -11246,25 +11244,21 @@
    "ticker": "NORW",
    "name": "Norway",
    "group": "Countries",
-   "price": 35.71,
-   "chg_1d": 0.34,
-   "chg_1w": 3.72,
-   "chg_1m": 3.48,
-   "chg_3m": -1.52,
-   "chg_ytd": 25.27,
-   "chg_6m": 12.01,
-   "chg_1y": 27.1,
-   "sma50": 35.78,
-   "sma200": 35.47,
-   "rsi14": 57.1,
-   "off_52w_high": -6.84,
-   "trend": "Mixed",
-   "momentum": 0.98,
+   "price": 35.78,
+   "chg_1d": 0.21,
+   "chg_1w": 2.74,
+   "chg_1m": 2.07,
+   "chg_3m": 0.32,
+   "chg_ytd": 25.53,
+   "chg_6m": 12.07,
+   "chg_1y": 27.16,
+   "sma50": 35.76,
+   "sma200": 35.48,
+   "rsi14": 57.8,
+   "off_52w_high": -6.64,
+   "trend": "Uptrend",
+   "momentum": 1.19,
    "history": [
-    [
-     "2026-06-30",
-     31.93
-    ],
     [
      "2026-07-01",
      31.75
@@ -11764,13 +11758,17 @@
     [
      "2026-12-28",
      35.71
+    ],
+    [
+     "2026-12-29",
+     35.78
     ]
    ],
-   "signal": "Pullback",
+   "signal": "Leader",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": false
+     "ok": true
     },
     {
      "label": "50-day average turning up",
@@ -11785,8 +11783,8 @@
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -0.62,
+   "recovery_score": 3,
+   "sma50_slope": -0.58,
    "rsi_low_3m": 28.0,
    "news": [],
    "news_tone": 0,
@@ -11796,25 +11794,21 @@
    "ticker": "VGK",
    "name": "Europe",
    "group": "Regions",
-   "price": 85.22,
-   "chg_1d": -0.46,
-   "chg_1w": 3.15,
-   "chg_1m": 0.32,
-   "chg_3m": -3.58,
-   "chg_ytd": 2.89,
-   "chg_6m": -3.0,
-   "chg_1y": 3.91,
-   "sma50": 86.23,
-   "sma200": 87.01,
-   "rsi14": 51.0,
-   "off_52w_high": -8.32,
+   "price": 84.73,
+   "chg_1d": -0.57,
+   "chg_1w": 1.42,
+   "chg_1m": -1.37,
+   "chg_3m": -3.55,
+   "chg_ytd": 2.3,
+   "chg_6m": -4.06,
+   "chg_1y": 3.01,
+   "sma50": 86.17,
+   "sma200": 87.03,
+   "rsi14": 48.4,
+   "off_52w_high": -8.85,
    "trend": "Downtrend",
-   "momentum": -1.63,
+   "momentum": -2.46,
    "history": [
-    [
-     "2026-06-30",
-     88.32
-    ],
     [
      "2026-07-01",
      87.55
@@ -12314,6 +12308,10 @@
     [
      "2026-12-28",
      85.22
+    ],
+    [
+     "2026-12-29",
+     84.73
     ]
    ],
    "signal": "Neutral",
@@ -12328,15 +12326,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -0.56,
+   "recovery_score": 1,
+   "sma50_slope": -0.55,
    "rsi_low_3m": 28.7,
    "news": [
     {
@@ -12355,25 +12353,21 @@
    "ticker": "EFA",
    "name": "Developed ex-US",
    "group": "Regions",
-   "price": 100.21,
-   "chg_1d": -0.41,
-   "chg_1w": 2.61,
-   "chg_1m": 1.66,
-   "chg_3m": -4.01,
-   "chg_ytd": 5.55,
-   "chg_6m": -2.53,
-   "chg_1y": 6.24,
-   "sma50": 100.78,
-   "sma200": 101.91,
-   "rsi14": 53.5,
-   "off_52w_high": -7.33,
+   "price": 99.88,
+   "chg_1d": -0.33,
+   "chg_1w": 1.27,
+   "chg_1m": -0.02,
+   "chg_3m": -3.87,
+   "chg_ytd": 5.2,
+   "chg_6m": -3.25,
+   "chg_1y": 5.72,
+   "sma50": 100.72,
+   "sma200": 101.94,
+   "rsi14": 51.8,
+   "off_52w_high": -7.64,
    "trend": "Downtrend",
-   "momentum": -1.17,
+   "momentum": -1.95,
    "history": [
-    [
-     "2026-06-30",
-     103.24
-    ],
     [
      "2026-07-01",
      102.39
@@ -12873,6 +12867,10 @@
     [
      "2026-12-28",
      100.21
+    ],
+    [
+     "2026-12-29",
+     99.88
     ]
    ],
    "signal": "Neutral",
@@ -12887,38 +12885,30 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -0.91,
+   "recovery_score": 1,
+   "sma50_slope": -0.84,
    "rsi_low_3m": 27.9,
    "news": [
     {
-     "title": "ETFs Investing in Redeia Corporacion SA Stocks",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNYklmVUo2QW9feE9IWmVha2g2R1h3MDNKcnc0ZTBzNGN4cnRXQmg2bzdSTEFkZVNUX0xTblcyMi1vV0FvclNSSkp6LUlJd18xLXZrYWFUYjRPaFBzMnc?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-24T15:31:19+00:00",
+     "title": "Invest Like Billionaires With These 4 Developed Market ETFs",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWpVdkVfSUpUSE1rRXU5MDBYdDRBSFVPQzgyQVgybHpIQnItQUVsMUlxM2MwTWpTRGpocUtkd25iWFBiRVlCV2dqbnRWMXFZb3l3U3hZZ3JGTjU2bk1fcGllb3luQWJTMEhDOHN3QXdwN0gzZVFKTEhWWlV4UExtRkc0OHZ3M2VSYnhydkE0TWVtWXBXbVhWWm5UZENUYTNjMVBBOEl3?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-29T12:06:00+00:00",
      "tone": 0,
      "political": false
     },
     {
-     "title": "iShares Russell Top 200 Growth ETF (IWY) Stock Price, News, Quote & History",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43NHljOXUtSDVVQmVNa1dueGxGS1paVk9kWXpldHZrcjEtQnNCR3RvSHRlLW1SSy1TQzM2aEVJbmREZG9PVUVZZ3pXcC05ZlJI?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-24T18:00:00+00:00",
-     "tone": 1,
-     "political": false
-    },
-    {
-     "title": "iShares MSCI EAFE ETF (EFA) Stock Price Today: $100.62",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jeUstT3ZhbUtXeHU3b2xWT2x0aUhvOW9peTdUWFVvQ0x3RkdwWkNRVzJNY2Q0cUlYcEhLUzF5VUhnWTU2UlZwTzdLUUNGOU9odUpvTnF6eDh0d29IMDJCNk90VnhoYXF4ZHl0eFFaQzJEMWdxZjFHRUdwcTM?oc=5",
-     "source": "Pluang",
-     "published": "2026-12-26T13:19:13+00:00",
+     "title": "DBEF ETF Price and Chart \u2014 BIVA:DBEF",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlRzdKbjBPc3NZNGd5R1RnWkdlcFJuSXZBcXJqRXJUZ1pFSXVoSFlhcTZzZUV6WnB5cS1PZ0Mwd3REVjY2SnJsSWpkdlpneG5ydkticlA4QjE1QQ?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-21T12:30:00+00:00",
      "tone": 0,
      "political": false
     },
@@ -12953,42 +12943,30 @@
      "published": "2026-12-24T17:59:46+00:00",
      "tone": 0,
      "political": false
-    },
-    {
-     "title": "Viatris Inc. (VTRS) Stock Price, News, Quote & History",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56T0FCRjVhZWxiOTl1RTdYTjFYYS1xTjRnU183QmEzbTBuekJwZ1lBSGd2N2twVFpHbEVfcFgtYWxfOEFCaFlKVUZ2SkFydl9QbHc?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-24T18:00:00+00:00",
-     "tone": 0,
-     "political": false
     }
    ],
-   "news_tone": 0.12,
+   "news_tone": 0.0,
    "ex_dividend": null
   },
   {
    "ticker": "EEM",
    "name": "Emerging Markets",
    "group": "Regions",
-   "price": 56.77,
-   "chg_1d": -0.6,
-   "chg_1w": -0.49,
-   "chg_1m": 2.07,
-   "chg_3m": -14.33,
-   "chg_ytd": 2.89,
-   "chg_6m": -14.63,
-   "chg_1y": 6.33,
-   "sma50": 58.64,
+   "price": 56.72,
+   "chg_1d": -0.1,
+   "chg_1w": -1.43,
+   "chg_1m": -1.01,
+   "chg_3m": -14.67,
+   "chg_ytd": 2.79,
+   "chg_6m": -15.93,
+   "chg_1y": 5.49,
+   "sma50": 58.54,
    "sma200": 62.65,
-   "rsi14": 46.5,
-   "off_52w_high": -19.16,
+   "rsi14": 46.3,
+   "off_52w_high": -19.24,
    "trend": "Downtrend",
-   "momentum": -6.13,
+   "momentum": -7.84,
    "history": [
-    [
-     "2026-06-30",
-     67.46
-    ],
     [
      "2026-07-01",
      65.56
@@ -13488,9 +13466,13 @@
     [
      "2026-12-28",
      56.77
+    ],
+    [
+     "2026-12-29",
+     56.72
     ]
    ],
-   "signal": "Turnaround",
+   "signal": "Falling",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -13502,15 +13484,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -2.98,
+   "recovery_score": 1,
+   "sma50_slope": -2.8,
    "rsi_low_3m": 25.2,
    "news": [
     {
@@ -13530,11 +13512,11 @@
      "political": false
     },
     {
-     "title": "5 International ETFs That Beat the U.S. Market in 2026",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFdaZ2FEd083RHFyaUpnMklVLXI3VS10NDZVZV8wQVVVeFF3azA3RDdhVnVsREJ4M05aUkhSRzRWUWFZRk1rUkdPWEw2ZVk1QlFseU9wbkhkT29EXzJPZlByaWNQWjZIWXJUbTRQMFZBbHRjX0hNT1ZXdXlIRDJSR2hiNnAwMGNpcDlKc21NVGFyZ2RzWVlZaFVObU1YYVRFa0RnUlgwbktRZEktcUE?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-21T12:30:00+00:00",
-     "tone": 1,
+     "title": "EEM Put Bets Fall as Emerging Market Optimism Grows",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0VEcWJ0Y1k1UTF2ZnFiajFvNkMzYXI0dzRRcHREX01RQXgtSlN6dVZnUWVvWXJhOEkyZVpuUGxWSk1fdFQ3czd3NUxFRWN2RlhtcV9qdnhRcEhRM0pvZzBTdWJvZ3Y2M0FwOHlMTTkySjRDNUhZQ3NmemtfLVhCbUJEX21VNGM2VzdpTjhTd2xzN0xk?oc=5",
+     "source": "GuruFocus",
+     "published": "2026-12-22T11:25:14+00:00",
+     "tone": 0,
      "political": false
     },
     {
@@ -13562,48 +13544,44 @@
      "political": false
     },
     {
-     "title": "2 Beaten-Down ETFs That Could Make a Comeback in 2027",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjdlQXNqN09xQ3dEdTRWTTVPcXdqS0l3dlNhRS1jeEFXTVBydjhOWVBMRXhqbndCYXE4MHJzb2RPQjR2d1dHNjNGRmw0SE1uTTFnemJWMjM5elNmRFJTcUxKN3BQWERRX0E4NnhxS0wwVjdZYmpwdU1iWXo3aGd6cEJYYmxlSHVKVTN3REtZUDg4WnM0?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-12-20T13:01:06+00:00",
+     "title": "Parallax Volatility Advisers, L.P.'s iShares MSCI Emerging Markets ETF(EEM) Holding History",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUdzand5Y3gtOE1xZmZLRjVJWExuNmVsb2RoYUs5YTdIOUpYOVBfNUNEVk9PaExnczcydEgzVGZzZlZDWEY1aHpXelprZ2FybDZtSUx4b2Z6QVZ0LU4yOURBLWtoR1VnS2ZFSkhQdklzejA3VkV0Q2t5dG9IaXQ1emNVbjVROE5UUW5CV3R3?oc=5",
+     "source": "GuruFocus",
+     "published": "2026-12-28T17:52:54+00:00",
      "tone": 0,
      "political": false
     },
     {
-     "title": "EYLD: Emerging Shareholder Yield Should Keep Working In 2027",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1U5WE1oUWdiNzhCNFdfZVFtQ2pfUy1vc2xMc1VDZ05wT0RDTFFlNGdRQnhmdU5hYWk0T0tPRkwwTHNlZ201NEhaeUJZV0VHX2NBV2JSek41aWR3bkxrOWstMlBDbEdkamJJSk1vdWdXZzVULXNFWFBwVVI0YU83bmVXNHdFWl80R1NZRFJOeE1Na3RmZmQ0NVZMUkthUmFqMmc?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-27T03:27:48+00:00",
+     "title": "2 Beaten-Down ETFs That Could Make a Comeback in 2027",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjdlQXNqN09xQ3dEdTRWTTVPcXdqS0l3dlNhRS1jeEFXTVBydjhOWVBMRXhqbndCYXE4MHJzb2RPQjR2d1dHNjNGRmw0SE1uTTFnemJWMjM5elNmRFJTcUxKN3BQWERRX0E4NnhxS0wwVjdZYmpwdU1iWXo3aGd6cEJYYmxlSHVKVTN3REtZUDg4WnM0?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-12-20T08:00:00+00:00",
      "tone": 0,
      "political": false
     }
    ],
-   "news_tone": 0.25,
+   "news_tone": 0.12,
    "ex_dividend": null
   },
   {
    "ticker": "AAXJ",
    "name": "Asia ex-Japan",
    "group": "Regions",
-   "price": 97.76,
-   "chg_1d": -0.53,
-   "chg_1w": -0.66,
-   "chg_1m": 2.06,
-   "chg_3m": -15.4,
-   "chg_ytd": 3.66,
-   "chg_6m": -15.56,
-   "chg_1y": 7.64,
-   "sma50": 101.21,
-   "sma200": 108.31,
-   "rsi14": 46.2,
-   "off_52w_high": -20.14,
+   "price": 97.54,
+   "chg_1d": -0.23,
+   "chg_1w": -1.79,
+   "chg_1m": -1.24,
+   "chg_3m": -15.99,
+   "chg_ytd": 3.42,
+   "chg_6m": -17.07,
+   "chg_1y": 6.5,
+   "sma50": 101.03,
+   "sma200": 108.32,
+   "rsi14": 45.7,
+   "off_52w_high": -20.33,
    "trend": "Downtrend",
-   "momentum": -6.67,
+   "momentum": -8.62,
    "history": [
-    [
-     "2026-06-30",
-     117.61
-    ],
     [
      "2026-07-01",
      114.19
@@ -14103,9 +14081,13 @@
     [
      "2026-12-28",
      97.76
+    ],
+    [
+     "2026-12-29",
+     97.54
     ]
    ],
-   "signal": "Turnaround",
+   "signal": "Falling",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -14117,15 +14099,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -3.07,
+   "recovery_score": 1,
+   "sma50_slope": -2.86,
    "rsi_low_3m": 25.9,
    "news": [
     {
@@ -14160,25 +14142,21 @@
    "ticker": "ILF",
    "name": "Latin America",
    "group": "Regions",
-   "price": 29.8,
-   "chg_1d": -0.23,
-   "chg_1w": 2.02,
-   "chg_1m": 1.54,
-   "chg_3m": -10.79,
-   "chg_ytd": 0.17,
-   "chg_6m": -9.89,
-   "chg_1y": 0.99,
-   "sma50": 31.09,
-   "sma200": 33.39,
-   "rsi14": 48.6,
-   "off_52w_high": -20.2,
+   "price": 29.82,
+   "chg_1d": 0.06,
+   "chg_1w": 0.77,
+   "chg_1m": -3.57,
+   "chg_3m": -10.91,
+   "chg_ytd": 0.23,
+   "chg_6m": -9.59,
+   "chg_1y": 0.57,
+   "sma50": 30.95,
+   "sma200": 33.38,
+   "rsi14": 48.8,
+   "off_52w_high": -20.15,
    "trend": "Downtrend",
-   "momentum": -4.62,
+   "momentum": -7.24,
    "history": [
-    [
-     "2026-06-30",
-     32.98
-    ],
     [
      "2026-07-01",
      32.78
@@ -14678,9 +14656,13 @@
     [
      "2026-12-28",
      29.8
+    ],
+    [
+     "2026-12-29",
+     29.82
     ]
    ],
-   "signal": "Turnaround",
+   "signal": "Falling",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -14692,15 +14674,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -4.54,
+   "recovery_score": 1,
+   "sma50_slope": -4.64,
    "rsi_low_3m": 23.3,
    "news": [
     {
@@ -14727,25 +14709,21 @@
    "ticker": "XLK",
    "name": "Technology",
    "group": "Sectors",
-   "price": 167.34,
-   "chg_1d": -0.13,
-   "chg_1w": -0.4,
-   "chg_1m": 7.58,
-   "chg_3m": -13.85,
-   "chg_ytd": 16.56,
-   "chg_6m": -9.5,
-   "chg_1y": 14.97,
-   "sma50": 168.4,
-   "sma200": 173.38,
-   "rsi14": 53.9,
-   "off_52w_high": -17.03,
+   "price": 166.21,
+   "chg_1d": -0.68,
+   "chg_1w": -1.41,
+   "chg_1m": 3.94,
+   "chg_3m": -14.41,
+   "chg_ytd": 15.78,
+   "chg_6m": -12.52,
+   "chg_1y": 14.01,
+   "sma50": 168.06,
+   "sma200": 173.53,
+   "rsi14": 52.4,
+   "off_52w_high": -17.59,
    "trend": "Downtrend",
-   "momentum": -3.13,
+   "momentum": -5.24,
    "history": [
-    [
-     "2026-06-30",
-     190.01
-    ],
     [
      "2026-07-01",
      185.12
@@ -15245,6 +15223,10 @@
     [
      "2026-12-28",
      167.34
+    ],
+    [
+     "2026-12-29",
+     166.21
     ]
    ],
    "signal": "Turnaround",
@@ -15267,7 +15249,7 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -3.89,
+   "sma50_slope": -3.57,
    "rsi_low_3m": 25.4,
    "news": [
     {
@@ -15275,14 +15257,6 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Nd1A0MzhQUnVkRF9iejRGQmdIUEpmVTkyVDh6Yy1OTXZMSy1kdGpZZmZMbjNRc1hycHltUVUzdFlwdUplckdxNjVBdVNfZzhV?oc=5",
      "source": "Yahoo Finance Australia",
      "published": "2026-12-25T09:38:44+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Should You Invest in the State Street Technology Select Sector SPDR ETF (XLK)?",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVGNHSkNydGg4engxTFdYQi13dW9jdGlwdE9UbkRxN3pGNnhMd09BZVhUWWRqWm93Y2JmcjFNd1NQaGlPU0FrZXRKN0pLTW1pSjBQUmpxRzFqUjZDNEM4MU5wSWZLckRLOWNQQ3J2OEEwTmFCeTA3WjlNd3BlcWpIZTdyaWlJNWZBNDBhZlJMampUN2FLaWJDTHNadkEzX29QelFhMEJVWk5KWkt1WmZZWEJGZHlZS0NKN2pRRjFUNnhYYkRXSzhzZTNSck55ejU1MTdQcDRsWWI1M1pnajR4NjlrYmxkZw?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-24T21:16:13+00:00",
      "tone": 0,
      "political": false
     },
@@ -15319,10 +15293,18 @@
      "political": false
     },
     {
-     "title": "Notable ETF Outflow Detected - XLK, ORCL, DELL, MSI",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnUyTWFCTjQ0SUV2ZXYwWkMwSGx6YmluNTBPVElQWkpVWHNNTE1ROU5ueDQtR1N2eTVjaURndnk5NklCdXZzYXVMalJwSHh4SUpsejhDVDA2WUx2ektaTm1ubUFuLWdOR3JlU182WUpTa2ZnSllSQzBpZmdIeUdORlhLLUk?oc=5",
-     "source": "Nasdaq",
-     "published": "2026-12-24T15:48:00+00:00",
+     "title": "XLK Price History for S&P 500 Technology Sector SPDR ETF",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EWU1KT3lfOHhfY2p4a3FKY0dFZHMwR0d0d1J4aUpQekpyQnJSd0RvX0FlTUJZNzZNYUpuQWl3LVFudUJRRW5va0lLdTRjRmg0Z0taX3gxTmY4SmJDN0JOQk5LZE84a0tVbjhmQUZLbTU0cmotWDI3WWJDdw?oc=5",
+     "source": "Barchart.com",
+     "published": "2026-12-24T08:00:00+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "Should You Invest in the State Street Technology Select Sector SPDR ETF (XLK)?",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWNDSEJDbzFpYXVfMjF3N05xX00zeVVvU0xsdm95d2NlUXFwUXRZRTRHbjlMNGJYalR3UlF6eXk0LV8tYU0zdTNBaDdTei1Db1RwVDJLNHowN25HQzcza0hWYTAtdVcyZTRlRHg2Rm54anJYdHMwelF2emRvMXVkRFlzVjEwR25jYmxlYlRvYlVVd0xFb21UMEtvcDR4elM1NXZjdg?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-24T10:20:02+00:00",
      "tone": 0,
      "political": false
     },
@@ -15342,25 +15324,21 @@
    "ticker": "XLF",
    "name": "Financials",
    "group": "Sectors",
-   "price": 55.98,
-   "chg_1d": -0.21,
-   "chg_1w": 2.35,
-   "chg_1m": -0.55,
-   "chg_3m": 3.71,
-   "chg_ytd": 3.56,
-   "chg_6m": 4.98,
-   "chg_1y": 2.07,
-   "sma50": 56.05,
-   "sma200": 54.09,
+   "price": 55.97,
+   "chg_1d": -0.01,
+   "chg_1w": 1.87,
+   "chg_1m": -1.69,
+   "chg_3m": 4.04,
+   "chg_ytd": 3.55,
+   "chg_6m": 5.19,
+   "chg_1y": 2.27,
+   "sma50": 56.06,
+   "sma200": 54.13,
    "rsi14": 54.4,
-   "off_52w_high": -5.07,
+   "off_52w_high": -5.08,
    "trend": "Mixed",
-   "momentum": 1.58,
+   "momentum": 1.18,
    "history": [
-    [
-     "2026-06-30",
-     53.21
-    ],
     [
      "2026-07-01",
      54.38
@@ -15860,6 +15838,10 @@
     [
      "2026-12-28",
      55.98
+    ],
+    [
+     "2026-12-29",
+     55.97
     ]
    ],
    "signal": "Pullback",
@@ -15882,7 +15864,7 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": 0.14,
+   "sma50_slope": 0.16,
    "rsi_low_3m": 26.2,
    "news": [
     {
@@ -15894,10 +15876,18 @@
      "political": false
     },
     {
-     "title": "10 most overbought financial stocks heading into year-end 2026 (XLF)",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXowSTY2d1lQVTQ2ejF1OEdPbFBxWmRtNmhKWGxNLUhFZWZZMksxU0Qzam9iSEF3aTRUdlhqTW9DS3dCTmhoMUpuNTdIdVVFNWwwOU5KSXV0WEhERHZvSDczX0Z5SDdCcXVULUt0bWlUb1JSMk4zOEdreGhjVVVpMGYxNzFxdmRlckR2dlNyMlRIdmJ3ai04U25oZi1mMDkzOUE?oc=5",
+     "title": "Why I Think Financials Can Outperform In 2027 (NYSEARCA:XLF)",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEYtenhLLUY4dTVFVkZrQS1JZ05NMlQtX0RqN19RU2tDbXhwSXQ0RUE0UVVvdnRobldZVXBSZVgyb2Y1ZWt6dVFQc2ZEYVdSLWJQb3hGVnE1N2ZVQjFreEtzRWtnZmxuTFJSRkhpWU1SczJuRU9WUFpFV0JtdnV3cE9Xb0N6SlFRQkwyY0d5WQ?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-28T16:49:51+00:00",
+     "published": "2026-12-28T21:20:05+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "Sector Update: Financial Stocks Higher Pre-Bell Tuesday",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnBHenBXcTZwZjlTQzdJR2JhLTY5WGRKX1J4bFBwQk1vWml0aXh6SDhNTWRUMWxVazczR29XTWRwdElkV2hWd1I2M0hKOGZ3czZKRy1MdUxvLWp3SGlQOVNfVkNQRjZLNG5yMGEwSlYwRDNreEdaa1BEblgtaFRweXlqZzlnLVRjcERpVGdhdVpVWU5mem45YVdiejBPLWM?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-29T17:02:46+00:00",
      "tone": 0,
      "political": false
     },
@@ -15910,34 +15900,26 @@
      "political": false
     },
     {
+     "title": "10 most overbought financial stocks heading into year-end 2026 (XLF)",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXowSTY2d1lQVTQ2ejF1OEdPbFBxWmRtNmhKWGxNLUhFZWZZMksxU0Qzam9iSEF3aTRUdlhqTW9DS3dCTmhoMUpuNTdIdVVFNWwwOU5KSXV0WEhERHZvSDczX0Z5SDdCcXVULUt0bWlUb1JSMk4zOEdreGhjVVVpMGYxNzFxdmRlckR2dlNyMlRIdmJ3ai04U25oZi1mMDkzOUE?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-28T16:49:51+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "Invesco Stock: Is IVZ Outperforming the Financial Sector?",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVE5fMFNfb0luY2o5S0JscTVLTlhySE9mSzItend3MXZpeXJhMUZ6WUtlSFlNM29IVVBXZEhZX3RqbWI1eTRTOGlmazVjaWxBQmxWYy12elFseGRPQi1iZEtXcURacDM1MWpSVVl1ZjBpbnN0ZVBQTU1OUWsteGZIYkR0Yk9GakpmN3laVG1pMjhaNDE2S204NW9rSFNOZXJaYmVrQVZ1M3NnUQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-28T14:02:04+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
      "title": "XLF 261223 44.00C (XLF261223C44000) Stock Options Chain | Quotes & News",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81Sk90b3dIQnV4ZlY4NTVMb0N1UFZhWTV2aEdPOTFQM0pxVjR5ZlhCMi0xTjFUMUt3R1d4X2tUZ1FjUUVhV1ZMRkh4TEIzTW51aWxsU2tObW9rOUJGb0E?oc=5",
      "source": "Moomoo",
      "published": "2026-12-23T16:40:00+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Largecap banks, Robinhood, Principal Financial lead gainers: week's financials wrap (XLF)",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzh3NnFRUHZzMUNKY2JuS2hxTXl1bHB0c21KeVhaYXpBdUlxYTc4Sm1ZdlJvNklaUHBZcWlmTm1PejA4aXRDX00yLWF4NHFhY2RkR0owOUlkNEdFWFFOWEJRazkzemh0S3lTSW4ta0ZSSlhoXy1faml0dkZ0X3kzX0tKYnNUYVNhUnVnR3hxNk9Yc25LMWVCWTlRbDhra2Fwa0NPek9hZTNsQkthRDFldXlWYjgxdlJf?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-19T08:00:00+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Financial Select Sector SPDR ETF declares quarterly distribution of $0.2126",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSkc0aFp6UGI5aUhsWFhpNG9vSWxZbmNHbXNfV0xLTm9nMFJkYUtoQS1WdjVYdkI1VnBfNGhlZVR1RlA5STE3NGQ3Mk5BVi0ta0NiVHVIZ2YtRmRnd1ZLcEoxSDdGMU9XbE5FbngxOVVRVkpzbzRwU0VfaF9ZbkRveGRWU0VxNDlXMUZqUVpmQmpFOTdldEd3eTAtZmt2R0diRXp2SDdZMDZPS1dHYmRIVGd1NGtJUVZSMjQwRHZ2QUhYcnI4VFhfQW1wU2swOGxNczdN?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-21T14:48:24+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Why I Think Financials Can Outperform In 2027 (NYSEARCA:XLF)",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEYtenhLLUY4dTVFVkZrQS1JZ05NMlQtX0RqN19RU2tDbXhwSXQ0RUE0UVVvdnRobldZVXBSZVgyb2Y1ZWt6dVFQc2ZEYVdSLWJQb3hGVnE1N2ZVQjFreEtzRWtnZmxuTFJSRkhpWU1SczJuRU9WUFpFV0JtdnV3cE9Xb0N6SlFRQkwyY0d5WQ?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-28T21:20:05+00:00",
      "tone": 0,
      "political": false
     },
@@ -15957,25 +15939,21 @@
    "ticker": "XLE",
    "name": "Energy",
    "group": "Sectors",
-   "price": 62.3,
-   "chg_1d": 0.35,
-   "chg_1w": 4.44,
+   "price": 63.09,
+   "chg_1d": 1.27,
+   "chg_1w": 4.19,
    "chg_1m": 2.98,
-   "chg_3m": 0.99,
-   "chg_ytd": 40.11,
-   "chg_6m": 17.75,
-   "chg_1y": 44.15,
-   "sma50": 62.95,
-   "sma200": 59.65,
-   "rsi14": 55.8,
-   "off_52w_high": -10.43,
-   "trend": "Mixed",
-   "momentum": 1.98,
+   "chg_3m": 3.2,
+   "chg_ytd": 41.88,
+   "chg_6m": 20.29,
+   "chg_1y": 46.54,
+   "sma50": 62.86,
+   "sma200": 59.69,
+   "rsi14": 59.1,
+   "off_52w_high": -9.3,
+   "trend": "Uptrend",
+   "momentum": 3.09,
    "history": [
-    [
-     "2026-06-30",
-     52.45
-    ],
     [
      "2026-07-01",
      52.15
@@ -16475,13 +16453,17 @@
     [
      "2026-12-28",
      62.3
+    ],
+    [
+     "2026-12-29",
+     63.09
     ]
    ],
-   "signal": "Pullback",
+   "signal": "Neutral",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": false
+     "ok": true
     },
     {
      "label": "50-day average turning up",
@@ -16496,8 +16478,8 @@
      "ok": true
     }
    ],
-   "recovery_score": 2,
-   "sma50_slope": -1.55,
+   "recovery_score": 3,
+   "sma50_slope": -1.56,
    "rsi_low_3m": 27.3,
    "news": [
     {
@@ -16509,48 +16491,44 @@
      "political": false
     },
     {
-     "title": "Oil prices pop 3%-plus as attacks on shipping, infrastructure spread across Persian Gulf",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGpIOUt2TlNVLUtPZ1RQREVjUUNDTHVJeXM3VVdjekdZY1F3SnZTSUpOYjFiM2ROcHdhejQyTjJVaUxJUGFjc3B1RDVXWWtEWlZOREY3SzJZSE55V25xMmRfMDZtOU43aV9wblBwMUp1NV8tZEtOc3h0c0RRcjJYSjZpY19Ra2Z4T2YySl9oTm9ZcG14amlsRXBwRUliQnp3LVNaYlVMdkFBY2dLRG1rM0YtMDh3aUdxalpaMmF6UGJxdw?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-23T00:35:30+00:00",
-     "tone": 0,
+     "title": "Oil\u2019s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 \u2014 BDCO, CNEY, ECO Are Among The Standouts",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRHZqc1V0c2hXeWRDWE5aRzNqVzBpNVhhUVdMTDQyM3lBbWtNaWZGNkswTDlXZjc5bE9hM1VKNkdKbmtNc0FyQzh2bG9CV1pmZUZJdXB6WkkxbUIyM09vZGpadGlrOWhtZW9YUkVkMjFobjZJSDQ0N2I1cUxXLWRJNnEwMzJUeTlxNXdlMDl6dHk4WWQ2MXNXc1dHVzh6Tm1EcHpOX0I3eVp5MzNRMUx1d3ctZlR1S0p6M1lJdFFSTmRwZXdvVVdvM0xsclVOUS0tN3I2di1kYUhEckM4S2hiTFpnZWxFOU5LcWhLZFhjMVJQUQ?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-20T08:00:00+00:00",
+     "tone": 1,
      "political": false
     },
     {
-     "title": "Crude Oil Weekly Outlook: WTI and Brent Test Short-Term Resistance",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZkJVY2VpQ0pwZi01MXdxempWcF9TWFlLS21SNnJSYzA1NEJyQkVxbVdSTVVvSTIydllQZGFmcnNQbDE3M1YxU0xIS0ZweXRMOXk5VXkxVXpXaDVUc3U3X0JDUmRLNkNtelZFc2toUkJEN1ZSc21oVXJHYkc1MjBOc1RwLXQwYzZJNmlaWGt3SlUtdnNiOUV2X3JaUjQ2Uzloc3pmMkgzaDkwa0RMYXhjaUFn?oc=5",
-     "source": "Forex.com",
-     "published": "2026-12-20T14:52:18+00:00",
+     "title": "Oil prices slide after Trump rules out near-term strikes on Iran (USO:NYSEARCA)",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2JzU3FzMXdILUZVRHRQUkRHbU5ZSXlCajkxWWdQVFZKeVNpbThNdTEzVWNzOEFMaW1uYzFWY0lUSkM4bFhoUFlydjc1b0syV2dKaEZ1Q2pud09vRXJJNDF2M1FiOFczY0syQ3NxZjlfQ0NLQzFfRHlrV0xGLXlmb2hQNHg3bm9lZjI1OEpqTVBmWWM4Xzl6TG03ZGtVVDVSZWxZXw?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-24T00:10:11+00:00",
      "tone": 0,
      "political": false
     }
    ],
-   "news_tone": 0.0,
+   "news_tone": 0.33,
    "ex_dividend": null
   },
   {
    "ticker": "XLV",
    "name": "Health Care",
    "group": "Sectors",
-   "price": 181.35,
-   "chg_1d": -0.07,
-   "chg_1w": 2.27,
-   "chg_1m": -0.87,
-   "chg_3m": 6.32,
-   "chg_ytd": 18.54,
-   "chg_6m": 13.71,
-   "chg_1y": 18.32,
-   "sma50": 181.45,
-   "sma200": 162.6,
-   "rsi14": 53.7,
-   "off_52w_high": -4.0,
-   "trend": "Mixed",
-   "momentum": 2.73,
+   "price": 181.96,
+   "chg_1d": 0.34,
+   "chg_1w": 2.19,
+   "chg_1m": -0.82,
+   "chg_3m": 7.01,
+   "chg_ytd": 18.94,
+   "chg_6m": 15.59,
+   "chg_1y": 18.53,
+   "sma50": 181.57,
+   "sma200": 162.77,
+   "rsi14": 55.3,
+   "off_52w_high": -3.67,
+   "trend": "Uptrend",
+   "momentum": 3.09,
    "history": [
-    [
-     "2026-06-30",
-     157.42
-    ],
     [
      "2026-07-01",
      158.29
@@ -17050,13 +17028,17 @@
     [
      "2026-12-28",
      181.35
+    ],
+    [
+     "2026-12-29",
+     181.96
     ]
    ],
-   "signal": "Pullback",
+   "signal": "Leader",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": false
+     "ok": true
     },
     {
      "label": "50-day average turning up",
@@ -17071,8 +17053,8 @@
      "ok": false
     }
    ],
-   "recovery_score": 1,
-   "sma50_slope": 0.98,
+   "recovery_score": 2,
+   "sma50_slope": 0.91,
    "rsi_low_3m": 37.4,
    "news": [
     {
@@ -17123,25 +17105,21 @@
    "ticker": "XLY",
    "name": "Consumer Discr.",
    "group": "Sectors",
-   "price": 118.51,
-   "chg_1d": -0.42,
-   "chg_1w": 0.95,
-   "chg_1m": 1.1,
-   "chg_3m": 8.98,
-   "chg_ytd": 0.99,
-   "chg_6m": 1.64,
-   "chg_1y": -2.5,
-   "sma50": 117.07,
-   "sma200": 115.03,
-   "rsi14": 55.1,
-   "off_52w_high": -4.01,
+   "price": 118.25,
+   "chg_1d": -0.22,
+   "chg_1w": 0.6,
+   "chg_1m": -1.21,
+   "chg_3m": 8.58,
+   "chg_ytd": 0.77,
+   "chg_6m": 1.28,
+   "chg_1y": -2.29,
+   "sma50": 117.19,
+   "sma200": 115.07,
+   "rsi14": 54.1,
+   "off_52w_high": -4.23,
    "trend": "Uptrend",
-   "momentum": 5.04,
+   "momentum": 3.69,
    "history": [
-    [
-     "2026-06-30",
-     116.75
-    ],
     [
      "2026-07-01",
      117.56
@@ -17641,6 +17619,10 @@
     [
      "2026-12-28",
      118.51
+    ],
+    [
+     "2026-12-29",
+     118.25
     ]
    ],
    "signal": "Turnaround",
@@ -17655,22 +17637,22 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": true
     }
    ],
-   "recovery_score": 4,
-   "sma50_slope": 0.87,
+   "recovery_score": 3,
+   "sma50_slope": 0.88,
    "rsi_low_3m": 34.8,
    "news": [
     {
      "title": "I Looked at the Top Holdings of 4 Popular ETFs. These Consumer Stocks Kept Showing Up.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNek1FOUI1TUhsWkJGV3A0eEJFdUJpVmhlaHd5WWMtaUFuUV9tLUdPRnIyaTQ0bERmSjYxX0VvWGM1OUJDUWVaYVhNampsbkVRUE1YYnhCdlBiYklqM2wtMmdqMlNZVmRLU3pVOC1xbUpOZzV1YVp4SmtCaEtTMlVPZ0Z1dWJZYzVLTlAtbzhZTUIyeVlUc0dOLXlRWVFXanAzTjVWSlhR?oc=5",
-     "source": "Nasdaq",
-     "published": "2026-12-20T19:20:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQmNBdnhEdk1XSlFlRlAzVTRNMlZ4MlVCX0pNdnkxUkRzLUdrZHctUmljUkt0TWl5X2NhVHZWaEoxUFZiRVd6MUJVSEZmRWROeF9ZMDJNVEx3YUNJTHBQb3lzR3A1UjVvTTlwcXlLdzlLanRUR3MzUGZfaWlCM3RwNmJVbzRZYnRweTlDVW0wQjZZTTVoYzN3bkhB?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-20T08:00:00+00:00",
      "tone": 0,
      "political": false
     },
@@ -17683,19 +17665,19 @@
      "political": false
     },
     {
-     "title": "Consumer Discretionary ETFs Split as Mega-Cap Weighting Drives XLY Gains Over RSPD",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oOTNVaHJHb2Q0czFGN1NuV1ZQbmFwVWhOcUY5V0tGMDZ3bVg4S0lBN2pwU1FJVmp4T0ZSUU9oNUk5YnFLYWRFVGh6cHBhY1lyRGFuMmQ3WGJLa0k0YTI4SS1naFBWV1U2a01wWmhOMU4wb2F2aXc?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-21T15:55:00+00:00",
-     "tone": 1,
-     "political": false
-    },
-    {
      "title": "Why Consumer Discretionary ETFs Moved In Opposite Directions - State Street Consumer Discretionary Select",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTdDOVBJOVlwZWFxbk5YSy11eDBHUzFNMlp3djROQ2FkVlB4Si10SGg4WWxRRUFFR1FkRWxha28xQjBKdW91Q1gyWml1ZzFRN2hIVWtjRjZSQ3Yya25mb2h1S2EzZEM3VlpwQ1d0WnZiWjRuaURsRjliejFJNzNEYTVPQTBMSUZXT1puZUxZWVNzS1haSFdPMFJmSzBGWXZ4OXBtUTNqUUV0aWhaNldBZldKVkI5Y1Q4THRVUUlnSkhpdnVXeHZPcGtfYw?oc=5",
      "source": "Benzinga",
      "published": "2026-12-21T15:22:33+00:00",
      "tone": 0,
+     "political": false
+    },
+    {
+     "title": "Consumer Discretionary ETFs Split as Mega-Cap Weighting Drives XLY Gains Over RSPD",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oOTNVaHJHb2Q0czFGN1NuV1ZQbmFwVWhOcUY5V0tGMDZ3bVg4S0lBN2pwU1FJVmp4T0ZSUU9oNUk5YnFLYWRFVGh6cHBhY1lyRGFuMmQ3WGJLa0k0YTI4SS1naFBWV1U2a01wWmhOMU4wb2F2aXc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-21T08:00:00+00:00",
+     "tone": 1,
      "political": false
     },
     {
@@ -17738,25 +17720,21 @@
    "ticker": "XLP",
    "name": "Consumer Staples",
    "group": "Sectors",
-   "price": 89.29,
-   "chg_1d": 0.31,
-   "chg_1w": 1.18,
-   "chg_1m": -2.28,
-   "chg_3m": 9.62,
-   "chg_ytd": 18.33,
-   "chg_6m": 7.6,
-   "chg_1y": 17.68,
-   "sma50": 89.12,
-   "sma200": 83.94,
-   "rsi14": 52.5,
-   "off_52w_high": -2.69,
-   "trend": "Uptrend",
-   "momentum": 3.67,
+   "price": 89.12,
+   "chg_1d": -0.18,
+   "chg_1w": 2.14,
+   "chg_1m": -2.86,
+   "chg_3m": 9.99,
+   "chg_ytd": 18.11,
+   "chg_6m": 9.09,
+   "chg_1y": 17.29,
+   "sma50": 89.17,
+   "sma200": 83.97,
+   "rsi14": 51.5,
+   "off_52w_high": -2.86,
+   "trend": "Mixed",
+   "momentum": 3.57,
    "history": [
-    [
-     "2026-06-30",
-     81.7
-    ],
     [
      "2026-07-01",
      81.93
@@ -18256,13 +18234,17 @@
     [
      "2026-12-28",
      89.29
+    ],
+    [
+     "2026-12-29",
+     89.12
     ]
    ],
-   "signal": "Leader",
+   "signal": "Pullback",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
-     "ok": true
+     "ok": false
     },
     {
      "label": "50-day average turning up",
@@ -18277,101 +18259,32 @@
      "ok": true
     }
    ],
-   "recovery_score": 3,
-   "sma50_slope": 1.24,
+   "recovery_score": 2,
+   "sma50_slope": 1.1,
    "rsi_low_3m": 33.0,
-   "news": [
-    {
-     "title": "Should You Invest in the Vanguard Consumer Staples Index Fund ETF Shares (VDC)?",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTFXRnN3dnRJQU8tOXJRcFhLbXE3OXNmU0VQVS1VbGZXeTRGVDJOSm1uY0RYZ0JoazVFQ0diemdfNWMzYkJVMWhSTlN1YWRnNkpNWlQwd1ZOWmpRbkFrZHZTRDlQNVlwaXo0Ym5oSjMxeU5RRENuMG1KLVVmZW9IT2Jua1VLOWF2RFoybzZJVzhzczJpVDNPd1JnVnNxbWppUmhCWFRn?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-22T10:20:02+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "11 consumer staples stocks stand out for dividend growth as 2026 ends (XLP)",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNVl2aWFTTDVrWE1VRXhtbjc2NVBwN1JINGJRaUlPMjduaGhyaXRpRVdBb05rTTJNcW80RTMxd0c5N002NTRYMGtPZGdma1ZoSkM0WDlwaUh0cmx6RmVQX0xEZ1BoR1R3ejRBTWhHZkFONG9id2VRREZ2andYcmxFSm9oM0RGNldENm1xbTlzY3h6UVQwcGkzMmhjeHNPeU50QTladlVuSmVMbXM?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-21T15:26:38+00:00",
-     "tone": 1,
-     "political": false
-    },
-    {
-     "title": "Amid Tech Volatility, Investors Turn to Consumer Staples",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3MzRTB5c3dVaUNHQ3hNNVZtcVpGdHpEbHBXcDVfZUc1UEVKY2VMajl5R0F2Wm5OazNNZnBkU2k0a2pCbHhSMm1XbnZkbFRhMWhDakV4dHg4Z29XaDJrU3I3bmJiZWIydmJyd2JRYkNWcEFWeWtHVTRxckdGM1ZqUFlSSWJBTE10ZV9ib2hQdGpFaDdmZ2g1SWtRSlFLeE5jbHc?oc=5",
-     "source": "ETF Database",
-     "published": "2026-12-21T19:29:19+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Buying Kraft Heinz Stock Now With Plans to Get More at This Price",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlplWDBHenJ6NXFRc0NMdUZQVWV0U2VMRmlZLXNZSGN6b0x6djQ3c3RCVnBtSy1FY0phQXZsNG5wN2xGQlIxSU9QaWNjR09qa1Jmb2hyU2ZfbUVNc2FNWHdFeFNCeE40QnhJVG1oVUpPZHdsc0l4bW1jeHFvdTNNYm9FMHVfMFo5N2wyRVJpRm52UlRKcXIwUWgyQWZCMmh5SFd2WTZB?oc=5",
-     "source": "RealMoney Pro",
-     "published": "2026-12-22T14:00:00+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Wall Street's Consumer Staples Trade Takes a Surprising Turn",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZEpvWGh4UVlxRFVMRGZaWjZndDgweWtLNW5MaEJYeWJpZExDcE1vQlBNdy1WcmNSUGpDRGJiWW9fdEpQbkJzVWwxampJc0VoZEk4b19RT1pERVhYN2VuZV9YcGxJSVhLYWFKUTBrZWNSbkNyVHdtVHBWM1Uxb0o4Yk5jdGJYZWtTTl9lbkdSTjR6RS01ck90SUZLX0F4SEZxeVhkeEowMjVuSkdZOXNWcEl4enZtaEl4cVdMYg?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-28T16:54:34+00:00",
-     "tone": 0,
-     "political": true
-    },
-    {
-     "title": "Noteworthy ETF Outflows: XLP, CL, TGT, MDLZ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50cWdfdlZHRUVfV3Z0YnQ5RlROMm8zU3VvMXFVcEpkMWQzSFBvR0hkWXZpVzltVXJXdXFfajNneFlOY3c2U1NHM1VTNFlSNnVTWEgwWVZPMHYwSFFKSVV0YmRYQ1pBVHJ6VW9xdllPQ1hJcDZrd0V3bzU3OA?oc=5",
-     "source": "Nasdaq",
-     "published": "2026-12-21T15:55:00+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "10 foreign consumer staples stocks with bullish Quant Ratings heading into 2027 (XLP)",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmZXbWoyd3QwbHpzUV9NZ3N5Y1c2aVVndDNyRlprWnN6Y0psODcxYlVsTjNxNi1IMFVsR2s3MmRiSmo2RUQ5b3NkVXZSMWNTVlY2eER0Uzg0VlpvOWN2WHJZRHJMR2MxTG9CWkVfclB4TnVBTFZwajJHWGdJa2JJY1lsRTN6QnAtSFpTT2JxTEl1MGlKUHVpV2VZNHJGenVwaV9qRkZwTFYwY1FqWGhDQS0xWmpQYzhW?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-23T17:03:17+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Is Invesco S&P 500 Equal Weight Consumer Staples ETF (RSPS) a Strong ETF Right Now?",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUtsQjUwX3MyeTFUNGpRdmNYalM0WGYxX2JfT2RyN1RrZTNpQ042ZktuZUE2cFVKaTNYYlAyOTc5U3JOSEZLWUpqdDUtZE9pV0JLZlJqc3FTWTlyN3hPeEd1S0hfaEZyRWRIRkl0QzVzN2RucU5INUNzZXlRbnVMWTNBbHlwbVAzQ05QUE5kY2N2cUNaLWc?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-22T10:20:02+00:00",
-     "tone": 1,
-     "political": false
-    }
-   ],
-   "news_tone": 0.25,
+   "news": [],
+   "news_tone": 0,
    "ex_dividend": null
   },
   {
    "ticker": "XLI",
    "name": "Industrials",
    "group": "Sectors",
-   "price": 169.66,
-   "chg_1d": 0.0,
-   "chg_1w": 2.55,
-   "chg_1m": 4.46,
-   "chg_3m": 0.85,
-   "chg_ytd": 8.61,
-   "chg_6m": -6.61,
-   "chg_1y": 8.94,
-   "sma50": 165.93,
-   "sma200": 171.35,
-   "rsi14": 58.0,
-   "off_52w_high": -8.49,
+   "price": 169.05,
+   "chg_1d": -0.36,
+   "chg_1w": 1.38,
+   "chg_1m": 2.44,
+   "chg_3m": 0.28,
+   "chg_ytd": 8.22,
+   "chg_6m": -8.19,
+   "chg_1y": 8.75,
+   "sma50": 165.96,
+   "sma200": 171.38,
+   "rsi14": 56.5,
+   "off_52w_high": -8.82,
    "trend": "Mixed",
-   "momentum": 2.65,
+   "momentum": 1.36,
    "history": [
-    [
-     "2026-06-30",
-     184.13
-    ],
     [
      "2026-07-01",
      182.27
@@ -18871,6 +18784,10 @@
     [
      "2026-12-28",
      169.66
+    ],
+    [
+     "2026-12-29",
+     169.05
     ]
    ],
    "signal": "Neutral",
@@ -18893,17 +18810,9 @@
     }
    ],
    "recovery_score": 3,
-   "sma50_slope": -0.42,
+   "sma50_slope": -0.3,
    "rsi_low_3m": 30.8,
    "news": [
-    {
-     "title": "State Street Industrial Select Sector SPDR ETF (XLI) Stock Price, News, Quote & History",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3UHdObDBhVHpDb0VNOWVDRlphZnJ0NGg1b1dzMGt3TVE5SmtnUkx3M3ZNa3pSN0RrWU5CLUxlYm5abzVxbG5qM0QtdlBuS0RJ?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-24T18:00:00+00:00",
-     "tone": 0,
-     "political": false
-    },
     {
      "title": "10 overseas industrial stocks to watch as global markets head into 2027 (XLI)",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM09IcmNkb3JLVGUzUDJyalhGU09IM1RtTUdQdHZKM00wMjREalAxZF9XcHlWUmplLTg3WW1fMjhtcUpGR3BCQXFwRmVYMGtfN2dpU0NteW9tUkVtTHNqNktkbmNYaUlGODBremhyWlNHSEw3Q2JxSTR0cXdRdXZhZFh5NjdjcHRSZjVCblV0WUlialc4NFl0STdxazFyN1RtTjBoRjJvVXY2VllkeGc?oc=5",
@@ -18913,72 +18822,60 @@
      "political": false
     },
     {
-     "title": "Notable ETF Outflow Detected - XLI, DE, BA, ETN",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGl3SzdIeVlua1BRQUNMbXpnVW9Hc29CMzFxaS1yRDM1blFJTmpsbVMtZEk5cXBzZUhnb2FyMmQxX25LTl90RTVGZUhiMWNwczg5X2lvVmlvVnJudVphdExDbTkzNm1zNmI5MDh4elpBZFpwR1RrdDFxR2Zpc2thelZ3?oc=5",
-     "source": "Nasdaq",
-     "published": "2026-12-22T15:57:00+00:00",
+     "title": "How Is Nordson Stock Performance Compared to Other Industrial Stocks",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlEzQWFIcEJkYnlITDN3dGxxemFjUGdfWWpnOEw0dWNEZzdLOURRZG13TGtvc3hyMUpxeVlBeDhkbWdMZmF1ZTVyUGJmWndubk1KMFRjZ1hKUnVwZU5PQUNmcTVsNERPdDBQcWlNdjM0UXg4Tko2bXNTNHF2cy1XLXRiOFhkb3lwd2xkcUdTVTM2eFd4ZUNMZUw5aDVjQ05xMjM4MUx6ZnM?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-22T10:18:03+00:00",
      "tone": 0,
      "political": false
     },
     {
-     "title": "The Big Four Recession Indicators: Industrial Production",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2tsbk5zaHRvVk13dzdkMTVlOVdRWU1maUQ5NVJTeG53dXpSTWhhMndCVXhpS2Nqc1hQeWhWTklJX25ENUhBZ0RxdTFqdjBNbUwxMU9WX3R4cHhwX2htQnkzYUFIY1JfZUUwNGY1WFBZRExoRGQya1BVQVNHcUNia3ZJaGlYZVZTc2Z6d1htY2JWd092Rmp3SGFoQnlNX0lrVjRJVVhFSkVpWkdRcDF3LWRWM0RVZV9X?oc=5",
+     "title": "These industrials stocks earn top A+ dividend growth grades heading into 2027 (XLI)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeFFLOEdBbGtScmhqaFVNbEc3a3FZXzBzRmdBeUVseTN0dXQya0JJN291TXNLc1lDOHRoaDJlWlJPbUdxLU5GQklRWTF4WlRPWVRyMGFJREJCSUJ0cS13SG14YTN2UTFMNVlvd2tOc21RUHZhb0U3d0NBY3RTN3cyd01YMDAzZ0ZSdHdpVE5sWkpta2NVWmRjS3NTZEZieUtmMGJOdDI0QThDQkpxWHpMajJqVlg?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-19T04:05:00+00:00",
-     "tone": -1,
+     "published": "2026-12-21T08:00:00+00:00",
+     "tone": 1,
      "political": false
     },
     {
      "title": "Richmond Manufacturing Index: Activity Mostly Flat In December",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeGZFb1RSbmdycVp5eVozX3luSHZBUWFaYmo0aGdJN1diMDYtMU5xbDRxU1NzVTVlMFJVQzVRQnRoelJMUGZlM08yM0U1NHFCMmNIcDZla1dzc0lqbGJ3bm5lVGppRktEZWh0NFZfc2NTU1RZWkZ1T21CNGFtQXlFRjdzY0d1ellOQXFWUUFyUm10SlIwbkR3Ny1JWWc0ZW0wbzdQdUdRdlpDRHJ2ZjREMFdNbWR2cjcxbXd3Vk9R?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQnAxb0VwVTBoc1RHUWJYYkdnajhPS2YtRTJMS3hDbE5oZG5HWkJ4RVVPVGpwMnVPUmZ3WS1RWmpMclZCVWdEenJ0Mlp6ZjhLWTR1NUFzemw1R0JtRUNwcHBudEk2RnBIUDhHblpmeU53Q3d1dDVVdmEzTTlXWk9qNWNqUUtNcllOWHhrM2Jpb3MzUU1zMFZaOHRsaU1vakRuX0R1T0kxYTVudDhUMVBJU1BITmFtTGdKb1VHaXVSY1JPZm9OTFE?oc=5",
      "source": "Seeking Alpha",
      "published": "2026-12-23T03:20:00+00:00",
      "tone": 0,
      "political": false
     },
     {
-     "title": "Kansas City Fed Manufacturing Index: Continued Growth In December",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWVBvazR0TDBfdzBnaFhyMk9tOEpPcHNjeDlFVjNzeUNtaVlNamVtaTRnUEpSRl9DWFg5UUJ4OWtGX29zZ2hrQVJDY1ZyVVpDUnBtWWlGUlE0N0xMQnFPaERCSndGcUxveXNkR1FlZGtneWNuR2YwR3d1X1FNdmNpdGw3R3RGZjk4cHRfTXllUUlROGw4dkdjZF9QdlF5RzFVejk1LVBPN2VCMVhtSUFpM1dMWVNxRlhUYXdXekFfSm1XUQ?oc=5",
+     "title": "Dallas Fed Manufacturing: Activity Accelerates Despite Weakening Business Conditions",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3pwSjg1dmpxVlNsYWV3U1RUZFJuVFlUOEFORXZZTlh0TFVRSzBaTE5LcTdsWEN3YVlKR3BfRW16OWt0UF9ndGFyY2c0VmF2YzVJWGJOWERzYllyVjhYN0x2VV9HQjM0M2poVDNuSmtfUDNCcEZvc21pZDFvOW5PRWYwTmNmdy16MXBxd3FDTlUxSzFsSFZBc2NnaVBReEZCT0tWa09jWUxhRjM5Q2FBOGFVZG03RnQzWDBYQUVMZWZfZw?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-19T08:00:00+00:00",
-     "tone": 1,
-     "political": false
-    },
-    {
-     "title": "Philadelphia Fed Manufacturing Index Reveals Slower Growth In December",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUzVVVGNXMDhtSFVpTVJZQXFCOTZTSFN5ZGZ5NHJxZGhrdGdMQUxkNUJ3R0JiY2pNRjE1b2x4U0F4dHRHeWNkRFJoY1U1SWIwclZsZG9feDBBbHVVYUhOeWpyakx2TzZBZFdyZFBCM2ZoREV1THVjWHYybGFZOGFHVmRoT0hxLU1KSjVKa1J6MW15VU93b1Ata2dKVUQxRWVOcG4yNjdCa2FYLWRKeXZkWTYwUjJKVXlLTzVYaHJxc2FVMkpSYU5abVN3?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-19T08:00:00+00:00",
-     "tone": 1,
+     "published": "2026-12-29T18:05:00+00:00",
+     "tone": 0,
      "political": false
     }
    ],
-   "news_tone": 0.14,
+   "news_tone": 0.2,
    "ex_dividend": null
   },
   {
    "ticker": "XLB",
    "name": "Materials",
    "group": "Sectors",
-   "price": 49.87,
-   "chg_1d": 0.28,
-   "chg_1w": 2.7,
-   "chg_1m": -1.81,
-   "chg_3m": 1.64,
-   "chg_ytd": 10.42,
-   "chg_6m": -0.29,
-   "chg_1y": 11.1,
-   "sma50": 50.68,
-   "sma200": 50.38,
-   "rsi14": 50.6,
-   "off_52w_high": -6.71,
+   "price": 49.94,
+   "chg_1d": 0.13,
+   "chg_1w": 2.22,
+   "chg_1m": -3.46,
+   "chg_3m": 2.54,
+   "chg_ytd": 10.57,
+   "chg_6m": -0.49,
+   "chg_1y": 10.59,
+   "sma50": 50.67,
+   "sma200": 50.39,
+   "rsi14": 51.1,
+   "off_52w_high": -6.59,
    "trend": "Mixed",
-   "momentum": -0.09,
+   "momentum": -0.46,
    "history": [
-    [
-     "2026-06-30",
-     50.18
-    ],
     [
      "2026-07-01",
      50.37
@@ -19478,6 +19375,10 @@
     [
      "2026-12-28",
      49.87
+    ],
+    [
+     "2026-12-29",
+     49.94
     ]
    ],
    "signal": "Neutral",
@@ -19500,7 +19401,7 @@
     }
    ],
    "recovery_score": 1,
-   "sma50_slope": -0.16,
+   "sma50_slope": -0.19,
    "rsi_low_3m": 30.7,
    "news": [
     {
@@ -19528,10 +19429,10 @@
      "political": false
     },
     {
-     "title": "Should You Invest in the Vanguard Materials Index Fund ETF Shares (VAW)?",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0NBcDZGUWh4eHQtenBSb19TaVlmSFVBcDBTUlRJNGtwNHkyNVNjQ1NrQ19Cd3BXaDA3ODhxcnF3aXlmaFZzSnBzeUxYclRwWEI0bkMtNFozQUxWcTRtdmg0QXNCT0Rhb3BYV3RnXzdFWjJCT0gxRXR2bzdSQlpNX1pyZVNSam9Ucl9BREQ5SnJMNF9UcVhpNnZuZzBIMmVWNkRv?oc=5",
+     "title": "International Flavors & Fragrances Stock: Is IFF Outperforming the Basic Materials Sector?",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFFNZ1h0QVE5ZVQ3OTdOWEFGOEF2RndId1Y2eEZ4TWNzVlRrcm1HVTV2c01iQXp6azZuNmhFSEJtZEhpTTVBSmNTY2tuQ0ZIUk00LURKazJmT3drZ1RFalJ5MFloVHpUU19qZ09ETG5NZUI2SzdUazdXUHA2YzMzdGlZYmhJVld1ZFhGcUFtRXduUEVfczJZdFcxbFZubzZwRU9JdVltSzE5NFk?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-25T10:20:02+00:00",
+     "published": "2026-12-20T11:19:19+00:00",
      "tone": 0,
      "political": false
     },
@@ -19544,10 +19445,10 @@
      "political": false
     },
     {
-     "title": "International Flavors & Fragrances Stock: Is IFF Outperforming the Basic Materials Sector?",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFFNZ1h0QVE5ZVQ3OTdOWEFGOEF2RndId1Y2eEZ4TWNzVlRrcm1HVTV2c01iQXp6azZuNmhFSEJtZEhpTTVBSmNTY2tuQ0ZIUk00LURKazJmT3drZ1RFalJ5MFloVHpUU19qZ09ETG5NZUI2SzdUazdXUHA2YzMzdGlZYmhJVld1ZFhGcUFtRXduUEVfczJZdFcxbFZubzZwRU9JdVltSzE5NFk?oc=5",
+     "title": "How Is Amcor\u2019s Stock Performance Compared to Other Materials Stocks?",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU43cnhwaFZLUGk2Ui1WODlMRnZfNXdBMnA0d0RWTU1yRFAteGZGRlN1dG9hUERzOGRib0ZEVnpjVzJkWi01MjR2MVpRSzhjTlBaMHVhY2xnMEZKSF9ES21EczAzNjVsNnlUaGRLazM3UWtkRFVCTmEyMlNsUW9jUUVpMm9WVU5SdTA0MzMyRGotdGszUl9QeVFiM3NoM0FKZHE3WjJR?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-20T11:19:19+00:00",
+     "published": "2026-12-22T09:10:56+00:00",
      "tone": 0,
      "political": false
     },
@@ -19560,10 +19461,10 @@
      "political": false
     },
     {
-     "title": "How Is Amcor\u2019s Stock Performance Compared to Other Materials Stocks?",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZU43cnhwaFZLUGk2Ui1WODlMRnZfNXdBMnA0d0RWTU1yRFAteGZGRlN1dG9hUERzOGRib0ZEVnpjVzJkWi01MjR2MVpRSzhjTlBaMHVhY2xnMEZKSF9ES21EczAzNjVsNnlUaGRLazM3UWtkRFVCTmEyMlNsUW9jUUVpMm9WVU5SdTA0MzMyRGotdGszUl9QeVFiM3NoM0FKZHE3WjJR?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-22T09:10:56+00:00",
+     "title": "ValuEngine Weekly Market Commentary",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQzUtRFlZNzZfZ05Kamt1RE5UR0JSczZYM2hscmptNmJDdFF3bXl5blRYTE9EZjNSQkUwUW9YMDFFdlk5VVRFdE9JU0RyRmVEZGY1bFVZMHpTSHFNVTZnczl6LWhOeWJ1TEM4UXRMRUNJWjFZV2RqNDVrVkt6N1VFN0t3?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-21T08:00:00+00:00",
      "tone": 0,
      "political": false
     }
@@ -19575,25 +19476,21 @@
    "ticker": "XLU",
    "name": "Utilities",
    "group": "Sectors",
-   "price": 43.63,
-   "chg_1d": -0.14,
-   "chg_1w": 2.37,
-   "chg_1m": 0.87,
-   "chg_3m": 12.07,
-   "chg_ytd": 4.0,
-   "chg_6m": -3.71,
-   "chg_1y": 4.9,
-   "sma50": 42.89,
-   "sma200": 43.32,
-   "rsi14": 58.7,
-   "off_52w_high": -5.92,
+   "price": 43.54,
+   "chg_1d": -0.21,
+   "chg_1w": 1.63,
+   "chg_1m": 0.38,
+   "chg_3m": 10.55,
+   "chg_ytd": 3.78,
+   "chg_6m": -2.47,
+   "chg_1y": 4.75,
+   "sma50": 42.92,
+   "sma200": 43.31,
+   "rsi14": 57.4,
+   "off_52w_high": -6.11,
    "trend": "Mixed",
-   "momentum": 6.47,
+   "momentum": 5.47,
    "history": [
-    [
-     "2026-06-30",
-     44.64
-    ],
     [
      "2026-07-01",
      44.08
@@ -20093,6 +19990,10 @@
     [
      "2026-12-28",
      43.63
+    ],
+    [
+     "2026-12-29",
+     43.54
     ]
    ],
    "signal": "Neutral",
@@ -20115,22 +20016,30 @@
     }
    ],
    "recovery_score": 4,
-   "sma50_slope": 0.87,
+   "sma50_slope": 0.84,
    "rsi_low_3m": 29.4,
    "news": [
-    {
-     "title": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ0ZXNjlLSlppNzBwamdPTzhFZHZlb3F5cUoxVHhaY2UxRHVWbkNqZlNkVU1nZFFGTExJbVJHRzBmUHUyUHFvdTFpeTdsSW1jdk5jWGF4aUxVY3J0OHFFYWdOQUdSZFdVR0FkbUpGaFhTaXNWQ3lmVUVpMVdoWTZCVWh5MzN0LXRxYjRtYVR1QTRLUFRZYXRlaHEwOVRsbmMzWldESkpaWnY1SDl0UTlMZnB1eVktQXItSVFUWmgxbVZGdllWcUlKRGxpdE4zUHptdnFYdWw3SjFvNU13QXJybzFKN1QwV210NEsw?oc=5",
-     "source": "24/7 Wall St.",
-     "published": "2026-12-21T18:43:00+00:00",
-     "tone": 1,
-     "political": false
-    },
     {
      "title": "National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end (XLU)",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ091ejdSbmM1WENjcUg1RWRHNTB3bkw5Z3NOaG1vaktUbE94Q2pNenNwUHZYYjgyNzM2dkQ0UmJBWGhjQ3FNZG1XTUtZdjRSLTZLTkg4am5pdHJNWnZISkRIQXMwbW9MWGoxemZSVHpEY3ZMaUgxc0ZpUGpIVVUzYXRTR09DdVU1MGFkZFlBdXRvSHNaWTctTkhlZjU5STdxRUxDRjVvXzVOcTE2VmJHUHFqTQ?oc=5",
      "source": "Seeking Alpha",
      "published": "2026-12-24T15:00:51+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUFZ0STRVME9STzZNVUpJUEhoSmZYR3F0cDVfc1V0UTBNd0lPbUhPUkNzTUpzVTVDcks5Z1h1Zm1DdDNHU3hsWFJDODhvbHB6Vkh5X1hNMVJRS3ZNcmdVOFlZendlemlNY3pYd0REZkFyem02U2R0SFV3M2VGSm1fVlAzWUVFWHZ1dEJGMlVUZ3Nubkl6SjA4TWJmWS1vNmo0ZUVhYWpiVFhPdXVYWlNVU2hKTEN6X1hjc1gwc01wSk5Nai1FMU8wWjU4enRGek1wdzVKOTRWV1g4Vnl2NmdNRDJ4QjJ3dXRzWVRlRkdXcGV3UWM3Y0FSUF9XS1paR2VnRW9IZkNldWpPenpxNUgwdEpUcF9TNXViY0hZ?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-21T08:00:00+00:00",
+     "tone": 1,
+     "political": false
+    },
+    {
+     "title": "If the AI Bubble Pops, These 2 Defensive Sector ETFs Are What I\u2019d Invest In",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0ZXUDdDcTFJLXJBMVFLYldCN1pXaElHWUdtZE15UFNGUnpIZGJwNnh4WlB2SlF5WXBlOFU2RkFVRzdiQVl1SjZJTUxmTjlNWE1IbG1EOFlZeldxaktha3hjWWlsN1JHWlJjZEpZNVlnSzdoeG9PZzFrMlE3RFVxYzNJcTZJeTdWWTlTRFFiLXR3SDVXVHg2enlzcU9BajZrODdnbTNCOVU3LWMtU1JZWFREMlpReWNweU80aVB3?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-28T15:07:00+00:00",
      "tone": 0,
      "political": false
     },
@@ -20152,16 +20061,16 @@
     },
     {
      "title": "If the AI Bubble Pops, These 2 Defensive Sector ETFs Are What I\u2019d Invest In",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfanhRZ2lCRmlSXzZJdi13TFJTajllbC0wTGhnbXIwSmd6LUxVR3UtX3QzVzdPdW11WE4xX2gyek52Z0U4U2V1c0NhT1VxYzZYQ2NIRnBYZk92VWhkQnFsY2pRMTJnU1VzaUxqbXp1UC1SSk82MlpRV3lWWkw?oc=5",
-     "source": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NNTBGanlmb2FnUmNGeWs5SmZ6WGhpVW1XT0FTZ2lYeUhsWUdGX3Nnb3N0Mm9QVWoyV3VsUUQ5Qkl5RmI3RXhtN1l1ZEk3UjJ1c1FvOW9LcEpEWmlNOTZnLWp4R1FrMTFESUhURC1kS3BpcGxXcFppdA?oc=5",
+     "source": "AOL.ca",
      "published": "2026-12-28T15:07:09+00:00",
      "tone": 0,
      "political": false
     },
     {
      "title": "If the AI Bubble Pops, These 2 Defensive Sector ETFs Are What I\u2019d Invest In",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Hb1VHRzlmNXlqZ1k3d045RG9WWDdfNmVFbnZTQUxkakw4OGtYODdoRGpXUmdtcDdNbDY1cDdrSG5qeVBWZ1U2VTNrTHNRQXlFRFh5QnhFcEpSenZSQjhFSXBHZ3I4Sjdkd0llZkFvNGhmb2EtMmhzbkJn?oc=5",
-     "source": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfanhRZ2lCRmlSXzZJdi13TFJTajllbC0wTGhnbXIwSmd6LUxVR3UtX3QzVzdPdW11WE4xX2gyek52Z0U4U2V1c0NhT1VxYzZYQ2NIRnBYZk92VWhkQnFsY2pRMTJnU1VzaUxqbXp1UC1SSk82MlpRV3lWWkw?oc=5",
+     "source": "AOL.co.uk",
      "published": "2026-12-28T15:07:09+00:00",
      "tone": 0,
      "political": false
@@ -20175,32 +20084,28 @@
      "political": false
     }
    ],
-   "news_tone": 0.14,
+   "news_tone": 0.12,
    "ex_dividend": null
   },
   {
    "ticker": "XLRE",
    "name": "Real Estate",
    "group": "Sectors",
-   "price": 45.18,
-   "chg_1d": 0.02,
-   "chg_1w": 2.98,
-   "chg_1m": 4.01,
-   "chg_3m": 10.33,
-   "chg_ytd": 15.7,
-   "chg_6m": 2.41,
-   "chg_1y": 15.53,
-   "sma50": 43.27,
-   "sma200": 42.85,
-   "rsi14": 70.2,
-   "off_52w_high": -0.01,
+   "price": 44.83,
+   "chg_1d": -0.76,
+   "chg_1w": 2.04,
+   "chg_1m": 2.56,
+   "chg_3m": 9.51,
+   "chg_ytd": 14.81,
+   "chg_6m": 3.68,
+   "chg_1y": 14.42,
+   "sma50": 43.34,
+   "sma200": 42.87,
+   "rsi14": 64.0,
+   "off_52w_high": -0.78,
    "trend": "Uptrend",
-   "momentum": 7.17,
+   "momentum": 6.04,
    "history": [
-    [
-     "2026-06-30",
-     43.24
-    ],
     [
      "2026-07-01",
      43.39
@@ -20700,6 +20605,10 @@
     [
      "2026-12-28",
      45.18
+    ],
+    [
+     "2026-12-29",
+     44.83
     ]
    ],
    "signal": "Leader",
@@ -20722,7 +20631,7 @@
     }
    ],
    "recovery_score": 4,
-   "sma50_slope": 1.48,
+   "sma50_slope": 1.49,
    "rsi_low_3m": 22.9,
    "news": [
     {
@@ -20742,19 +20651,19 @@
      "political": false
     },
     {
-     "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbThZXzQta1BOQWVKSFNweFNiampqeDlMaFU0dVNhb05rYVM5b09lSnhzVGk4NTY5bkQ0QWR0aVBnamQ0MnhZV0dHY29qWGtSUUFVanE1RnV3VUE1OTF0eGRPd2NlQ2IyeWxRZVlpUHFrVHFwQjl3M05tT21lckhzcVVNQ1ZDRzdNV21IWkxJR1pmQVFPTXU2WFZwX2cwUnVrNkZkTmJSU240WVFFQWJEeVhGZFRCLUw0R0hKc21TT1BZejNWUjZPVEthYzV2bkkyRWw5bjdjSzFNQk9oSkE?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-19T08:00:00+00:00",
-     "tone": 1,
+     "title": "Kimco Realty Stock: Is KIM Outperforming the Real Estate Sector?",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFlDWS1GRmRWempFVWFueFZCMkYtUHdGSnp6a3o4enF5Y2JxZVAyY0FpcFNrWklXZWowY2VRTXV5YlRRbURyLU1IZ2RnYmRtb1N5SVg1czk0b1EzRmpWdFBiaWdiMjM1SEhyZkJmSklVdDUzYjZPZUNnUUpqc2o1MXlyVTBobUd4Q05pSG5VRXpGN29ZS1hjN0stTlNZdGc?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-23T12:09:46+00:00",
+     "tone": 0,
      "political": false
     },
     {
-     "title": "META_TITLE_SECTORS",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nSERQQVRveU9INHo3SS1sSXV6MEFLSnRtb2c5TDJMbGQ2V05RUHZRUGEwU3dPSVN4RkUyanJwWTBMU01CNW11NWtkcjNDbDAyN0dibVVCYWZRUQ?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-28T01:48:49+00:00",
-     "tone": 0,
+     "title": "Real Estate Stocks Rally as Data Center REITs Surge and 2027 Outlook Brightens",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzhwYkZ6RDk2OVE2ZmtmSGQtUTNtY0RkakJYQi12bC1qR3VtT2pXbHYyOTFnclJUUkdwdkZaTmk2eVhwSE14VG5zb2VTbVludUlqSUdkaGpPZ0RPZ0pMT1U0TmRLUjBvVTBiUWxScFdyY3Zqa1c5Y2FicDdmb29mYS05d3ZwWlFVMkxaV0szQjBZNnIwTjVWQ0twUHh5cEtlMGxIUmpydXJaLUh5MlVkZFpEdTA5UF9D?oc=5",
+     "source": "citybiz",
+     "published": "2026-12-21T05:21:01+00:00",
+     "tone": 2,
      "political": false
     },
     {
@@ -20782,40 +20691,36 @@
      "political": false
     },
     {
-     "title": "Kimco Realty Stock: Is KIM Outperforming the Real Estate Sector?",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFlDWS1GRmRWempFVWFueFZCMkYtUHdGSnp6a3o4enF5Y2JxZVAyY0FpcFNrWklXZWowY2VRTXV5YlRRbURyLU1IZ2RnYmRtb1N5SVg1czk0b1EzRmpWdFBiaWdiMjM1SEhyZkJmSklVdDUzYjZPZUNnUUpqc2o1MXlyVTBobUd4Q05pSG5VRXpGN29ZS1hjN0stTlNZdGc?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-23T12:09:46+00:00",
+     "title": "Citi expects REITs to deliver 10%-15% returns in 2027, names top picks (VNQ)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQkhUMGQ4em5QU19JWW5mRl9rRVpWZFdETGpKTkxqc3pBZWlmelpBNlpMWl84ak45Tk1XVE9mOC14NkdQclRjdm9fcXJocnBXS2U3cldYajVPU0wxZjAtcC1RU3JSTXlsZDlLaUNhVmYzS2NlN3ZSTTNwRzZ4b2hydGptUndNamZNVk9qZWxlaDFJU2VySHl2U2FnNE9IRmE0Wmh0Ylludjc?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-22T14:16:35+00:00",
      "tone": 0,
      "political": false
     }
    ],
-   "news_tone": 0.12,
+   "news_tone": 0.25,
    "ex_dividend": null
   },
   {
    "ticker": "XLC",
    "name": "Communication",
    "group": "Sectors",
-   "price": 117.0,
-   "chg_1d": -0.87,
-   "chg_1w": 2.97,
-   "chg_1m": 11.39,
-   "chg_3m": 5.58,
-   "chg_ytd": 1.33,
-   "chg_6m": 9.16,
-   "chg_1y": 0.3,
-   "sma50": 107.61,
-   "sma200": 110.6,
-   "rsi14": 66.4,
-   "off_52w_high": -1.36,
+   "price": 115.96,
+   "chg_1d": -0.89,
+   "chg_1w": 0.63,
+   "chg_1m": 8.24,
+   "chg_3m": 4.37,
+   "chg_ytd": 0.43,
+   "chg_6m": 8.95,
+   "chg_1y": -0.49,
+   "sma50": 107.73,
+   "sma200": 110.62,
+   "rsi14": 62.8,
+   "off_52w_high": -2.23,
    "trend": "Mixed",
-   "momentum": 8.48,
+   "momentum": 6.3,
    "history": [
-    [
-     "2026-06-30",
-     106.43
-    ],
     [
      "2026-07-01",
      109.03
@@ -21315,9 +21220,13 @@
     [
      "2026-12-28",
      117.0
+    ],
+    [
+     "2026-12-29",
+     115.96
     ]
    ],
-   "signal": "Neutral",
+   "signal": "Turnaround",
    "recovery_checks": [
     {
      "label": "Price back above its 50-day average",
@@ -21337,7 +21246,7 @@
     }
    ],
    "recovery_score": 4,
-   "sma50_slope": 0.4,
+   "sma50_slope": 0.54,
    "rsi_low_3m": 22.9,
    "news": [
     {
@@ -21357,18 +21266,10 @@
      "political": false
     },
     {
-     "title": "Communication Services Sel Sect SPDRETF (XLC) stock price, news, quote and history",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pZWt1eC00N3pkdkJpLTNsVWZMVUw5LS0zM1ZENzNtalo0YmthN0NiaHB3Qk9iYUdrLUtlT2hRTnhmY256ZF9ubjlkTWRSQzN0d0UtbkVvNlJZMXdfVkhj?oc=5",
-     "source": "Yahoo Finance UK",
-     "published": "2026-12-24T14:27:33+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "XLC, T, LYV, OMC: Large Outflows Detected at ETF",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTJpZnRTcUtEV083cjBtV19vbkFpeDd1QnZSYTE5ZEF4ODdMeVA3bXNOUGI5cTh1WGt0bVpleDJ0aU5WXzhxcTQzbTIxQTFINFRObDdjdGtOSVlqWF8xUEZITldxdFg5ZVNTV0Y2Tmk0dFE1NTk4THlNRGNkTThobA?oc=5",
-     "source": "Nasdaq",
-     "published": "2026-12-23T15:58:00+00:00",
+     "title": "How Is TKO Group's Stock Performance Compared to Other Communication Services Stocks?",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3ZPRXRZVDZ4bGpINTNNMlR2eWlVYU8tbXR2OVRXME9UcjUzMHpPaWFjbnVqVjhwS3BzWkE0bW5ROGh5eUlTYjdleEJ5WTczeURoUWZKWXNSeVBxZ3R4VHVMYkdqbVRoTlM2RU1pSDl5STFvSEpKczNpamZpdHpueGJDU2NBUG1HbTJ0emxVZlJ1ekczZFpaYktRNlhNQlN5UUZDMA?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-28T08:21:47+00:00",
      "tone": 0,
      "political": false
     },
@@ -21381,10 +21282,18 @@
      "political": false
     },
     {
+     "title": "XLC, T, LYV, OMC: Large Outflows Detected at ETF",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTJpZnRTcUtEV083cjBtV19vbkFpeDd1QnZSYTE5ZEF4ODdMeVA3bXNOUGI5cTh1WGt0bVpleDJ0aU5WXzhxcTQzbTIxQTFINFRObDdjdGtOSVlqWF8xUEZITldxdFg5ZVNTV0Y2Tmk0dFE1NTk4THlNRGNkTThobA?oc=5",
+     "source": "Nasdaq",
+     "published": "2026-12-23T15:58:00+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
      "title": "State Street Communication Services Select Sector SPDR ETF",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTEVWWHU3QUY1Y3ZhN1JHSUJQeUFpakJGVnhZaXBPRXNJNmQtWHlDX3RHOXZfYUZxbUpqTWVOV0wxM1lObTg1d24tNWJXMzRFLTZSYjRHMjlIOHVOcHhJQk9Ic1RacUs2R2gwNngxXzRxcjJDT3BaRHhvTkhvRER3MHFzMGo4RHR1MlVsVW1sc0Vfc1hiZV9wUmkwMVgxVy1FS2ZiUWpDajJGQThZYVlkVHF1cWdpSWpPWGF3S2FrRkFYMXdUZmZOQlJnTVdxZVA3OUtHZW9WNmtmcHFIdkFmOUFzbkxHNHFJa043aFlNWFQyLVhjVnl1Z1g4S05JR0JvY2pfRE5ycW1wdTN5dTlIN0NpaTBiMVo3WmJuWU93?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOemVMWkhtWVVkXzF5SS1wZ0dWSGVFbVM5YmtDTll3cjE0QVN6OXRiMFY2c180QnhtcTd1M3d6WUg1cnkxVnhzVkxOR180SDdQbXpPWVExRjdSYUExdU5xb1NEVElTZ1NjdXlOUUZwcWZ5a2pPX05CQ19GU182ZlBaNWVmMjBpd3pGd2I0M1ptZEc5SkNTSXgtRmtlaWR5ZFlNSWI1b3dDY1lJNHU3UU1rWDBwUEY2dG9TenVWT2ZELU9uenJNWlBCZkZmZGIzNHJCN0ozYW5tNUZZSDlTSzhkZklXYkN5bUZPUWZqN0M0YjE4TUt3VGJxdlVVNEIycGthSDZIRnBZWF9VdlNFeGh6NVY3SEJKOFNRR1p0MklB?oc=5",
      "source": "ETF Database",
-     "published": "2026-12-25T13:56:00+00:00",
+     "published": "2026-12-28T13:25:59+00:00",
      "tone": 0,
      "political": false
     },
@@ -21412,25 +21321,21 @@
    "ticker": "SMH",
    "name": "Semiconductors / AI",
    "group": "Themes",
-   "price": 451.88,
-   "chg_1d": 0.72,
-   "chg_1w": -3.73,
-   "chg_1m": 7.25,
-   "chg_3m": -24.49,
-   "chg_ytd": 21.37,
-   "chg_6m": -28.31,
-   "chg_1y": 24.41,
-   "sma50": 473.73,
-   "sma200": 528.27,
-   "rsi14": 49.8,
-   "off_52w_high": -32.27,
+   "price": 443.43,
+   "chg_1d": -1.87,
+   "chg_1w": -4.83,
+   "chg_1m": 1.03,
+   "chg_3m": -26.74,
+   "chg_ytd": 19.1,
+   "chg_6m": -32.21,
+   "chg_1y": 21.52,
+   "sma50": 471.83,
+   "sma200": 528.56,
+   "rsi14": 47.5,
+   "off_52w_high": -33.53,
    "trend": "Downtrend",
-   "momentum": -8.62,
+   "momentum": -12.85,
    "history": [
-    [
-     "2026-06-30",
-     654.16
-    ],
     [
      "2026-07-01",
      618.82
@@ -21930,6 +21835,10 @@
     [
      "2026-12-28",
      451.88
+    ],
+    [
+     "2026-12-29",
+     443.43
     ]
    ],
    "signal": "Turnaround",
@@ -21952,9 +21861,17 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -6.21,
+   "sma50_slope": -5.78,
    "rsi_low_3m": 26.0,
    "news": [
+    {
+     "title": "The 5 Best Semiconductor ETFs for 2027",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Y3Z5bk5hLUx1NndBV1dtUDJQdlRtRWE2OVBXY0EtcWNEdHhSaU1lSGJiOUt1Z0V0bGV4YzBPUmx5aUVjRG9NaU5GaUVTMjVZUVhmalBHekxKR05oNGJhRmZqQm1VRnVJc2ZqMF83TQ?oc=5",
+     "source": "Nasdaq",
+     "published": "2026-12-29T19:20:00+00:00",
+     "tone": 0,
+     "political": false
+    },
     {
      "title": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaE15VFV5eEMwQ0N1MWdlZ01QcGpwRUo2T3VRSkVYU0E0M3l1c0JldmV3NHh6Skw0akRJaWdfWVNXUzhnZ2FuRVJCUGdYVUp1dVZvMXZRS1hUTmxHRXVPWGRucFJIV2dsR1NJaE0yb1hDQ1BPeTI0cjFqVjlwRXBOWm01RkhaaF9ZRkdRVTk4S0s5VDFZYjlOc0NPZVRYSHlrMFE?oc=5",
@@ -21964,18 +21881,10 @@
      "political": false
     },
     {
-     "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027?",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMHQya2V5Y2xyQUdKVklBUm1tM214eHFQYnVWYkJsajNXUFZFS01NNmw0NmN5XzNBUnp5QXo4blAtZ1k2UDBIM01GZUVlYzlaZUhXdjdhMXdIUndONUhYbnhoSVdzdER1RWlwUXV1SHdma3NaQVRySjAwWlB0RWI3eFhscHNwMTIwa0xKWVlld3BzUHJYOXA5N183SXNPUThENm1kQUl0OXB5eTNoa0hz?oc=5",
+     "title": "The 5 Best Semiconductor ETFs for 2027",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmxkaGY1bmRtMS12X1VPQzd0QzVoUk9hajE3UXZvRDQxUVpoV1RYQjZOaDBjVlNRTWE0bDZ2YXY2a0VQTG9mWS10X2tjSmR3YXRuZFRqSWItVWhqaThsZGdESWdrLVpycU1RRGVWc2QtbkdMMUVWZVBpQTA4cU9SQUhmNA?oc=5",
      "source": "The Motley Fool",
-     "published": "2026-12-21T17:07:02+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRjBoVFplSktBNVZNUVF0a1RIckZpa0NPNDBza2dFWWt3eW12QVMtSmVOcDA3dC1QVU01Nkl2cEh2NGd6amlhY3c0Qml4dWg2UE53Mk9NaDRKVTNQV3NISzEzSFljTzBBMVY0YVFnRy1ocm5sMHZha3VmWHJiNGt5VURZZXhUUEQxclEzOWZaQ2kzbmZzZjVFY2xtWUdwN0lZVGp1Q0RPMA?oc=5",
-     "source": "Nasdaq",
-     "published": "2026-12-23T09:29:00+00:00",
+     "published": "2026-12-29T19:00:02+00:00",
      "tone": 0,
      "political": false
     },
@@ -21988,36 +21897,36 @@
      "political": true
     },
     {
-     "title": "The New AI Chip Bill Just Saved The Memory Bulls' Christmas (NASDAQ:SOXX)",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmFxVVN1ZDlTTlV3TXNCaTgtUlBjYWYwVXJuN1VkTzM2Y0ZEWWprUFFNQTROSmtfTC04Vy12WjVCT21PcGgyYnpwSFZQNUNfSV9tcF90WURUMUN4SERDa0ZJOVcweUVXd2VEQTRlYW1CVjRhNTZSZWt6ZkNtZldLZC1uSFRXTnJlbVBFdUVBWHFFSF84VXJfTWdBQklhMVI0?oc=5",
+     "title": "Here's How Low The AI Trade Could Go (NASDAQ:SMH)",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUdkS2xiMExTSDlPQWdWUUU5N2oycU1WUExPM1Z0ZlNRTXhsWkV1WFNOY0M2N1RWamJyZkVrRWZ0Vmp3RUczVXR3NDB5WUVSbVNIRnZGT0dERFpuU0l4MVBlTmppcndocHFyM2RGb1FPb3RBamdPdFE4NFU0Um02WVdR?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-23T14:48:45+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 \u2014 But Chips Made The Money",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYURyMGxsLXJnUjVIc2laX3Q3Yll0Q3NYQkRRdlZqYkl2WDZWdXdQdF9ubXNMMkllMUdSbzhQOWVGcFdEeXlwR25nVmFubVZWQVdQNFpjdGFLb3c0ckUzbzI1MjdnUEZySW5MSGxLZUNxUEdBanRwbm9ldTUyZzZQN1hsWWY5ZmVEV2J1dTV5Uk9DZjJrNGJQaWY5ZFZOSXpJaEs1Z2YtN3l6b1RIVXdHZ1JobVZ3blBfd3ktOXZtN0R4VHptLUI2TGsza0g4Y0VzRm5JOVZYb2EwbzRJVXBiOXdIcnNkajNtMWI1TGtnaGRaTGRVa19IaA?oc=5",
-     "source": "Stocktwits",
-     "published": "2026-12-27T12:09:15+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Oppenheimer Warns Chip Stock Selling May Not Be Over",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNnFHVTlNcEIxczRMODB6cXhBTF9yMnRHbnRTTF9KZ2s3U09XQmlPM1pMcDBSeE5CcFVGR19VX2FEOTVIbVZ0R1dyNFBRVGJBWTllOVE2TFRxWVRucGN6MWRxQkNIUTdNeWs1Q0tFVl9NNzBYV0xVU25laUdVWE1xbFhNUHFsM3dfV2x3a19KRUtlc0xLWG5IREtJS3J5MnpuN1FkV0FoY2VRM1p6UE9tclJn?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-22T20:18:53+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Why Are Chip Stocks Tumbling as the AI Export Bill Heads to the President and VanEck Semiconductor ETF (NASDAQ:SMH) Falls?",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNU3IwMTNjY2xFbXpLTUZJcVlKbGdtRTlqSkNFMDQzdnNrYWtya2Y1SmhGc0tpSGZzXzViSDlxVjV4Z19rMGVVeFp0VHp4MXUtRlRUUGpUWXFDMFpFSmdSanhxb3VqWnNnaGtpektDMGJidHF4eXFoYVI4REFLNnlPV2RrdXBaWG5mdDI3SldhV2E5Wjd3SVpaWVFPSjQxcDN2YloxN0ptcnZmSlF4RTBqY1h0T3lTQmdjXzdTQjRoVjQxZ09ldjdILWlqUFVZbll1cFFsMXFoaE93b2F3QmNIWEQzckpIVVJmeGVkdEVR?oc=5",
-     "source": "Kalkine",
-     "published": "2026-12-23T13:01:00+00:00",
+     "published": "2026-12-23T16:39:31+00:00",
      "tone": -1,
      "political": true
+    },
+    {
+     "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027?",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNEN2bkhDZVBZWUduNkJ4MEZRWVBKMW5IMkVUZ2tUUkdHNDZVdHZmVGUtelB6TVlleVZaU2NyNld5bVVkYTJVRGo4MVFPQXV6OURKQWtsZTFqRXhhelExazBBdmx1Z2R0dVFCbnB5a2RGdVRXWDBUUXBsOWIxNzZ0TVZySDV0TzdNT3VEQzZqQ1FYQ2g3eFo0S1hJZ0JwUHR4RXhpSV9kTXFRUE1NWnN3QWtNWVV5WkxSYWRveTl1V05TdkFfSHRYY3lBMXpPTW9lMm14ZS1TUFRKdjBsVy1SdFZsZkhKdWhF?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2026-12-21T18:02:20+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmp0Q3Z2WmNpN1g1UzlubWN4cVZaX3ZHdURlRDRORk1oOXROZFY3alZVREV2eVZCcVVWUHo5R1dIVnFPbTJKdHpxelBjMVdPMVVQdHlTQk5VTkZOTzN5d2czOXFpZGxnUVMyak1MVkdIUUJfUEtOUHUzbUQ3T2xsWDVORkNDS2QtSDdmYlZub09IQU82d0tNeEJpdVZfeVE?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-20T08:00:00+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "SMH 261224 610.00P (SMH261224P610000) Stock Options Chain | Quotes & News",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oVTJmaU9wTEY2YS1wV3QzdFFFcFhwUzNNQnZfdE15ckFVVDdicGJmQzluTGladEU0dGhyTXBvdmJQb1p5N3V1TGhsWGhyLW9CYUwwTDNEVEdIYmJkaHJj?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-28T23:17:21+00:00",
+     "tone": 0,
+     "political": false
     }
    ],
    "news_tone": -0.25,
@@ -22027,25 +21936,21 @@
    "ticker": "ITA",
    "name": "Defense",
    "group": "Themes",
-   "price": 75.52,
-   "chg_1d": -0.44,
-   "chg_1w": 3.1,
-   "chg_1m": 9.97,
-   "chg_3m": 8.42,
-   "chg_ytd": 2.45,
-   "chg_6m": -5.01,
-   "chg_1y": 3.29,
-   "sma50": 70.98,
-   "sma200": 74.64,
-   "rsi14": 61.5,
-   "off_52w_high": -10.3,
+   "price": 74.97,
+   "chg_1d": -0.73,
+   "chg_1w": 0.4,
+   "chg_1m": 6.7,
+   "chg_3m": 7.61,
+   "chg_ytd": 1.7,
+   "chg_6m": -6.99,
+   "chg_1y": 3.54,
+   "sma50": 71.08,
+   "sma200": 74.63,
+   "rsi14": 59.0,
+   "off_52w_high": -10.95,
    "trend": "Mixed",
-   "momentum": 9.2,
+   "momentum": 7.16,
    "history": [
-    [
-     "2026-06-30",
-     80.6
-    ],
     [
      "2026-07-01",
      81.08
@@ -22545,6 +22450,10 @@
     [
      "2026-12-28",
      75.52
+    ],
+    [
+     "2026-12-29",
+     74.97
     ]
    ],
    "signal": "Neutral",
@@ -22567,7 +22476,7 @@
     }
    ],
    "recovery_score": 4,
-   "sma50_slope": 1.4,
+   "sma50_slope": 1.45,
    "rsi_low_3m": 24.3,
    "news": [
     {
@@ -22587,6 +22496,14 @@
      "political": true
     },
     {
+     "title": "Defense stocks near-term outlook after the Havana strikes",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFpISXJ0Y1JYRjY2OFhreWFjM0ZhZUxNRGJVcGZPeEpBZnZnR2w1WjUzSWRYRE9JSkNkS3BMSFhxa2tNSHQ1UE1DaXhlU2t3TDRFRFJYamVuWGs4X0ZsTkd4WGNOYVdQSkJpbTNfemwtd2I1eVBnWUpFay1rNC1lVmppUHpCdWhiNThZS01mMWVTbFhBWl81aF9nS1lMdUNiVFNvRWJ2T1hOODc4Wl9VY1lBaThXZDlGeFE?oc=5",
+     "source": "Investing.com",
+     "published": "2026-12-28T18:11:54+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
      "title": "5 Factors Warming Wall Street's Christmas: ETFs in Focus",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTjk5UmxGNDhmNlpqdThRdUJuX0M4WGU2OVdTUzktRkRVc3hxSG1qRzJUWDlrdXl4VVlqZzFkYXhPOFk2d3VqSXU1U0VHUGRtVTVhalNzUlpsZGEwQjVsdXdVdzV0eUhDUGxPLU9fNXNUOVRhRG4zUXpGdXVDVk1ac0ttenJXZnRRU1Q0bDNFRklBMzVLaWZRVVVpakdlMEcyOFB1MzNmUFdFTzNyYTB4dQ?oc=5",
      "source": "TradingView",
@@ -22601,30 +22518,6 @@
      "published": "2026-12-24T09:57:00+00:00",
      "tone": 0,
      "political": false
-    },
-    {
-     "title": "Defense stocks near-term outlook after the Havana strikes By Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVZ4Q053MjFiek5NTHhFZnNSb1FrSEo0WUFSRTJQMl9qa2Q3Ui1VXzVoUXJGeTEyVnFYSXhHM0JQYVZZVFBsaFlWc200VEhsZlVGX2JtaDdMVTVGN3g2bVgtQzBLVXN4ek04azVjYllDMnNUYV9CeWxsR1hDTE5rODRWVDFCWmVBdmZCUlE1WnFEMHNKSU85c3ZKT3A3UmY3SXo2LWtZTGJPTUVVZU5ORWtWd0w5SDBx?oc=5",
-     "source": "Investing.com UK",
-     "published": "2026-12-28T18:02:00+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "DrJaguar8 | BREAKING NEWS: America's Three-Front Geopolitical Risk: China, the Middle East and Cuba Threaten Wall Street's Year-End Optimism 122626",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnd4Tk9FZDhFeG0wNkF0WEl5MzRxYkZ6WDBUaF80WHJzYnZHcmJQOW5HMnRCdjQ5QUxQZmRmRF8xUGYza2NKTWYyY2ZINWQwLW1BUXFjSTVnTTBQRDhCbEc3T05XLXZJdnM2NWQtY1ZBakZPYUViMVBNUkUtR0VPQl9sNWVTXzZZUnY1ckF6QW55ZUFzVElNTkxQSFFkQWtSd3UtaVhWeWJOMllsdkQxTFZNbEFiSFhVR2xRTHJKT3pEYUda?oc=5",
-     "source": "Moomoo",
-     "published": "2026-12-27T00:11:08+00:00",
-     "tone": 0,
-     "political": true
-    },
-    {
-     "title": "National Defense Authorization Act 2027 Stalls in Congress: What It Means for Military Pay and Benefits",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUZvUTZqb2h2bS1TRUIyaWZEa0czenBuanZIQlpYSmNoSU5VakFCVnlLZkNGMVVwLWVJWG1iZW5TT2ZCbWhIYTZJWU5iSkpRRURocVVkRnNlYVd1UjV6Wnc3d2d3R2VtSTljWE1Nd0hWblZza1dsVE96UmoyYnVmSFFjdjJaUQ?oc=5",
-     "source": "Aktualita.co",
-     "published": "2026-12-23T00:43:53+00:00",
-     "tone": 0,
-     "political": true
     },
     {
      "title": "2027 Military Pay Raise in Limbo as Senate Blocks $1.15 Trillion Defense Bill",
@@ -22642,25 +22535,21 @@
    "ticker": "GLD",
    "name": "Gold",
    "group": "Themes",
-   "price": 329.02,
-   "chg_1d": -1.03,
-   "chg_1w": -1.49,
-   "chg_1m": 0.48,
-   "chg_3m": -12.94,
-   "chg_ytd": -17.39,
-   "chg_6m": -10.73,
-   "chg_1y": -20.13,
-   "sma50": 350.59,
-   "sma200": 389.89,
-   "rsi14": 40.1,
-   "off_52w_high": -33.65,
+   "price": 324.42,
+   "chg_1d": -1.4,
+   "chg_1w": -2.07,
+   "chg_1m": -2.98,
+   "chg_3m": -15.27,
+   "chg_ytd": -18.54,
+   "chg_6m": -11.93,
+   "chg_1y": -22.15,
+   "sma50": 349.44,
+   "sma200": 389.21,
+   "rsi14": 37.0,
+   "off_52w_high": -34.58,
    "trend": "Downtrend",
-   "momentum": -6.23,
+   "momentum": -9.12,
    "history": [
-    [
-     "2026-06-30",
-     368.38
-    ],
     [
      "2026-07-01",
      370.6
@@ -23160,6 +23049,10 @@
     [
      "2026-12-28",
      329.02
+    ],
+    [
+     "2026-12-29",
+     324.42
     ]
    ],
    "signal": "Falling",
@@ -23174,15 +23067,15 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": false
     }
    ],
-   "recovery_score": 1,
-   "sma50_slope": -2.6,
+   "recovery_score": 0,
+   "sma50_slope": -2.67,
    "rsi_low_3m": 23.7,
    "news": [
     {
@@ -23202,20 +23095,20 @@
      "political": false
     },
     {
-     "title": "The More Gold And Silver Crash, The More I Buy (NYSEARCA:GLD)",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzB0R2N4UTJQQjhQMjRjUEZURHVtOF9DQmM2ZHd3MjI2bTQzRzJtMnk0dEtqMHhkNzdLSFBNVm5SV1ZsbGNaLUlZZjdJeHMtc3pYU2NNVWI1UVhMYlFnQnltcVFsYXQ4NzQ2b2hveEpDSnBsaVZFTEEzUGpuOXo3Um5ueHJsVEJDRmRtVGhCMA?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-19T18:05:20+00:00",
+     "title": "Why Wall Street\u2019s Gold Prediction Went Wrong in 2026",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1keDlzblR1bWxfTm42UTFzTEVlanFEZjJtMXRfUEFKRk4tSERmbTJIeVY1dk9WQUVxNkJMYkxzdE91Vi1kX0gtS3JCbkJEa1gyYWxRMnRXOFdKZ1QzQlZmRk1FVjRxQm92bUJjZg?oc=5",
+     "source": "BeInCrypto",
+     "published": "2026-12-23T08:00:00+00:00",
      "tone": 0,
      "political": false
     },
     {
-     "title": "Dollar Pushes Higher on Geopolitical Risks",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlgtSGxoS0t5Nnd0aHktcFlMSWtkSnZNYjhvSjd0SGxkRkpGd3lZZUlDZTZXQ0Vnd2VmTXZSLUNjZ29wZVUxQzFZMlRSWkpmcW4tU3BfVVZmRXB5VGRHa3A1Sy1XQkNYbWRRNWMzNWlPLThDRW9HNkNxNXNUcGdtaDhWUGwtTjZnWEprM1NJZw?oc=5",
-     "source": "Barchart.com",
-     "published": "2026-12-28T20:34:44+00:00",
-     "tone": -1,
-     "political": true
+     "title": "Gold prices have fallen 36% from their peak; why did Allianz Investment Management reduce its holdings while maintaining a positive long-term outlook?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVWpRMjhCMktWOFhYVDVRNVV1dWhMeHloSG1QalJocTR0ZmgyQkhHanBYRjdJUUplRVhHUnJxRVRFYzFFMkNLd0tyaEYtSWlMaFIxd0RQWjM5cnFXNjEtd3hoWU5QTll6eWVBZV9IeGhGc1p5aklFaTJveExIZVVSY1pZNU9xeTVBN21iU2U4ck1jYWtuVnJmQkpR?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-22T13:00:59+00:00",
+     "tone": 0,
+     "political": false
     },
     {
      "title": "Gold Is Heading for Its Worst Year Since 2013\u20142 Ways to Play It in 2027",
@@ -23242,32 +23135,28 @@
      "political": false
     }
    ],
-   "news_tone": -0.29,
+   "news_tone": -0.14,
    "ex_dividend": null
   },
   {
    "ticker": "USO",
    "name": "Crude oil",
    "group": "Themes",
-   "price": 135.5,
-   "chg_1d": -0.38,
-   "chg_1w": -0.82,
-   "chg_1m": -3.14,
-   "chg_3m": -9.67,
-   "chg_ytd": 96.49,
-   "chg_6m": 26.54,
-   "chg_1y": 93.02,
-   "sma50": 145.11,
-   "sma200": 135.11,
-   "rsi14": 46.2,
-   "off_52w_high": -20.07,
+   "price": 133.14,
+   "chg_1d": -1.74,
+   "chg_1w": -3.48,
+   "chg_1m": -3.36,
+   "chg_3m": -7.12,
+   "chg_ytd": 93.07,
+   "chg_6m": 25.08,
+   "chg_1y": 94.42,
+   "sma50": 144.53,
+   "sma200": 135.17,
+   "rsi14": 43.3,
+   "off_52w_high": -21.47,
    "trend": "Mixed",
-   "momentum": -6.41,
+   "momentum": -5.24,
    "history": [
-    [
-     "2026-06-30",
-     106.44
-    ],
     [
      "2026-07-01",
      103.27
@@ -23767,6 +23656,10 @@
     [
      "2026-12-28",
      135.5
+    ],
+    [
+     "2026-12-29",
+     133.14
     ]
    ],
    "signal": "Falling",
@@ -23785,11 +23678,11 @@
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
-     "ok": true
+     "ok": false
     }
    ],
-   "recovery_score": 1,
-   "sma50_slope": -1.89,
+   "recovery_score": 0,
+   "sma50_slope": -2.04,
    "rsi_low_3m": 33.7,
    "news": [
     {
@@ -23817,19 +23710,19 @@
      "political": false
     },
     {
-     "title": "Oil Price Forecast: Brent Tops $90.53, WTI $81.74 on Hormuz Strikes; $94.90 and $85.16 in Play",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOXpzUEptZ21zdTR5SXYyQW5UbUE5Vm9OM2lMcGZmY2VuWklRelZLQ19Ea2lfamtPeXVzZklTeWJfNGxKVjFLekdEeGViLTQ5YkFYblplMmJ4UTlHMzZOak1mVUY3dEQtV19KVjJIeEhBY1VoVi1XcFdTVXlCX3pRX0hZbjJpZExhT2xGRzFVMVVNY3JkV0hZVThlcVVvNFVqRDc4VmFnc0ZoQm1DVjRkTnpIdU1yQ0dLV3U5dHljOE1MZw?oc=5",
-     "source": "TradingNEWS",
-     "published": "2026-12-21T17:50:25+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
      "title": "Oil Price Holds $90.70 as Tanker Attacks Fuel Supply Fears",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdG1WcGRwVVJvSlNqM291QzVWa3ZlZlFidkttMHZHejZNbDZ2NmhVWldDdTlVN280TlpPdkdMMGpNWWJpUU03NVNaTHpDS05rTDhWUXVOTngteE43bDVZWGdSSFllY2pMNGQtV1BiYmxQZm0tMTZvUTlwNGljOUJVX0FEU0kzdUNk?oc=5",
      "source": "Gotrade",
      "published": "2026-12-22T12:30:00+00:00",
      "tone": -1,
+     "political": false
+    },
+    {
+     "title": "Oil ETF Rallies as Houthi Strikes on Saudi Energy Sites and Tanker Attack Stoke Supply Fears",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53Ulk4ajR6NzRDb2Y2Rkw4TWhXNGFIcGhHU1h5cmRwYlk2NW9DNUxEWDhrVGdzcC1hMEJweTVfWFV4MTJDMTBxWDltNHBIUVhLY2lyZmxyS01WTXBKWTdhZ24waGNJcGk1QlVXM3FCWV93bnpqT1E?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-22T17:25:00+00:00",
+     "tone": 0,
      "political": false
     },
     {
@@ -23841,6 +23734,14 @@
      "political": true
     },
     {
+     "title": "Oil\u2019s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 \u2014 BDCO, CNEY, ECO Are Among The Standouts",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRHZqc1V0c2hXeWRDWE5aRzNqVzBpNVhhUVdMTDQyM3lBbWtNaWZGNkswTDlXZjc5bE9hM1VKNkdKbmtNc0FyQzh2bG9CV1pmZUZJdXB6WkkxbUIyM09vZGpadGlrOWhtZW9YUkVkMjFobjZJSDQ0N2I1cUxXLWRJNnEwMzJUeTlxNXdlMDl6dHk4WWQ2MXNXc1dHVzh6Tm1EcHpOX0I3eVp5MzNRMUx1d3ctZlR1S0p6M1lJdFFSTmRwZXdvVVdvM0xsclVOUS0tN3I2di1kYUhEckM4S2hiTFpnZWxFOU5LcWhLZFhjMVJQUQ?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-20T08:00:00+00:00",
+     "tone": 1,
+     "political": false
+    },
+    {
      "title": "Best and Worst Investments of 2026: Oil, Silver, Stocks",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWo4M0x6aWFSN0l1LUFJTVFtczNfZWhHUHlJb1lYenJ6LXI1c3lVVGF0V0RZSUdQZjBWTTVhZ0RfWVpkcnFmRF9rT3dzUHdicFFPNzNuU3ktVGtTNXRmcDdmRjE2OWl4SzhNek1wU3pzUFdWU3Q2REpuRlRBZGM4RzFGYw?oc=5",
      "source": "Admirals",
@@ -23849,32 +23750,28 @@
      "political": false
     }
    ],
-   "news_tone": 0.0,
+   "news_tone": 0.12,
    "ex_dividend": null
   },
   {
    "ticker": "URA",
    "name": "Uranium / nuclear",
    "group": "Themes",
-   "price": 30.42,
-   "chg_1d": -0.94,
-   "chg_1w": 0.43,
-   "chg_1m": 9.78,
-   "chg_3m": -24.2,
-   "chg_ytd": -33.96,
-   "chg_6m": -30.75,
-   "chg_1y": -31.55,
-   "sma50": 31.37,
-   "sma200": 42.52,
-   "rsi14": 50.6,
-   "off_52w_high": -50.78,
+   "price": 30.17,
+   "chg_1d": -0.84,
+   "chg_1w": -0.31,
+   "chg_1m": 3.41,
+   "chg_3m": -24.66,
+   "chg_ytd": -34.51,
+   "chg_6m": -30.97,
+   "chg_1y": -31.11,
+   "sma50": 31.27,
+   "sma200": 42.43,
+   "rsi14": 48.8,
+   "off_52w_high": -51.2,
    "trend": "Downtrend",
-   "momentum": -7.21,
+   "momentum": -10.62,
    "history": [
-    [
-     "2026-06-30",
-     43.7
-    ],
     [
      "2026-07-01",
      43.18
@@ -24374,6 +24271,10 @@
     [
      "2026-12-28",
      30.42
+    ],
+    [
+     "2026-12-29",
+     30.17
     ]
    ],
    "signal": "Turnaround",
@@ -24396,14 +24297,14 @@
     }
    ],
    "recovery_score": 2,
-   "sma50_slope": -5.29,
+   "sma50_slope": -4.97,
    "rsi_low_3m": 24.8,
    "news": [
     {
-     "title": "VanEck Uranium and Nuclear ETF (NLR) Stock Price, News, Quote & History",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PTFl0ZDBVaGhtb0F3c3NZMmlUWE4tZEE5cXhSUEliSGsxaFRPM0ZVTERreWh5WXJKZjhZUW0wQXdmM1hQaElLT0FHZTdSUjVJ?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-24T18:00:00+00:00",
+     "title": "URNJ: A Trader\u2019s Game (NASDAQ:URNJ)",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xM09fcWxEMmFvWmpUaWFydkNNRG9FSnQxZzFQMmkyRjVsRU1JcWhlbDVrblk0WTRxSUQ3WS1YU1FBUUdvVms0U3lvb1BDMG1scWJZUXlfSGx3VEcxMkNTSUVISmNJTUV4SU9lSQ?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T08:42:01+00:00",
      "tone": 0,
      "political": false
     },
@@ -24412,6 +24313,14 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTFNXVTdmRnRoUzlvNmloX2FnY3JhR2h1VnJrV1BmdXhWS3JIR211RjZPTm5oaXFZeXlzVWNfQkJ5cWZJT0xGdDNQVFl3RWtQUjlScE1oSzZCSDRYX2FQeXFrVkYzWFFia2JpNTlXV1ZyVU03UFZWNHR2UW1mX3dWeUoxczlLMmpzcklPcTdMRzdPRGdZVVNFSzB3?oc=5",
      "source": "Seeking Alpha",
      "published": "2026-12-28T17:41:40+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "X-Energy (Nasdaq:XE) - Stock Analysis",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1c3pHNG9SVVhYSGNWM2pjWVYxdDltSHR6blBpb3Qta25SampYekN3bHRxWHZacEJsdzBhNGlvLUtlM09nUDM5T251MDJaRGQ1UWpRSEtDcWxiSXVoRnJ5TGhIM1UyMm9BUXBIcE5yMEVtUQ?oc=5",
+     "source": "Simply Wall St",
+     "published": "2026-12-29T08:31:13+00:00",
      "tone": 0,
      "political": false
     }
@@ -24423,25 +24332,21 @@
    "ticker": "COPX",
    "name": "Copper miners",
    "group": "Themes",
-   "price": 60.69,
-   "chg_1d": -0.9,
-   "chg_1w": -0.49,
-   "chg_1m": 3.46,
-   "chg_3m": -28.82,
-   "chg_ytd": -16.65,
-   "chg_6m": -19.87,
-   "chg_1y": -15.49,
-   "sma50": 66.77,
-   "sma200": 78.88,
-   "rsi14": 42.8,
-   "off_52w_high": -37.08,
+   "price": 59.85,
+   "chg_1d": -1.38,
+   "chg_1w": -1.68,
+   "chg_1m": -2.42,
+   "chg_3m": -29.98,
+   "chg_ytd": -17.8,
+   "chg_6m": -22.24,
+   "chg_1y": -18.81,
+   "sma50": 66.37,
+   "sma200": 78.8,
+   "rsi14": 40.6,
+   "off_52w_high": -37.94,
    "trend": "Downtrend",
-   "momentum": -12.68,
+   "momentum": -16.2,
    "history": [
-    [
-     "2026-06-30",
-     76.97
-    ],
     [
      "2026-07-01",
      75.29
@@ -24941,6 +24846,10 @@
     [
      "2026-12-28",
      60.69
+    ],
+    [
+     "2026-12-29",
+     59.85
     ]
    ],
    "signal": "Falling",
@@ -24955,17 +24864,25 @@
     },
     {
      "label": "Up over the last month",
-     "ok": true
+     "ok": false
     },
     {
      "label": "Bounced from oversold (RSI was below 35, now above 45)",
      "ok": false
     }
    ],
-   "recovery_score": 1,
-   "sma50_slope": -6.68,
+   "recovery_score": 0,
+   "sma50_slope": -6.53,
    "rsi_low_3m": 22.3,
    "news": [
+    {
+     "title": "Gold And A Softer Dollar Make These 3 Funds A Stranger Match Than You Think",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0V1U2NIWlZoVk1MUjJMY1VkaWd4SnY4VFU0bmN5WHMyM2JoYUhWdEgxajN0eDMwOHh2N1VGNU5JUms2VmRJTmlLdURmVEI2czU5WVlDWm90cXZzSnFBbEJVSFY5aC0zdFYwZTA0UTR4SXVQSjRPZ1M2MlBvV0p6Ny1jS2NPMXJoT1RsM296Y3dwX3pUd3VieGNsRHc?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-25T12:09:12+00:00",
+     "tone": 0,
+     "political": false
+    },
     {
      "title": "ETFs to Benefit as AI Boom & Energy Transition Fuel Copper Demand",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckJ4aDZWZFd4SW10U0ticjdfbXpueGRlUV9nTlNBdTlDNXhkUUpGNWxqSkJ6MWlvdkt3cTZ2VmhTWm9mOV9oT0plWDVrVW5JdzRnT0kzVG5yemVaYWltLVhBa1Y0eWVpYXFIMDZ0Ny1BNUVpV3FzVzNfZGNxMWU3OWVrRWFVazBIU28tMjJUSjBoelQ0WnpkTmVuZ0VmY2M3Qmx5LWxoaHVqaDA1YzIxWXFKWW1Bb0VVTnVz?oc=5",
@@ -24992,17 +24909,9 @@
     },
     {
      "title": "Global X Copper Miners Index ETF (TSX: COPX) Stock Price, News & Analysis",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWlYxbHpDdGc2aTVmX2R2NTlRUlJkUnEwelIwUWpwN0xSYUo2Zl8tX2hFY1lJV3RtOHFObk14b0V0MHF1b1I1WUpsTHkzZ1BiSkE?oc=5",
-     "source": "Kalkine",
-     "published": "2026-12-25T14:15:07+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Prediction: These 4 Investments Could Diversify Your Portfolio in 2027, According to Fidelity Research",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOYVc4TGpwV2xzaWhVdUFmT2tQZUhaR0dZLXhDd3dUU0hpNDZvT1VXZjhDY21ITk1zZjZnOFBvcXl5YXdacUVuYjJ1TmJITUtCUWdRbU5rUWpjeU85ekV3R2VTSFpHQ1RLUEEwc0pGd25UQUdYdGJZQkxwRXh5T2lfdmNlNUt1MGc3a09CZ2h6ZVRyMmljM0JRTDd2bXd2dF96MnpRdm5nbzlaR0dCTkdLOFlONWhKT3c3amZvajdGMEpQdUFna1BJc0hsY1Nnek9wd1FKVzFFNU5sTW9ERHJyRXNEdWVoS2VPV3FQU284bkZfdkFIVVBTTDZaWHJPd3ZtLXNEQXhKcDVaRkhvQlhNRzJR?oc=5",
-     "source": "The Globe and Mail",
-     "published": "2026-12-19T16:50:57+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oMi1PakQtdFVCc3k4TTkxVUx2ODBoSTlDaGxmUFJzTWVxaDJuRVJsdmpvM0VSTThFRHlnWUNJaDhYNndPNVVYMHBzNWc?oc=5",
+     "source": "kalkine.ca",
+     "published": "2026-12-25T12:58:00+00:00",
      "tone": 0,
      "political": false
     },
@@ -25011,6 +24920,14 @@
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CY2x5aUdoYUh1TWh3ME02c2t3VXhtRVNkT0FhcWltVl83WkVkZWh6dGhDcEFxeS1LdkFvYlZZcXlyUXhSOGoyR0UzQWRHQQ?oc=5",
      "source": "kalkine.com",
      "published": "2026-12-22T20:21:00+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
+     "title": "Fidelity Identifies Four Investments for Portfolio Diversification in 2027",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRkdUbzlMLThLMjREVldMTGw2aDQ0UUtHVUJtaXlFelZRT3ZkV3l2VDBNWVpDVE5raEV3ZUZPdmx5UFUwOFcwTUpCZFRaeWMwVmxMOHdmUHlOVWFrS2dVMG5XOFJIOGdDaXhMMU93ZGdhWUF5MENES1ZOYW5vdw?oc=5",
+     "source": "BeritaJejaring.co.id",
+     "published": "2026-12-22T16:46:45+00:00",
      "tone": 0,
      "political": false
     }
@@ -25029,10 +24946,10 @@
    "political": false
   },
   {
-   "title": "What to Expect from Gold in 2027",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
-   "source": "Morningstar",
-   "published": "2026-12-23T08:09:02+00:00",
+   "title": "How is the Fed\u2019s shift to less forward guidance impacting markets?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdU0wbXRkQkhyaHFyZUR5bDdtWU93RnhhTnlMc2tZYzd0aURBSnlCVDlUdGpRLXU2cmtmdFpzbTUzSUJmdWRsOG1YMEo1ajF2aVpfLWgyeGo2ZUlRVHYwU1BqbUY4WEFIanpBRUgwWUlTMjBjNzlfTUNmTmZVQmhEaExWUkJVSDZVbmJ4QVlvS2JDemtWbHBLMHBUN3FPV0NxVUE?oc=5",
+   "source": "Brookings",
+   "published": "2026-12-21T08:00:00+00:00",
    "tone": 0,
    "political": false
   },
@@ -25045,10 +24962,10 @@
    "political": false
   },
   {
-   "title": "China\u2019s Central Bank Makes Market Support Pledge More Explicit",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3lFaGR3RXRQUmZrZTNfWUlYeTVnZWNHQ1IyTDlzbXpqTFZ1WEZyNzZMMk5iM2J6VUxTaG5OcTRzWE9JX3RncVFLZkRqRVlXNEtaX2d5cGhfcmdjSFpPbzBhd3N1emJxNURzc3hOVm84Slh2WHRaVDQwZDB0akJVVUNXdFl3UVc3TVJtemRwRlZVOUdpMXJWZ1ZmX05BSTJsclo2ZXc5Ri1xWWVBckZCbzdZSEJGN00?oc=5",
-   "source": "Caixin Global",
-   "published": "2026-12-25T13:03:00+00:00",
+   "title": "What to Expect from Gold in 2027",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
+   "source": "Morningstar",
+   "published": "2026-12-23T08:09:02+00:00",
    "tone": 0,
    "political": false
   },
@@ -25077,6 +24994,14 @@
    "political": false
   },
   {
+   "title": "China\u2019s Central Bank Makes Market Support Pledge More Explicit",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3lFaGR3RXRQUmZrZTNfWUlYeTVnZWNHQ1IyTDlzbXpqTFZ1WEZyNzZMMk5iM2J6VUxTaG5OcTRzWE9JX3RncVFLZkRqRVlXNEtaX2d5cGhfcmdjSFpPbzBhd3N1emJxNURzc3hOVm84Slh2WHRaVDQwZDB0akJVVUNXdFl3UVc3TVJtemRwRlZVOUdpMXJWZ1ZmX05BSTJsclo2ZXc5Ri1xWWVBckZCbzdZSEJGN00?oc=5",
+   "source": "Caixin Global",
+   "published": "2026-12-25T13:03:00+00:00",
+   "tone": 0,
+   "political": false
+  },
+  {
    "title": "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5",
    "source": "Fortune",
@@ -25101,26 +25026,18 @@
    "political": false
   },
   {
-   "title": "3 Big Questions Shaping Global Markets In 2027",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVVCbFVqQWpvUFp6V0Qwbng3UTdia3l5S0c0SjZScVpjdlJNUUFsMzBUZDlHblI5Vk1zX0N6SVR1NElSSXRjUmdEcHFON3dqVE9iNHR2Z0Y1Tjd1OWdVM0pTcmZqUUtIcWFCcnpSX00tdnpKX1VUTVl3cDVRQVVGXzJMbmZIeFI4enI1ZHRoa3o?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-19T08:00:00+00:00",
-   "tone": 0,
-   "political": false
-  },
-  {
-   "title": "High inflation shifts balance in global markets toward bonds",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUJJclAwYkd1ckQzTGNqUWQzVE5FX0FpenNob013U3RLcC1ROS1LZlg2bjljYTRCbVBXcjVEcGlMeDU1UXoyUldGSS1SYWZEV01fdGpVN2JCU19tZjEtbjlFcFI4aVpYTUE4TTNQRnZQOHF6b1NqOE1zMnZFMkxidHVzdHI0cXdxeENFWVBjRmdZRklMMFhQa1pNUEQ0bS1FQ3pv?oc=5",
-   "source": "Anadolu Ajans\u0131",
-   "published": "2026-12-22T11:24:01+00:00",
-   "tone": 0,
-   "political": false
-  },
-  {
    "title": "China's central bank vows to maintain financial market stability",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
    "source": "Reuters",
    "published": "2026-12-25T11:06:20+00:00",
+   "tone": 0,
+   "political": false
+  },
+  {
+   "title": "South Korean plan to move central bank out of Seoul sparks union protest",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-23T08:51:12+00:00",
    "tone": 0,
    "political": false
   },
@@ -25133,15 +25050,95 @@
    "political": false
   },
   {
-   "title": "South Korean plan to move central bank out of Seoul sparks union protest",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5",
+   "title": "Australia's central bank says policy needs to stay restrictive for a time",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5",
    "source": "Reuters",
-   "published": "2026-12-23T08:51:12+00:00",
+   "published": "2026-12-21T08:00:00+00:00",
    "tone": 0,
-   "political": false
+   "political": true
   }
  ],
  "news_feed": [
+  {
+   "title": "The 5 Best Semiconductor ETFs for 2027",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Y3Z5bk5hLUx1NndBV1dtUDJQdlRtRWE2OVBXY0EtcWNEdHhSaU1lSGJiOUt1Z0V0bGV4YzBPUmx5aUVjRG9NaU5GaUVTMjVZUVhmalBHekxKR05oNGJhRmZqQm1VRnVJc2ZqMF83TQ?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-29T19:20:00+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "SMH",
+   "name": "Semiconductors / AI"
+  },
+  {
+   "title": "Dallas Fed Manufacturing: Activity Accelerates Despite Weakening Business Conditions",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3pwSjg1dmpxVlNsYWV3U1RUZFJuVFlUOEFORXZZTlh0TFVRSzBaTE5LcTdsWEN3YVlKR3BfRW16OWt0UF9ndGFyY2c0VmF2YzVJWGJOWERzYllyVjhYN0x2VV9HQjM0M2poVDNuSmtfUDNCcEZvc21pZDFvOW5PRWYwTmNmdy16MXBxd3FDTlUxSzFsSFZBc2NnaVBReEZCT0tWa09jWUxhRjM5Q2FBOGFVZG03RnQzWDBYQUVMZWZfZw?oc=5",
+   "source": "Seeking Alpha",
+   "published": "2026-12-29T18:05:00+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "XLI",
+   "name": "Industrials"
+  },
+  {
+   "title": "Sector Update: Financial Stocks Higher Pre-Bell Tuesday",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbnBHenBXcTZwZjlTQzdJR2JhLTY5WGRKX1J4bFBwQk1vWml0aXh6SDhNTWRUMWxVazczR29XTWRwdElkV2hWd1I2M0hKOGZ3czZKRy1MdUxvLWp3SGlQOVNfVkNQRjZLNG5yMGEwSlYwRDNreEdaa1BEblgtaFRweXlqZzlnLVRjcERpVGdhdVpVWU5mem45YVdiejBPLWM?oc=5",
+   "source": "Moomoo",
+   "published": "2026-12-29T17:02:46+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "XLF",
+   "name": "Financials"
+  },
+  {
+   "title": "Invest Like Billionaires With These 4 Developed Market ETFs",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTRFRkluSlVPQUl5SlEzZmJYWHZCMkpuVTJwU2wxX2dVRmJYSlNOOHZ0U0RocGFSLTRzeVFubmNLSzZYYWE3RmdvSEVkcDZYOVJDRkZwS0wxVnVrTkgwd3J6dnFObFh2di0xZzlhNXdjN3F6bHRnbFpOdU1MRFpzeHRTTFNMeWM5V0drNlRPRDBaTnZCemlRTExFR3VTSFU0Y2RTai0tVmhqZXdxMjVoWms3TlRpdw?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-29T12:06:00+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "EWJ",
+   "name": "Japan"
+  },
+  {
+   "title": "Taiwan pushes back at Trump over China claims, says 'America's AI ambitions need Taiwan'",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQekVDMy1HX0RoODAtOUttMlp2SHV3T0N3NExpNkVGdm1vSlNjS2EydDFUNnlDUkdBOXY2OXNnd0tRTl9QQ1VsNlRvempPUzFDcU41YmdNM3F3d1NJNnFYNEJiWHFGQVRiUHRUbEJrcTRGZDdFdkVXMnNvdlFzSW5OMmV6OFJfRVRZaDJfWllHa3VwY3FQUHVLb3ZHeVJIbVdsWFVwSG1mUjJLNXJPa1R6WWpvTmpqWnhBOThQTEY0bjFUVHV0dUE3TmRhb3lBNmRZRU1TUlczOXZrNTNidzNUa0hVQWtFZ1JWZXRrUzJDOElCY0xCSHE1Mzl4R285SndZZ2pnLWNBVnhPa0lKVGZseU9HNVVTdw?oc=5",
+   "source": "Seeking Alpha",
+   "published": "2026-12-29T10:52:32+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "EWT",
+   "name": "Taiwan"
+  },
+  {
+   "title": "URNJ: A Trader\u2019s Game (NASDAQ:URNJ)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xM09fcWxEMmFvWmpUaWFydkNNRG9FSnQxZzFQMmkyRjVsRU1JcWhlbDVrblk0WTRxSUQ3WS1YU1FBUUdvVms0U3lvb1BDMG1scWJZUXlfSGx3VEcxMkNTSUVISmNJTUV4SU9lSQ?oc=5",
+   "source": "Seeking Alpha",
+   "published": "2026-12-29T08:42:01+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "URA",
+   "name": "Uranium / nuclear"
+  },
+  {
+   "title": "X-Energy (Nasdaq:XE) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1c3pHNG9SVVhYSGNWM2pjWVYxdDltSHR6blBpb3Qta25SampYekN3bHRxWHZacEJsdzBhNGlvLUtlM09nUDM5T251MDJaRGQ1UWpRSEtDcWxiSXVoRnJ5TGhIM1UyMm9BUXBIcE5yMEVtUQ?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-29T08:31:13+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "URA",
+   "name": "Uranium / nuclear"
+  },
+  {
+   "title": "SMH 261224 610.00P (SMH261224P610000) Stock Options Chain | Quotes & News",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oVTJmaU9wTEY2YS1wV3QzdFFFcFhwUzNNQnZfdE15ckFVVDdicGJmQzluTGladEU0dGhyTXBvdmJQb1p5N3V1TGhsWGhyLW9CYUwwTDNEVEdIYmJkaHJj?oc=5",
+   "source": "Moomoo",
+   "published": "2026-12-28T23:17:21+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "SMH",
+   "name": "Semiconductors / AI"
+  },
   {
    "title": "Why I Think Financials Can Outperform In 2027 (NYSEARCA:XLF)",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEYtenhLLUY4dTVFVkZrQS1JZ05NMlQtX0RqN19RU2tDbXhwSXQ0RUE0UVVvdnRobldZVXBSZVgyb2Y1ZWt6dVFQc2ZEYVdSLWJQb3hGVnE1N2ZVQjFreEtzRWtnZmxuTFJSRkhpWU1SczJuRU9WUFpFV0JtdnV3cE9Xb0N6SlFRQkwyY0d5WQ?oc=5",
@@ -25153,24 +25150,24 @@
    "name": "Financials"
   },
   {
-   "title": "Dollar Pushes Higher on Geopolitical Risks",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlgtSGxoS0t5Nnd0aHktcFlMSWtkSnZNYjhvSjd0SGxkRkpGd3lZZUlDZTZXQ0Vnd2VmTXZSLUNjZ29wZVUxQzFZMlRSWkpmcW4tU3BfVVZmRXB5VGRHa3A1Sy1XQkNYbWRRNWMzNWlPLThDRW9HNkNxNXNUcGdtaDhWUGwtTjZnWEprM1NJZw?oc=5",
-   "source": "Barchart.com",
-   "published": "2026-12-28T20:34:44+00:00",
-   "tone": -1,
-   "political": true,
-   "ticker": "GLD",
-   "name": "Gold"
-  },
-  {
-   "title": "Defense stocks near-term outlook after the Havana strikes By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVZ4Q053MjFiek5NTHhFZnNSb1FrSEo0WUFSRTJQMl9qa2Q3Ui1VXzVoUXJGeTEyVnFYSXhHM0JQYVZZVFBsaFlWc200VEhsZlVGX2JtaDdMVTVGN3g2bVgtQzBLVXN4ek04azVjYllDMnNUYV9CeWxsR1hDTE5rODRWVDFCWmVBdmZCUlE1WnFEMHNKSU85c3ZKT3A3UmY3SXo2LWtZTGJPTUVVZU5ORWtWd0w5SDBx?oc=5",
-   "source": "Investing.com UK",
-   "published": "2026-12-28T18:02:00+00:00",
+   "title": "Defense stocks near-term outlook after the Havana strikes",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFpISXJ0Y1JYRjY2OFhreWFjM0ZhZUxNRGJVcGZPeEpBZnZnR2w1WjUzSWRYRE9JSkNkS3BMSFhxa2tNSHQ1UE1DaXhlU2t3TDRFRFJYamVuWGs4X0ZsTkd4WGNOYVdQSkJpbTNfemwtd2I1eVBnWUpFay1rNC1lVmppUHpCdWhiNThZS01mMWVTbFhBWl81aF9nS1lMdUNiVFNvRWJ2T1hOODc4Wl9VY1lBaThXZDlGeFE?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-28T18:11:54+00:00",
    "tone": 0,
    "political": false,
    "ticker": "ITA",
    "name": "Defense"
+  },
+  {
+   "title": "Parallax Volatility Advisers, L.P.'s iShares MSCI Emerging Markets ETF(EEM) Holding History",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUdzand5Y3gtOE1xZmZLRjVJWExuNmVsb2RoYUs5YTdIOUpYOVBfNUNEVk9PaExnczcydEgzVGZzZlZDWEY1aHpXelprZ2FybDZtSUx4b2Z6QVZ0LU4yOURBLWtoR1VnS2ZFSkhQdklzejA3VkV0Q2t5dG9IaXQ1emNVbjVROE5UUW5CV3R3?oc=5",
+   "source": "GuruFocus",
+   "published": "2026-12-28T17:52:54+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "EEM",
+   "name": "Emerging Markets"
   },
   {
    "title": "I'm Buying 3 AI Power Stocks While Yields Scare Others (NYSEARCA:MLPX)",
@@ -25183,16 +25180,6 @@
    "name": "Utilities"
   },
   {
-   "title": "Wall Street's Consumer Staples Trade Takes a Surprising Turn",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZEpvWGh4UVlxRFVMRGZaWjZndDgweWtLNW5MaEJYeWJpZExDcE1vQlBNdy1WcmNSUGpDRGJiWW9fdEpQbkJzVWwxampJc0VoZEk4b19RT1pERVhYN2VuZV9YcGxJSVhLYWFKUTBrZWNSbkNyVHdtVHBWM1Uxb0o4Yk5jdGJYZWtTTl9lbkdSTjR6RS01ck90SUZLX0F4SEZxeVhkeEowMjVuSkdZOXNWcEl4enZtaEl4cVdMYg?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-28T16:54:34+00:00",
-   "tone": 0,
-   "political": true,
-   "ticker": "XLP",
-   "name": "Consumer Staples"
-  },
-  {
    "title": "10 most overbought financial stocks heading into year-end 2026 (XLF)",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaXowSTY2d1lQVTQ2ejF1OEdPbFBxWmRtNmhKWGxNLUhFZWZZMksxU0Qzam9iSEF3aTRUdlhqTW9DS3dCTmhoMUpuNTdIdVVFNWwwOU5KSXV0WEhERHZvSDczX0Z5SDdCcXVULUt0bWlUb1JSMk4zOEdreGhjVVVpMGYxNzFxdmRlckR2dlNyMlRIdmJ3ai04U25oZi1mMDkzOUE?oc=5",
    "source": "Seeking Alpha",
@@ -25203,9 +25190,19 @@
    "name": "Financials"
   },
   {
+   "title": "SPY, QQQ, DIA Post Gains In 2026 Despite Lagging Most Asian Peers: This Market Is The Best Performer This Year",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG83M1JKOFY0eVFjdG1odmFRS1dvOWEzcnhYUjNGSVI3V3JUMmhGeXMzZmg3VlVCWUdfSFdwWHUwakRNZjlaMkVYN2RrM1VQeEp2Y245MDczc3FONnZhekhqRXZuRUJrazlYSHRIS2NVa1dzWTNyYXJMWE9KZlFaS2FtTS0xc29CbWtmYXJjVXdvSXZENkdjTEZ5dDFVSHNEMmtvb25BYUpobDl0QnppNWtmZ3RpdGllTEF1anA3M1Yyb1ZCSUhDOTR2SHc3RFF3UlZxb2JR?oc=5",
+   "source": "Stocktwits",
+   "published": "2026-12-28T15:15:44+00:00",
+   "tone": 1,
+   "political": false,
+   "ticker": "EWJ",
+   "name": "Japan"
+  },
+  {
    "title": "If the AI Bubble Pops, These 2 Defensive Sector ETFs Are What I\u2019d Invest In",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfanhRZ2lCRmlSXzZJdi13TFJTajllbC0wTGhnbXIwSmd6LUxVR3UtX3QzVzdPdW11WE4xX2gyek52Z0U4U2V1c0NhT1VxYzZYQ2NIRnBYZk92VWhkQnFsY2pRMTJnU1VzaUxqbXp1UC1SSk82MlpRV3lWWkw?oc=5",
-   "source": "AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NNTBGanlmb2FnUmNGeWs5SmZ6WGhpVW1XT0FTZ2lYeUhsWUdGX3Nnb3N0Mm9QVWoyV3VsUUQ5Qkl5RmI3RXhtN1l1ZEk3UjJ1c1FvOW9LcEpEWmlNOTZnLWp4R1FrMTFESUhURC1kS3BpcGxXcFppdA?oc=5",
+   "source": "AOL.ca",
    "published": "2026-12-28T15:07:09+00:00",
    "tone": 0,
    "political": false,
@@ -25241,6 +25238,26 @@
    "political": false,
    "ticker": "XLY",
    "name": "Consumer Discr."
+  },
+  {
+   "title": "Invesco Stock: Is IVZ Outperforming the Financial Sector?",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVE5fMFNfb0luY2o5S0JscTVLTlhySE9mSzItend3MXZpeXJhMUZ6WUtlSFlNM29IVVBXZEhZX3RqbWI1eTRTOGlmazVjaWxBQmxWYy12elFseGRPQi1iZEtXcURacDM1MWpSVVl1ZjBpbnN0ZVBQTU1OUWsteGZIYkR0Yk9GakpmN3laVG1pMjhaNDE2S204NW9rSFNOZXJaYmVrQVZ1M3NnUQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-28T14:02:04+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "XLF",
+   "name": "Financials"
+  },
+  {
+   "title": "State Street Communication Services Select Sector SPDR ETF",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOemVMWkhtWVVkXzF5SS1wZ0dWSGVFbVM5YmtDTll3cjE0QVN6OXRiMFY2c180QnhtcTd1M3d6WUg1cnkxVnhzVkxOR180SDdQbXpPWVExRjdSYUExdU5xb1NEVElTZ1NjdXlOUUZwcWZ5a2pPX05CQ19GU182ZlBaNWVmMjBpd3pGd2I0M1ptZEc5SkNTSXgtRmtlaWR5ZFlNSWI1b3dDY1lJNHU3UU1rWDBwUEY2dG9TenVWT2ZELU9uenJNWlBCZkZmZGIzNHJCN0ozYW5tNUZZSDlTSzhkZklXYkN5bUZPUWZqN0M0YjE4TUt3VGJxdlVVNEIycGthSDZIRnBZWF9VdlNFeGh6NVY3SEJKOFNRR1p0MklB?oc=5",
+   "source": "ETF Database",
+   "published": "2026-12-28T13:25:59+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "XLC",
+   "name": "Communication"
   },
   {
    "title": "Weight-Loss Wars Heat Up Ahead Of 2027 \u2014 NVO, LLY, GPCR, ABBV And AMGN Lead Biotech\u2019s Year-End Watchlist",
@@ -25283,14 +25300,24 @@
    "name": "Consumer Discr."
   },
   {
-   "title": "SPY, QQQ, DIA Post Gains In 2026 Despite Lagging Most Asian Peers: This Market Is The Best Performer This Year",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdG83M1JKOFY0eVFjdG1odmFRS1dvOWEzcnhYUjNGSVI3V3JUMmhGeXMzZmg3VlVCWUdfSFdwWHUwakRNZjlaMkVYN2RrM1VQeEp2Y245MDczc3FONnZhekhqRXZuRUJrazlYSHRIS2NVa1dzWTNyYXJMWE9KZlFaS2FtTS0xc29CbWtmYXJjVXdvSXZENkdjTEZ5dDFVSHNEMmtvb25BYUpobDl0QnppNWtmZ3RpdGllTEF1anA3M1Yyb1ZCSUhDOTR2SHc3RFF3UlZxb2JR?oc=5",
-   "source": "Stocktwits",
-   "published": "2026-12-28T07:11:00+00:00",
-   "tone": 1,
+   "title": "How Is TKO Group's Stock Performance Compared to Other Communication Services Stocks?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3ZPRXRZVDZ4bGpINTNNMlR2eWlVYU8tbXR2OVRXME9UcjUzMHpPaWFjbnVqVjhwS3BzWkE0bW5ROGh5eUlTYjdleEJ5WTczeURoUWZKWXNSeVBxZ3R4VHVMYkdqbVRoTlM2RU1pSDl5STFvSEpKczNpamZpdHpueGJDU2NBUG1HbTJ0emxVZlJ1ekczZFpaYktRNlhNQlN5UUZDMA?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-28T08:21:47+00:00",
+   "tone": 0,
    "political": false,
-   "ticker": "EWJ",
-   "name": "Japan"
+   "ticker": "XLC",
+   "name": "Communication"
+  },
+  {
+   "title": "World\u2019s Top-Performing Stock Markets In 2026 \u2014 Did Wall Street Keep Up?",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2NHLXBQd0p1VmZaTmhXeG5rc0h3V0VnN2FfdG9nT0NRNTVMZ0hRYkstYVNIZDg5UG1adTFBZHVkc1JSRnN2bndYcy1aZk5ZWW1jcjJuWnc5Vm1uUjV3QkhNM3N5RUFFYmFjMlY4ZG5IWTlKbVFzbDV5V1hlX2NUSVVZTjI5anpPbUlKRVdvV1N6b0RMQnBPaVBGXy05R3U4TldKZWxzX3UzX0dFeG1FRmR4N3I4RFhJeVBxNjJ3bURQZDNCT21R?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-28T07:11:42+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "EWT",
+   "name": "Taiwan"
   },
   {
    "title": "Kospi Index and EWY ETF outlooks for 2027: Will South Korean stocks rebound?",
@@ -25301,16 +25328,6 @@
    "political": false,
    "ticker": "EWY",
    "name": "South Korea"
-  },
-  {
-   "title": "META_TITLE_SECTORS",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nSERQQVRveU9INHo3SS1sSXV6MEFLSnRtb2c5TDJMbGQ2V05RUHZRUGEwU3dPSVN4RkUyanJwWTBMU01CNW11NWtkcjNDbDAyN0dibVVCYWZRUQ?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-28T01:48:49+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "XLRE",
-   "name": "Real Estate"
   },
   {
    "title": "Trump-Driven Tanker ETF Turns 10 Million Won Into 370 Million",
@@ -25333,46 +25350,6 @@
    "name": "Israel"
   },
   {
-   "title": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 \u2014 But Chips Made The Money",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYURyMGxsLXJnUjVIc2laX3Q3Yll0Q3NYQkRRdlZqYkl2WDZWdXdQdF9ubXNMMkllMUdSbzhQOWVGcFdEeXlwR25nVmFubVZWQVdQNFpjdGFLb3c0ckUzbzI1MjdnUEZySW5MSGxLZUNxUEdBanRwbm9ldTUyZzZQN1hsWWY5ZmVEV2J1dTV5Uk9DZjJrNGJQaWY5ZFZOSXpJaEs1Z2YtN3l6b1RIVXdHZ1JobVZ3blBfd3ktOXZtN0R4VHptLUI2TGsza0g4Y0VzRm5JOVZYb2EwbzRJVXBiOXdIcnNkajNtMWI1TGtnaGRaTGRVa19IaA?oc=5",
-   "source": "Stocktwits",
-   "published": "2026-12-27T12:09:15+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "SMH",
-   "name": "Semiconductors / AI"
-  },
-  {
-   "title": "Six and counting",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02bDh5R1FtUHVRcDdsTERpX3dCTWZibXpucG9MczFvLVpIM1cyUkY2MjVtMzAzc09wbklwYnd1bFEyTVBob3NBeGtvdG1GOVVnT1ZkVllITHNsaFRCa0VGTE5Scw?oc=5",
-   "source": "EnterpriseAM",
-   "published": "2026-12-27T03:49:27+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "KSA",
-   "name": "Saudi Arabia"
-  },
-  {
-   "title": "EYLD: Emerging Shareholder Yield Should Keep Working In 2027",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1U5WE1oUWdiNzhCNFdfZVFtQ2pfUy1vc2xMc1VDZ05wT0RDTFFlNGdRQnhmdU5hYWk0T0tPRkwwTHNlZ201NEhaeUJZV0VHX2NBV2JSek41aWR3bkxrOWstMlBDbEdkamJJSk1vdWdXZzVULXNFWFBwVVI0YU83bmVXNHdFWl80R1NZRFJOeE1Na3RmZmQ0NVZMUkthUmFqMmc?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-27T03:27:48+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "EEM",
-   "name": "Emerging Markets"
-  },
-  {
-   "title": "DrJaguar8 | BREAKING NEWS: America's Three-Front Geopolitical Risk: China, the Middle East and Cuba Threaten Wall Street's Year-End Optimism 122626",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnd4Tk9FZDhFeG0wNkF0WEl5MzRxYkZ6WDBUaF80WHJzYnZHcmJQOW5HMnRCdjQ5QUxQZmRmRF8xUGYza2NKTWYyY2ZINWQwLW1BUXFjSTVnTTBQRDhCbEc3T05XLXZJdnM2NWQtY1ZBakZPYUViMVBNUkUtR0VPQl9sNWVTXzZZUnY1ckF6QW55ZUFzVElNTkxQSFFkQWtSd3UtaVhWeWJOMllsdkQxTFZNbEFiSFhVR2xRTHJKT3pEYUda?oc=5",
-   "source": "Moomoo",
-   "published": "2026-12-27T00:11:08+00:00",
-   "tone": 0,
-   "political": true,
-   "ticker": "ITA",
-   "name": "Defense"
-  },
-  {
    "title": "Gold price could rebound above $5,000 in 2027: Goldman Sachs, UBS and Bank of America share forecasts",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajdRR3pDdk53ZnNMRHU1YTR1RUw0WDlkcVRnSnVxNjU4eUN6NC1hX2lVOWdJNU9KWV9tMlFIN2J0QTFBUDBkOXRYeGUxVDF2LWEydEhuVnBlak1qbDJDS0hiUE9mbHh3ZjhJNXVYSXNJMnZqOTE0QmRHNUZzcXpGYWRiNWI5REhld0lpQ21IYWRfVDlGYjlWV2VFRURsbzU0VEJENEFSSnBkTWJUVklJTjM5RzhNbi1uM1lUSmZHd1BFYS1xRnpYR3NfNmlOcTAtZnY0TmJWX0VjblQ4ZVowQg?oc=5",
    "source": "Business Upturn",
@@ -25381,16 +25358,6 @@
    "political": false,
    "ticker": "GLD",
    "name": "Gold"
-  },
-  {
-   "title": "iShares MSCI EAFE ETF (EFA) Stock Price Today: $100.62",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jeUstT3ZhbUtXeHU3b2xWT2x0aUhvOW9peTdUWFVvQ0x3RkdwWkNRVzJNY2Q0cUlYcEhLUzF5VUhnWTU2UlZwTzdLUUNGOU9odUpvTnF6eDh0d29IMDJCNk90VnhoYXF4ZHl0eFFaQzJEMWdxZjFHRUdwcTM?oc=5",
-   "source": "Pluang",
-   "published": "2026-12-26T13:19:13+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "EFA",
-   "name": "Developed ex-US"
   },
   {
    "title": "FRDM: A Better Way To Invest In Emerging Markets (BATS:FRDM)",
@@ -25444,33 +25411,23 @@
   },
   {
    "title": "Global X Copper Miners Index ETF (TSX: COPX) Stock Price, News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWlYxbHpDdGc2aTVmX2R2NTlRUlJkUnEwelIwUWpwN0xSYUo2Zl8tX2hFY1lJV3RtOHFObk14b0V0MHF1b1I1WUpsTHkzZ1BiSkE?oc=5",
-   "source": "Kalkine",
-   "published": "2026-12-25T14:15:07+00:00",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oMi1PakQtdFVCc3k4TTkxVUx2ODBoSTlDaGxmUFJzTWVxaDJuRVJsdmpvM0VSTThFRHlnWUNJaDhYNndPNVVYMHBzNWc?oc=5",
+   "source": "kalkine.ca",
+   "published": "2026-12-25T12:58:00+00:00",
    "tone": 0,
    "political": false,
    "ticker": "COPX",
    "name": "Copper miners"
   },
   {
-   "title": "State Street Communication Services Select Sector SPDR ETF",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTEVWWHU3QUY1Y3ZhN1JHSUJQeUFpakJGVnhZaXBPRXNJNmQtWHlDX3RHOXZfYUZxbUpqTWVOV0wxM1lObTg1d24tNWJXMzRFLTZSYjRHMjlIOHVOcHhJQk9Ic1RacUs2R2gwNngxXzRxcjJDT3BaRHhvTkhvRER3MHFzMGo4RHR1MlVsVW1sc0Vfc1hiZV9wUmkwMVgxVy1FS2ZiUWpDajJGQThZYVlkVHF1cWdpSWpPWGF3S2FrRkFYMXdUZmZOQlJnTVdxZVA3OUtHZW9WNmtmcHFIdkFmOUFzbkxHNHFJa043aFlNWFQyLVhjVnl1Z1g4S05JR0JvY2pfRE5ycW1wdTN5dTlIN0NpaTBiMVo3WmJuWU93?oc=5",
-   "source": "ETF Database",
-   "published": "2026-12-25T13:56:00+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "XLC",
-   "name": "Communication"
-  },
-  {
-   "title": "Should You Invest in the Vanguard Materials Index Fund ETF Shares (VAW)?",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0NBcDZGUWh4eHQtenBSb19TaVlmSFVBcDBTUlRJNGtwNHkyNVNjQ1NrQ19Cd3BXaDA3ODhxcnF3aXlmaFZzSnBzeUxYclRwWEI0bkMtNFozQUxWcTRtdmg0QXNCT0Rhb3BYV3RnXzdFWjJCT0gxRXR2bzdSQlpNX1pyZVNSam9Ucl9BREQ5SnJMNF9UcVhpNnZuZzBIMmVWNkRv?oc=5",
+   "title": "Gold And A Softer Dollar Make These 3 Funds A Stranger Match Than You Think",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0V1U2NIWlZoVk1MUjJMY1VkaWd4SnY4VFU0bmN5WHMyM2JoYUhWdEgxajN0eDMwOHh2N1VGNU5JUms2VmRJTmlLdURmVEI2czU5WVlDWm90cXZzSnFBbEJVSFY5aC0zdFYwZTA0UTR4SXVQSjRPZ1M2MlBvV0p6Ny1jS2NPMXJoT1RsM296Y3dwX3pUd3VieGNsRHc?oc=5",
    "source": "Yahoo Finance",
-   "published": "2026-12-25T10:20:02+00:00",
+   "published": "2026-12-25T12:09:12+00:00",
    "tone": 0,
    "political": false,
-   "ticker": "XLB",
-   "name": "Materials"
+   "ticker": "COPX",
+   "name": "Copper miners"
   },
   {
    "title": "State Street Technology Select Sector SPDR ETF (XLK) stock price, news, quote and history",
@@ -25503,16 +25460,6 @@
    "name": "Technology"
   },
   {
-   "title": "Should You Invest in the State Street Technology Select Sector SPDR ETF (XLK)?",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVGNHSkNydGg4engxTFdYQi13dW9jdGlwdE9UbkRxN3pGNnhMd09BZVhUWWRqWm93Y2JmcjFNd1NQaGlPU0FrZXRKN0pLTW1pSjBQUmpxRzFqUjZDNEM4MU5wSWZLckRLOWNQQ3J2OEEwTmFCeTA3WjlNd3BlcWpIZTdyaWlJNWZBNDBhZlJMampUN2FLaWJDTHNadkEzX29QelFhMEJVWk5KWkt1WmZZWEJGZHlZS0NKN2pRRjFUNnhYYkRXSzhzZTNSck55ejU1MTdQcDRsWWI1M1pnajR4NjlrYmxkZw?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "published": "2026-12-24T21:16:13+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "XLK",
-   "name": "Technology"
-  },
-  {
    "title": "Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWGZJT1AxUEllREJWaWFCZ0p0SVBoMk5IMFNjN2syWjR5VnpwenRfZXRySjNLS1R4VDlJVG5mWDNnNTB6eGY0WjRuT2xCdXhLcXozeDZLTGEyeFNMXzc2MlVYemNPdjk0d0RwZWM5SzhVbGZTTUYzbGVvMWdyMnF6dVB5dWthTExaQS1RUnpNSWItclJGcE03dU1qVzR2M180NExoNDZyZGh1aVNzaEhWTUV5LU5NRXpFa0FHaGkwNA?oc=5",
    "source": "24/7 Wall St.",
@@ -25521,16 +25468,6 @@
    "political": false,
    "ticker": "XLV",
    "name": "Health Care"
-  },
-  {
-   "title": "iShares Russell Top 200 Growth ETF (IWY) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43NHljOXUtSDVVQmVNa1dueGxGS1paVk9kWXpldHZrcjEtQnNCR3RvSHRlLW1SSy1TQzM2aEVJbmREZG9PVUVZZ3pXcC05ZlJI?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T18:00:00+00:00",
-   "tone": 1,
-   "political": false,
-   "ticker": "EFA",
-   "name": "Developed ex-US"
   },
   {
    "title": "State Street SPDR Portfolio Developed World ex-US ETF (SPDW) Stock Price, News, Quote & History",
@@ -25551,36 +25488,6 @@
    "political": false,
    "ticker": "EFA",
    "name": "Developed ex-US"
-  },
-  {
-   "title": "Viatris Inc. (VTRS) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56T0FCRjVhZWxiOTl1RTdYTjFYYS1xTjRnU183QmEzbTBuekJwZ1lBSGd2N2twVFpHbEVfcFgtYWxfOEFCaFlKVUZ2SkFydl9QbHc?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T18:00:00+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "EFA",
-   "name": "Developed ex-US"
-  },
-  {
-   "title": "State Street Industrial Select Sector SPDR ETF (XLI) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3UHdObDBhVHpDb0VNOWVDRlphZnJ0NGg1b1dzMGt3TVE5SmtnUkx3M3ZNa3pSN0RrWU5CLUxlYm5abzVxbG5qM0QtdlBuS0RJ?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T18:00:00+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "XLI",
-   "name": "Industrials"
-  },
-  {
-   "title": "VanEck Uranium and Nuclear ETF (NLR) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PTFl0ZDBVaGhtb0F3c3NZMmlUWE4tZEE5cXhSUEliSGsxaFRPM0ZVTERreWh5WXJKZjhZUW0wQXdmM1hQaElLT0FHZTdSUjVJ?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T18:00:00+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "URA",
-   "name": "Uranium / nuclear"
   },
   {
    "title": "Global X FinTech ETF (FINX) Stock Price, News, Quote & History",
@@ -25613,16 +25520,6 @@
    "name": "Communication"
   },
   {
-   "title": "Notable ETF Outflow Detected - XLK, ORCL, DELL, MSI",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSnUyTWFCTjQ0SUV2ZXYwWkMwSGx6YmluNTBPVElQWkpVWHNNTE1ROU5ueDQtR1N2eTVjaURndnk5NklCdXZzYXVMalJwSHh4SUpsejhDVDA2WUx2ektaTm1ubUFuLWdOR3JlU182WUpTa2ZnSllSQzBpZmdIeUdORlhLLUk?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-24T15:48:00+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "XLK",
-   "name": "Technology"
-  },
-  {
    "title": "iShares MSCI Japan ETF (EWJ) Options Chain - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWHFIVEY1ekoxcGVmRjRvRVlSWmoySmxVMjRjM0d6STQwYWdVV2JnZHE0akVPZzJ2QU5JOW5BbWkwVlpFVGRHdjIzdXQ5MEZvU0JHTE0xc25OM2pqSFlMLVVRbzM5cnlLbEE3NTRSZXdUdTFCV0E1MFZnclo2ZjRCeEp4Q3g4Z055OUNXekF5MHk?oc=5",
    "source": "Yahoo! Finance Canada",
@@ -25633,16 +25530,6 @@
    "name": "Japan"
   },
   {
-   "title": "ETFs Investing in Redeia Corporacion SA Stocks",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNYklmVUo2QW9feE9IWmVha2g2R1h3MDNKcnc0ZTBzNGN4cnRXQmg2bzdSTEFkZVNUX0xTblcyMi1vV0FvclNSSkp6LUlJd18xLXZrYWFUYjRPaFBzMnc?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-24T15:31:19+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "EFA",
-   "name": "Developed ex-US"
-  },
-  {
    "title": "National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end (XLU)",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ091ejdSbmM1WENjcUg1RWRHNTB3bkw5Z3NOaG1vaktUbE94Q2pNenNwUHZYYjgyNzM2dkQ0UmJBWGhjQ3FNZG1XTUtZdjRSLTZLTkg4am5pdHJNWnZISkRIQXMwbW9MWGoxemZSVHpEY3ZMaUgxc0ZpUGpIVVUzYXRTR09DdVU1MGFkZFlBdXRvSHNaWTctTkhlZjU5STdxRUxDRjVvXzVOcTE2VmJHUHFqTQ?oc=5",
    "source": "Seeking Alpha",
@@ -25651,16 +25538,6 @@
    "political": false,
    "ticker": "XLU",
    "name": "Utilities"
-  },
-  {
-   "title": "Communication Services Sel Sect SPDRETF (XLC) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pZWt1eC00N3pkdkJpLTNsVWZMVUw5LS0zM1ZENzNtalo0YmthN0NiaHB3Qk9iYUdrLUtlT2hRTnhmY256ZF9ubjlkTWRSQzN0d0UtbkVvNlJZMXdfVkhj?oc=5",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-24T14:27:33+00:00",
-   "tone": 0,
-   "political": false,
-   "ticker": "XLC",
-   "name": "Communication"
   },
   {
    "title": "Sector Update: Tech Stocks Flat Pre-Bell Thursday",
@@ -25733,6 +25610,16 @@
    "name": "Health Care"
   },
   {
+   "title": "Should You Invest in the State Street Technology Select Sector SPDR ETF (XLK)?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWNDSEJDbzFpYXVfMjF3N05xX00zeVVvU0xsdm95d2NlUXFwUXRZRTRHbjlMNGJYalR3UlF6eXk0LV8tYU0zdTNBaDdTei1Db1RwVDJLNHowN25HQzcza0hWYTAtdVcyZTRlRHg2Rm54anJYdHMwelF2emRvMXVkRFlzVjEwR25jYmxlYlRvYlVVd0xFb21UMEtvcDR4elM1NXZjdg?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T10:20:02+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "XLK",
+   "name": "Technology"
+  },
+  {
    "title": "Life-Changing Dividends for 2027: Seven REITs Paying Up to 24.6%",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUJQYmZHWFFRSXZvbWtEY0M4WDN5d1pvckVRQ1ZuMG1rTEszOXRxRGVvazU4MHhReUxlR0tIZ3M5Y3BqOUlqRGgxM3BBb0NQTldHMHFKVG5EamhTNlBpQTlDNVRSYjhBejF5NFB0bjdULTBXanpOOUV1TFM4MU9iSzNwNmZEMWhDWXRnc0dJTlB5bFh2YXc5Wg?oc=5",
    "source": "Contrarian Outlook",
@@ -25741,6 +25628,36 @@
    "political": false,
    "ticker": "XLRE",
    "name": "Real Estate"
+  },
+  {
+   "title": "What Should You Know About the Aircraft and Defence Stocks in the iShares U.S. Aerospace & Defense ETF (CBOE:ITA)?",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS21pYXdZUUtvYW9nY3AwV0FneXhPSEpmQzlBdTB2c08wcUJUY1BrZWRaaHZ6TmZlQnEzUV9ZVmxabHZ0WmlDblhFNnNKUURSUDNLWVBEWnBQMGJrWXlRVmpfNUhCTGFDeEw4T3A4TGlMTHJ2RWVSQzR5RnRkM09DZlBGZVF1Sl9rd3JGS2lFVS14b3ZFYWN3UE95Y2tlVVRuMEpnOWJsaWdjZjJ5STVmbDVLZ1JKZGdSajBPSTFRYzVOUWg3QTNwUUE1dEp4TFNiSUFwcnNad0NFQkhUdXJRMWdOdnhMU3M?oc=5",
+   "source": "Kalkine",
+   "published": "2026-12-24T09:57:00+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "ITA",
+   "name": "Defense"
+  },
+  {
+   "title": "CEMB - iShares, Inc. | News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa3lPSm5UM0EybHkxY0ZxSG5zeERrc1Z2UlRuWGo4SloydXRFVGUyNVNsSXRjTU55V09FVVVQRV9UMkppbG80UGNVTjNwNHFPUHVwOEZMRXBfSjhlQjF0LWFSZkFvTlBkbVhwUU13ZlBWd3BDZlZtM0l4RkdjWUxWd0Y1N0xQVnM4cXRSY04wS3Q3OXlsS1RUQWpEek5EdG9odDVUVV9qbkJRNWV2Unc1bVA3MFpfVFE?oc=5",
+   "source": "OTC Markets",
+   "published": "2026-12-24T08:00:00+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "EWT",
+   "name": "Taiwan"
+  },
+  {
+   "title": "XLK Price History for S&P 500 Technology Sector SPDR ETF",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EWU1KT3lfOHhfY2p4a3FKY0dFZHMwR0d0d1J4aUpQekpyQnJSd0RvX0FlTUJZNzZNYUpuQWl3LVFudUJRRW5va0lLdTRjRmg0Z0taX3gxTmY4SmJDN0JOQk5LZE84a0tVbjhmQUZLbTU0cmotWDI3WWJDdw?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-24T08:00:00+00:00",
+   "tone": 0,
+   "political": false,
+   "ticker": "XLK",
+   "name": "Technology"
   }
  ],
  "events": [
@@ -26364,6 +26281,10 @@
        [
         43,
         91.27
+       ],
+       [
+        44,
+        91.83
        ]
       ],
       "run_up": 0.12,
@@ -29368,6 +29289,10 @@
        [
         43,
         89.5
+       ],
+       [
+        44,
+        89.54
        ]
       ],
       "run_up": -1.73,
@@ -32372,6 +32297,10 @@
        [
         43,
         83.97
+       ],
+       [
+        44,
+        83.91
        ]
       ],
       "run_up": -9.83,
@@ -34997,6 +34926,14 @@
      "political": false
     },
     {
+     "title": "Trump tensions and economy loom large as Brazil\u2019s Lula begins fourth term",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUndrTzJRcnFTSjBzdF9sVmZsN0xIRmIxd2dkQndKUFlfRWhpcXZfS3dkMUJNTjBrdk41bEVpa290bFEzandBRkFseGxodjV6cWNId2JWaGNFclVfWnl3VzJvSzRvUDk3UDFDLUt4enRqcWJfUlpVek5CM0N4aUR6NXJvX0ZHYkhyQ2Y2eGJrRQ?oc=5",
+     "source": "The Japan Times",
+     "published": "2026-12-29T02:16:00+00:00",
+     "tone": 0,
+     "political": false
+    },
+    {
      "title": "Brazil Police Carry Out Searches in Money-Laundering Probe Involving Flavio Bolsonaro",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWtIejBlYjVFdk1Fa2t3RkRvRUhIWWt1SF9SUEdFa1dablQzcFAycTNrcXM1eGRCRDVrU3hzbUxOZXZoWXF5cGctN2hmUXZKZEhTcWtoazZNUi1XZWhoSGVBby1haEpnNUl1Y0Y5RFBGa0hkbXhkMzc2bHNvOUxlNUxiNTBPZ21aUFBSVFdOVTNnVEkzMWlleWtBWlJDWHVvZl9qMUF2Nzh4OTFwRjF3VVJPajkteVFrZmJMeTgyVHR1NDBwSlRFWg?oc=5",
      "source": "U.S. News & World Report",
@@ -35031,7 +34968,7 @@
     {
      "title": "Fl\u00e1vio Bolsonaro Faces Money Laundering Probe Tied to Betting",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHNZMWpoWUxvWndlcVRpbEVDb3Rqc2NGdDBQQk1vYkVxejNkVUFqTEFJMEtvZXRWa05YcExzeFMwWGVNc3NhcmdlVmR4SncwM1luZzlUaFFIdE5vVGoxNXJwTEtTMjN6elZ5Z2dMSHJJZXZFaFl1QTBWbUI3WU8xcGR6WW1Lc2dPNDB2VURRRzlkMkcyZF9XTUkyY0Y1YkdhT0hSRm96T3lBOHpteWVlRlBn?oc=5",
-     "source": "Bloomberg",
+     "source": "Bloomberg.com",
      "published": "2026-12-22T17:52:55+00:00",
      "tone": -1,
      "political": false
@@ -35057,14 +34994,6 @@
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzBsbkIyaHBlTTJVa3JQWG9faVI1R1lua0Q1YmVJVzYtUXQ2ZG40TkMtUldmOTdMTWExSnpZTC1zVDVCMVdyLU5nS2pBUlI5VXZpMzAwLTJseXBOQkQxM3FaVDRyODJwWm55MEZURWpNZDRWN19WaWUtWlJKd2pXYmc3TGVBZFBGUDBSR1B0TW8xdE9BLTJVbUpEQWJRai1zcU5IYUExazIyWEZoYUVxc2xGUW5UM28?oc=5",
      "source": "DD News",
      "published": "2026-12-26T18:48:46+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Flavio Bolsonaro targeted in Brazil money-laundering raids",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEwtc2htQVJLSHhOVHBhSDZad3A1a05KRzY3WS1PZ0dvRF9Gd2dUSTdCNzhNSDF5U3JKNVAtNVQ4aDQ3MFQwdXN5VjNCSXdLSzBIM1VWZC02dVVpbDVSQ2pibnZLOTRpVEFZaU9yeWU3RS1aMkU1SDdYX042MUNMQkMwMVEyOWZZRUFTX2ZhOHAzWXc3a2hnTlJDNUo?oc=5",
-     "source": "CTV News",
-     "published": "2026-12-23T02:59:00+00:00",
      "tone": 0,
      "political": false
     }
@@ -35629,6 +35558,10 @@
        [
         42,
         91.9
+       ],
+       [
+        43,
+        92.07
        ]
       ],
       "run_up": 1.11,
@@ -38114,20 +38047,20 @@
      "political": true
     },
     {
-     "title": "High Court petition seeks to suspend MK Shalev's voting rights over citizenship",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfa3AzbUF2T1hva0pQUktNdjNtaVpjZTVkdmtBSmFOTkctcjI5QnRxR0ViU1RwTzZiUXUxbG1DdExuamRVQnBtSzQxaE92a19kQ0dlYWxoM1BDRE95aHB2dG1nQWJyeTBMT3d2LVJUdXJCTUd4cGl0NEFvSQ?oc=5",
+     "title": "The loneliest man in the Knesset: How Naftali Bennett can become Israel's kingmaker - analysis",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBza0hUcW52bzJ2SDdRS2RzUU42QzU2czM3UEdrc0l0dDUzUUFBSF8xaXF5R1BsbzBqU0NsMHEwdDk0anktOTRtRjZMdU93MDc0VWFlLUw0LWVJZzNWUDV1dFBFQ0JpQS0za1dYYy1XdTVmZXNjeWZJY013bw?oc=5",
      "source": "The Jerusalem Post",
-     "published": "2026-12-27T14:09:08+00:00",
-     "tone": 1,
+     "published": "2026-12-24T13:06:30+00:00",
+     "tone": 0,
      "political": false
     },
     {
-     "title": "Ra\u2019am, Joint List to chair key Knesset committees under coalition proposal",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUltaEJmVFctUWc4SEhKSTJpUnNxNmluMURjLVgxTTlfRXY5OHQyaVY2S1lYOUVIdDBOY1NHU1VJWkhwTEgwNWxVNEpuUWxSWFVBZHRuZFRjczE1SV9vVXFwc1BYQkVhSUhfMWgzaEg5SjVKMjIxUG11a0JzMVAtWnhuYnZUQ1JZcU91Q3hldk85RzFHQ1prcmRxYWtCdEF1TkFaVEVUZWUzVy0wLUE?oc=5",
-     "source": "JNS",
-     "published": "2026-12-20T17:21:32+00:00",
+     "title": "Mansour Abbas gives Gadi Eisenkot one month to include Ra\u2019am in the coalition government",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdHN6amJQMmdKdUthd09OVzFla2E0ZEtLZVNqekxHckJjMTB0MUZYY0VQeG5QWVJYenlkSUpqX0dNN2ZzbXN2T3RIQmV1RkVkc3htaHR2QjE3X1dwUkRSc0N2NzNuSlNWQ3hPY2U3aWlXLTBKeHlORktRRmJ2ckpnc1g4ZHVCQ0dUM2pwb1M0ZjVkZWNTWlNDZ1Q0cUhvdUcyLS14dllKQWZER1RFQ19GZlNrWG1jV21GR2wzVDF4RTl4MzRraGQ5Tg?oc=5",
+     "source": "i24NEWS",
+     "published": "2026-12-29T06:52:00+00:00",
      "tone": 0,
-     "political": false
+     "political": true
     },
     {
      "title": "Unmasking the 'soft right'",
@@ -38138,15 +38071,23 @@
      "political": false
     },
     {
-     "title": "High Court petition seeks to bar coalition MK from voting over US citizenship",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FkcFFCMFNNNUlkaUVVTUFKdTAtRU5rbzQ5UVZ2T0p3Si03UHhvQmdRZjZ2YmxTYXdFVkJKemVwaWtHMFpUb05DMTJzWHk3WEtnQ05ZR3VwSWdlWTc5VzZsdkRxZk9OTE5ZYllEMWJqbE13ZFJFX1Q2OXp6bFN2TVBycnBDRDd5MW5OVFEtdGtPZ2o3VWN4T0YyWWprb1R0SGNNUWhZVWtMVWpXS0FKQzRpbDM?oc=5",
-     "source": "JNS",
-     "published": "2026-12-27T12:43:34+00:00",
-     "tone": 1,
+     "title": "Petition challenges MK Yonatan Shalev's voting rights over failure to renounce US citizenship",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfa3AzbUF2T1hva0pQUktNdjNtaVpjZTVkdmtBSmFOTkctcjI5QnRxR0ViU1RwTzZiUXUxbG1DdExuamRVQnBtSzQxaE92a19kQ0dlYWxoM1BDRE95aHB2dG1nQWJyeTBMT3d2LVJUdXJCTUd4cGl0NEFvSQ?oc=5",
+     "source": "The Jerusalem Post",
+     "published": "2026-12-27T14:09:08+00:00",
+     "tone": 0,
      "political": false
     },
     {
-     "title": "Bennett Accuses Eisenkot of 'Biggest Election Fraud' Over Chareidi Draft",
+     "title": "Israel plans two-year budget as government faces pressure over defence costs",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeXJkbFhwcm9wVEE1WDNlOFpUMUlaR0FfQy1jNG1SY2NrSG15Uk5lU3Z4RGc5OEQ1RkJHSUg5Z0swc2V3U3RIMmN3eE01S0wtaWE1R29EV2diRUFSeHQxcGp0X2VIWTRKX3drblM3WGxBOGtPSHhXN2F5RDNBaFp2SGs4WVFkLUxm?oc=5",
+     "source": "Antigua News",
+     "published": "2026-12-29T10:00:53+00:00",
+     "tone": 0,
+     "political": true
+    },
+    {
+     "title": "Bennett Accuses Eisenkot Government of Draft Election Fraud",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5VkFDZmtTRzNuUjJGdlhnOFZBdEFCWTl6bVl3NWtVU1pSVTFwRXUxQVNBVWlwNmJGT2Z5ZGxDMVJiS1FvZ0xiWThzTkM5Zms2VDNKWmlfNlBSdWVFQ3ZwS2x6eDFwRzBQNFVyeTk4c3VSSnVqR29DVFJTRQ?oc=5",
      "source": "JFeed",
      "published": "2026-12-28T19:20:00+00:00",
@@ -38699,6 +38640,10 @@
        [
         37,
         113.99
+       ],
+       [
+        38,
+        114.38
        ]
       ],
       "run_up": 15.21,
@@ -41679,6 +41624,10 @@
        [
         37,
         117.18
+       ],
+       [
+        38,
+        118.69
        ]
       ],
       "run_up": 24.58,
@@ -43241,7 +43190,7 @@
         ],
         [
          -10,
-         86.39
+         86.38
         ],
         [
          -9,
@@ -44127,7 +44076,7 @@
         ],
         [
          58,
-         138.11
+         138.1
         ],
         [
          59,
@@ -44659,6 +44608,10 @@
        [
         37,
         105.28
+       ],
+       [
+        38,
+        105.29
        ]
       ],
       "run_up": 7.14,
@@ -46101,7 +46054,7 @@
         ],
         [
          -40,
-         102.06
+         102.07
         ],
         [
          -39,
@@ -47639,6 +47592,10 @@
        [
         37,
         94.19
+       ],
+       [
+        38,
+        93.87
        ]
       ],
       "run_up": -5.2,
@@ -47681,7 +47638,7 @@
         ],
         [
          -83,
-         97.61
+         97.6
         ],
         [
          -82,
@@ -49963,7 +49920,7 @@
         ],
         [
          27,
-         119.56
+         119.55
         ],
         [
          28,
@@ -50619,6 +50576,10 @@
        [
         37,
         92.65
+       ],
+       [
+        38,
+        92.06
        ]
       ],
       "run_up": -2.43,
@@ -51843,7 +51804,7 @@
         ],
         [
          59,
-         98.27
+         98.26
         ],
         [
          60,
@@ -52523,7 +52484,7 @@
         ],
         [
          -78,
-         102.1
+         102.09
         ],
         [
          -77,
@@ -52915,7 +52876,7 @@
         ],
         [
          20,
-         114.29
+         114.28
         ],
         [
          21,
@@ -53128,20 +53089,20 @@
      "political": false
     },
     {
-     "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
-     "source": "Britannica",
-     "published": "2026-12-23T08:00:00+00:00",
+     "title": "Eaton: The Market Misread The Midterm Election Results (NYSE:ETN)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY3pGUlJDTUNrMXNqWnVLdG1jUXRjSHZMNEtxNWlyUE1pM1FybnAyMjlmNHBxWUFWRW11MGhTdGRtZGdQdWJ5bEN1YWZnU2RmbXVfYUplbFRCOGpDZFl0Q3NLRkowY2ZzZGJOeVJzZjc5LXdpWmxOb3NPM2Y2bkZabXFRbTd0dEN3RDY5cGFXU2NwOTl4WEgwRU53?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-29T12:15:23+00:00",
      "tone": 0,
      "political": true
     },
     {
-     "title": "The elections and political battles that could shake markets in 2027",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHdCMHFUS01FVC04MXNzRWNZS2RhLW1rT29sX3plalUzVG90V0ZBRWlldldyd2FBeFlsdGo5ZVZmVVU2Ym5TWkVONmRweE1GWEs1Um1KZ25laE5MMzhoSkhTX2I0VWg2enltaXNUdFlZNEl0bkk1bS1hTnNxeXU3TkpWbUxqamxJSkhWcTdBYzZ4N2NSbks5dVhwNmdtSkw1Q3hEUFpDQQ?oc=5",
-     "source": "Euronews.com",
-     "published": "2026-12-28T05:15:12+00:00",
+     "title": "Volatile Year for Stocks in 2026, But Dow Set to Close in the Green Again",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1BRakdvck5KYjZLeFBObU1LSUUxWTgyUmNmVjJ6OUFaQUVmZVVZbjZoMFloSjQ5M3RrMHRPRGE3ZHRCT1dJZTM1c01rRHo1U2JWbFBCZnYzUXFOYnFrdWU3RkVneFpMaHR6YV9XNFNGTC1kdEc1Nlp0Y2oydlAwQWR0aFdOZw?oc=5",
+     "source": "Hungarian Conservative",
+     "published": "2026-12-29T16:01:50+00:00",
      "tone": 0,
-     "political": true
+     "political": false
     },
     {
      "title": "NASDAQ falls as investors worry about new chips restriction",
@@ -53152,12 +53113,12 @@
      "political": false
     },
     {
-     "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2lOeUdTeWxQc3BRd0YyTXhKUnozUlUzN3AtUG84M2VvV3FVVkpzckR0S3hWREFzYldvSjZBSjBGcWNaYmJhZGVtMVlBQTczNFAyYmhxelQtSmNpWmRPYlcxaEFMU0lHLU43N3BrUEFxdVlPMmIxRXRUc2dXRDhsTlEzelZBdkk1RGs0RkpLN2I3Vzc4aXdzUzB6QW5ydw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-26T10:22:01+00:00",
+     "title": "The elections and political battles that could shake markets in 2027",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHdCMHFUS01FVC04MXNzRWNZS2RhLW1rT29sX3plalUzVG90V0ZBRWlldldyd2FBeFlsdGo5ZVZmVVU2Ym5TWkVONmRweE1GWEs1Um1KZ25laE5MMzhoSkhTX2I0VWg2enltaXNUdFlZNEl0bkk1bS1hTnNxeXU3TkpWbUxqamxJSkhWcTdBYzZ4N2NSbks5dVhwNmdtSkw1Q3hEUFpDQQ?oc=5",
+     "source": "Euronews.com",
+     "published": "2026-12-28T05:15:12+00:00",
      "tone": 0,
-     "political": false
+     "political": true
     },
     {
      "title": "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)",
@@ -53705,6 +53666,10 @@
        [
         36,
         95.54
+       ],
+       [
+        37,
+        94.41
        ]
       ],
       "run_up": 3.37,
@@ -55560,14 +55525,6 @@
    },
    "news": [
     {
-     "title": "It is every man for himself as the ANC is collapsing",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1Q4d3p4dVZIM0w5VllnZmVFSVFNdU96X2Z1dnJrcDJmMVlJYTlsU0JGc2NDRFZ4OFV5OWwxc2tLWk9scHdRdEFWeVU5TEl4SllieHBfNU9KZjhEMnFXMjVoZjZvMmo1MFRYVlBfdWdRbTFCOHdqOUt2SUNfaGVtXzNTSGstSExGS2tyMHRNYU5mREVacHZtZXdn?oc=5",
-     "source": "newsday.co.za",
-     "published": "2026-12-25T03:30:38+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
      "title": "DYLAN STEWART | The ANC still holds the cards to remain at SA\u2019s political centre",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSXIwNGxCUV9xamF0eWNkVC1ybGd2cy1HeUNFelMxOFBwZXozUVE1VS1sNnI3emt3ZTV3OUxxLVZMSXJxbHQ1amJ0RW5IOXhnbi0zVzljcTdaRnd1Z3hqSTZrRXJ1Zm5GUkZkQ2d5N1hnRzBhaU1ZaE53ZzRzM29QSmlJWl9DUDBxaGl3d25haHc2c1AxNmRIX2hyTkp0akREZG5hQ1ZjVVRFbEI2T2ZMS25jek1DUUhvampKUkE5M1NDeWpzMHc?oc=5",
      "source": "Business Day",
@@ -56060,6 +56017,10 @@
        [
         19,
         83.75
+       ],
+       [
+        20,
+        84.47
        ]
       ],
       "run_up": -8.94,
@@ -58354,6 +58315,10 @@
        [
         19,
         78.09
+       ],
+       [
+        20,
+        76.68
        ]
       ],
       "run_up": -22.57,
@@ -60207,24 +60172,7 @@
      ]
     }
    },
-   "news": [
-    {
-     "title": "Taiwan - Ma Ying-jeou, Cross-Strait Relations, Economy",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Wcm85YS1MWWlqTkFSSmhacUlRWHl2Y3BDY3hLeU9Wd2UxLVBRbktnbm5DTEtMU2t5aDFCWHN6RHg4bldfeERYaEZXb3FEUlJRcUNrRGtISFk4dDNWRzd0bm9OM0dkekZsbmQzWXkxbUhNMHBLMUE?oc=5",
-     "source": "Britannica",
-     "published": "2026-12-21T08:00:00+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "What\u2019s next for Taiwan\u2019s \u2018third force\u2019",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTaFhVbVpRZXVROHgyUWVoXzJzSmNuNlFSd1dUNklOd0xwbGtBd2R3aUsyTHJKRmF0VUR0eTBZTXhZelFyempnWnd4cUhHOUNQRGNEVA?oc=5",
-     "source": "Taiwan News",
-     "published": "2026-12-24T09:33:00+00:00",
-     "tone": 0,
-     "political": false
-    }
-   ]
+   "news": []
   },
   {
    "id": "france-2027",
@@ -60258,8 +60206,20 @@
    "cycles": {
     "EWQ": {
      "current": {
-      "points": [],
-      "days_to_go": 90
+      "points": [
+       [
+        -90,
+        100.0
+       ],
+       [
+        -89,
+        99.43
+       ]
+      ],
+      "run_up": -0.57,
+      "reaction": null,
+      "week_after": null,
+      "after": null
      },
      "past": [
       {
@@ -60886,7 +60846,7 @@
         ],
         [
          -89,
-         99.3
+         99.31
         ],
         [
          -88,
@@ -62052,7 +62012,7 @@
         ],
         [
          49,
-         100.62
+         100.63
         ],
         [
          50,
@@ -62108,8 +62068,20 @@
     },
     "VGK": {
      "current": {
-      "points": [],
-      "days_to_go": 90
+      "points": [
+       [
+        -90,
+        100.0
+       ],
+       [
+        -89,
+        99.43
+       ]
+      ],
+      "run_up": -0.57,
+      "reaction": null,
+      "week_after": null,
+      "after": null
      },
      "past": [
       {
@@ -62820,7 +62792,7 @@
         ],
         [
          -68,
-         103.08
+         103.09
         ],
         [
          -67,
@@ -63550,7 +63522,7 @@
         ],
         [
          -39,
-         110.64
+         110.65
         ],
         [
          -38,
@@ -63957,88 +63929,7 @@
      ]
     }
    },
-   "news": [
-    {
-     "title": "French Presidential Election 2027 and the Stock Market",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RcHVhd1ZKSGVfdC0zNlkwMlVlOERnOGJkYm4tR1FuX3ZoUGNieXE4VUVkSUtfbzRtcXJfUXRpYXJHY1dyUTB2cjFDQXhJbHZTMUFyLXl3YWUtLUVNNW1TZXJEM0NLbGlhTHJJR1VJMTBPeGZma09iM0V1VTJjdw?oc=5",
-     "source": "Andlil",
-     "published": "2026-12-22T14:22:43+00:00",
-     "tone": 0,
-     "political": true
-    },
-    {
-     "title": "Europe Outlook 2027 - A Year of Consequence",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3dyejEtTGpia1RsT2lwc0dmbmJKY3V3dTk2VnRnNUxYZklzRGp0b2VCX2JaNmhnazJTYUFyWFJtRTRpR3NESnc5V245T3YtNFA2Vy0yVnBaLU9qUU5IVHZfR1g0NlQzNTlhTC01Ni0ydzkxVm94dkh5aWZ3S0lFbXlDdlIyS0doVjV1dGJR?oc=5",
-     "source": "The Dark Side Of The Boom",
-     "published": "2026-12-23T10:30:46+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "How France\u2019s Economic Woes Could Threaten the EU in 2027",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTBVaDhaV1Vaelczd3hjS1l2eDZmQ2lEbWhEUV9tZ0kwZ0NTWUIwUE1TQ2ZpVWlWYnN3SjF5cFNUX0s2emtKV1dnT2J2R1V2TWV5YmxRMGxWSXFFUDM1WlJDUUFMMmIxdjZHNERXLUlYODZ6UnVNSTdwZW5BUEJ2RWJVd1c?oc=5",
-     "source": "The National Interest",
-     "published": "2026-12-23T18:48:27+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Is France Burning?",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44UEd1ZXR0d3BwdVpaWDlid1JKWDJKWXF1bUJuc1Q2UmRTVXZSemhYV2NDQkJnbzBNOG9CaXVxa250VVJ0M3RjS0llWUhfZ290X2d0YmN3QnhiWEFQbkRaeDE4Y1ZLZVF2R29qSQ?oc=5",
-     "source": "European Security & Defence",
-     "published": "2026-12-21T09:26:26+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Fran\u00e7ois Hollande stirs up the French presidential election of 2027 with a Christmas video generated with AI",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOejNMWFZzWnpXdDU3UU9VdlItTmtKRmp2VTR1WHNRWFM0dkFLNVNyb1BwVDlfUzg5c1BhY1UtM1ZvYnRpVGpnZDlabG9fUExJSDZOZFVFcTBOaXVfeXRTYlMyN2w0akFRVWZvQ0NWR0VjT3R1VTM5WUFVZmhRYnFNZVFMaDlPTEw5Ry1TRy13aXNDWEFma19rYWFlUkhoMTRMQUlyMnB0V2dYVDN3RnpVaHVsRmhJdmNVV3dpNlRkNmJmOTd4WUpkaWJDb1pTdXNtbGx6aGRFakxna1B6SEVj0gHkAUFVX3lxTE5SMGFiTHBMRGFUSUJ4eUdfMTJBczJNVkE0U2VMR0U0QTJHVUN1eGJUekV6ZDJoOXd1VGZNSkduN3AxMjJxMnNGaTJRQk5PTmd1OFdpcDV3bHZxVzhwenVQM0hUSjBfSlFTRVpib3I5Tnp2VVEyRlRHcTBmazJySm9uM2FSRDVYSU05TzNnMVBNR2tQLUY4R01iaUpWM0lMd0hKb1lEY3MwaVVMRVRlRXI5SkhPZnBES3dSRHdJTXk4UFUtX29Cc3RXVk50eS11Tkd0eHBFSmtjc3NEejR4WEZYY3JwaA?oc=5",
-     "source": "Dem\u00f3crata",
-     "published": "2026-12-26T09:42:33+00:00",
-     "tone": 0,
-     "political": true
-    },
-    {
-     "title": "AI-generated newspaper front pages fuel disinformation ahead of Nigerian election",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmN0RVVCX0RiVTc4RktBRXBNaUJYeWh6MlFiNmdYdHVOT25IZGlZYkNGQm9HcU1zblJRQ1pYVF9XQUtTOC1CMkhUM1lYaXRGdWpiQzRlZGIwZmxSV0o5ZmpZTFBYMG93NW5TMTFfamtHeVFPSV9fNklSUUhEOWlzWm5KdlN0ZVRqYVotYl9yZC1udWNVUjJ3ZnpwLWYxdjUtdEdFT29rSl84YW94cncwVUZVV05aQm9ZaHNQdDdFS1c3QU5rRlRtLUdYQ1VGdw?oc=5",
-     "source": "RFI",
-     "published": "2026-12-24T14:20:54+00:00",
-     "tone": 0,
-     "political": true
-    },
-    {
-     "title": "TS Lombard: The 2027 Calendar of Market Landmines",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONHZtQXhwMUQ2N1M2aWVVMWIxVlc0aExTb1VnMlBCdmZ2ZVpPZ2xDOEJpQnRBLUpWcEYwWElUSXRsbzJMLTNuR0JVTWpEekhIVlp5UXJySUxzaEdZX0FENno2TWtLckI4ajZYUUdHc0RCSkE2SkVIdDJOMDU1ZXo0OV9IdFVCa2JTYXc?oc=5",
-     "source": "The Dark Side Of The Boom",
-     "published": "2026-12-27T15:02:08+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Super Election Year 2027: Where Is Europe Headed?",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFVNaU9EaTZ1VUIyemo5MkVWMHBSWnJJNWFuTTF0a1JYb0VBb2wtUmFvTUhBdTVEc01Oc3U3LWgyankxOTRHRDlvQUUxZHVvcnNjUFpQQ3d5dlNmQzlGUUNod3JGbzRyQlozcjM1S3lrSlVuY3JBbmJHWklhVUZvenppVGRxZ3Z5a1BsMG1uT3o3ZkZLTWlxNkk4WjRuNzVpcENqOUpR?oc=5",
-     "source": "blue News",
-     "published": "2026-12-27T06:31:00+00:00",
-     "tone": 0,
-     "political": true
-    },
-    {
-     "title": "Guide to understand the world in 2027: the 10 topics that will mark the agenda",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVkNV9vWDRYQ1RRVHBpTnE4SHhEQU1HbkplQjhScFU1cEI1c3p5ZkQxT1Q2T3VwejQ1X0VZd0FpamJEVVNzTHdrc2xpU0owcW9XYXNEeDcxd1hCdzVFLXl4cXdpTU5TQURhYXRiams5RGJMMGFZYTdCMUN6YUZNcFU1RjFiMUloX0tMLUNGWXkyVHAyc2gyOHR1a29wT2dpSlB6MEprWGtWX3lmMHZIeVZBLS1DUXlKaG5JZGpUeW15VE9HdEFJ?oc=5",
-     "source": "Diari ARA",
-     "published": "2026-12-25T07:06:33+00:00",
-     "tone": 0,
-     "political": false
-    },
-    {
-     "title": "Euro government bonds: France pays 33 basis points more than Italy \u2013 who is considered the bigger risk in the market?",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2hrMjdwUEI5N19zTmw3VWpuTDhkcG42ZlZVbVpQd00yV1ZPelpFZzhiUEF5dnhWWDhHam1WTTNYRmxGZDYyTHBhdnR5WnAyRWg1UUdFbFBUU2l6Rkx3YlVIYWt0SlVZaWh3OWsySklmcGZCcVNQTWZZTmU4ZVh4SzgyQWpEZHczejBudGxNaVprQTBKZl9GY2hqQlBUMklyaXRFR0RadnpjSlJCU1RMWjVYRXE?oc=5",
-     "source": "AktienCheck.de",
-     "published": "2026-12-21T17:19:18+00:00",
-     "tone": -1,
-     "political": true
-    }
-   ]
+   "news": []
   }
  ],
  "ideas": {
@@ -64176,7 +64067,7 @@
       "title": "Oil Tankers Steer Clear of Hormuz Ahead of US Blockade",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNU9IeGx0OVc2ODAzSWhONFFRTE5BYUZyX0NFZERkWUcyem1pTTNnVTNIeTVVTENCYlcxT0lQaTZMR3RRb1M5SnlFZ2R3ZlB6dDlWUHBoeF92bWpQNlpSSkloVlRjY24tYzJnYmxjS0tGNGNZS2lqT1c4QzdZUl81TGZuc1N2aXkyWEdKZjRn?oc=5",
       "source": "EnergyNow.com",
-      "published": "2026-12-25T12:55:07+00:00",
+      "published": "2026-12-28T15:20:52+00:00",
       "tone": 0,
       "political": false
      },
@@ -64213,10 +64104,10 @@
       "political": false
      },
      {
-      "title": "Shafaq News..Iran: 12 vessels hit mines near Hormuz in 2 days",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmlBNHBIWFhOcHlyUkx6MDBVQ3FGZTgwNmlZOXRtTWliQlBld2JlMzI0dUFKVTVqX0VRbmFrcmxzYlU5eC11WWpiNmZDeXdZVV8tR1NjcXE3dnpoZlBrVW1lalQxQVg2VVhzV1VHNnNORkF2YTY1cGdUak80Q0ZPVg?oc=5",
-      "source": "\u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-      "published": "2026-12-24T19:06:06+00:00",
+      "title": "Tehran says no serious ceasefire talks underway with US",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
+      "source": "Iran International",
+      "published": "2026-12-26T05:29:44+00:00",
       "tone": 0,
       "political": false
      }
@@ -64280,18 +64171,18 @@
       "political": false
      },
      {
-      "title": "Where to Invest in Fixed Income in 2027: Asset Managers\u2019 Outlook",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0lkS2twV0oxY2F1UGFUdjl1NV9KSWdOdXl3ZS12czRhbU9jMHhyT1pxZHY2cGtWMTNkekJEeTg1bFlKMVJfSmJxaHBueklIb01ZMWo2TlcxV292MVc0cldXVGpPUmw5cWt2cjhRQldtaUxuUGhiUzMwYnRQR25sQllrOTdBdUNLNXc2VkwtZUUyMGg5bVFmZjhMdTBUZw?oc=5",
-      "source": "RankiaPro",
-      "published": "2026-12-23T11:55:27+00:00",
+      "title": "Templeton Emerging Markets Income Fund Q3 2026 Commentary (TEI)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzBYUHhzdGpZM2VyRmh5UG1hRTR5Y3p5aHNHWGVPR2J0aVpsdVNNZWprZ0FXcWVwc1VjSnZBcmc0OUJwWTJqMEhOcVEtd0Y2WmpVOUk1VUE2T2ZMRDlRQno1WDI0SlQ5WjhpRjAyYWlWM2VKS1l6eXdzUEhOU091MVVrMEhHYkVNUlNiWFdVYWt6U0V5QnBTcWt3UzFPT28?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-21T08:00:00+00:00",
       "tone": 0,
       "political": false
      },
      {
-      "title": "Templeton Emerging Markets Income Fund Q3 2026 Commentary (TEI)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzBYUHhzdGpZM2VyRmh5UG1hRTR5Y3p5aHNHWGVPR2J0aVpsdVNNZWprZ0FXcWVwc1VjSnZBcmc0OUJwWTJqMEhOcVEtd0Y2WmpVOUk1VUE2T2ZMRDlRQno1WDI0SlQ5WjhpRjAyYWlWM2VKS1l6eXdzUEhOU091MVVrMEhHYkVNUlNiWFdVYWt6U0V5QnBTcWt3UzFPT28?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-12-21T12:44:00+00:00",
+      "title": "Where to Invest in Fixed Income in 2027: Asset Managers\u2019 Outlook",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0lkS2twV0oxY2F1UGFUdjl1NV9KSWdOdXl3ZS12czRhbU9jMHhyT1pxZHY2cGtWMTNkekJEeTg1bFlKMVJfSmJxaHBueklIb01ZMWo2TlcxV292MVc0cldXVGpPUmw5cWt2cjhRQldtaUxuUGhiUzMwYnRQR25sQllrOTdBdUNLNXc2VkwtZUUyMGg5bVFmZjhMdTBUZw?oc=5",
+      "source": "RankiaPro",
+      "published": "2026-12-23T11:55:27+00:00",
       "tone": 0,
       "political": false
      },
@@ -64363,7 +64254,7 @@
       "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTdtMVRBY1lDQ192NTFrNjV1dkxZMEduRGdMaWxKUndCckpzbUl1Y2IzMXB2b1BfbUlZN1g0eGpZdFByN0Z1d09nUnc1T3RvSkI2dktfM3ZnTlFzTnFVdWpOeFBSVXFvR1B1aFlnbE9tdDNoWVJRQzVGRGgyUi1rQ2VlZnJGekd3VW5qbEo2MmRKd2dDU0FJaVZJbktpTHNnUURSZW1LVnhvSF9kWjg0ZFBwQlhadw?oc=5",
       "source": "The Motley Fool",
-      "published": "2026-12-22T00:00:00+00:00",
+      "published": "2026-12-21T08:00:00+00:00",
       "tone": 0,
       "political": false
      },
@@ -64376,11 +64267,11 @@
       "political": false
      },
      {
-      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkpObXhtcDZqVGdiQ2NBcnc2ckZidk5PUHBkNG5IY0otRnNOZ2RQYkMtMEN0TDB5LWR1WEUza2pZMVJPOU9GYnZXc28xNUltaFpYbHpjMzVTWGEtSXAxSXhKVF9FNDZpZVAtSHdJYnJGY0Qta3lWSnpuTl9ib2VNdi1JTUZJNlpHbkFRTUN5VXlTRnotLV96SEdrc1hQMEkwaFBLWXMtSTgyVUFwUUpxaXBZZFhkUF9XUTJWQVpsMA?oc=5",
-      "source": "Nasdaq",
-      "published": "2026-12-24T18:05:00+00:00",
-      "tone": 0,
+      "title": "TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off (NYSE:TSM)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3drcHhkZDU2ZHB6Zjg2cl96S1lKTXJmTkhTM2VjeFFYWEpoc2tRTjlhcWlIQnktRzVxd0hhLVhFcldDZFduaWtVc2dsUlFRTUJhelF6WGtsc2thbDVKcnBLNDVLTTA2VU4tdWEyNUZfYndodTVnYlJ0c0JCR1RMVHB3VVN1NVlPcnZJaGxKc0xBOHY3ZDQyZWlBSzZXUWlvY0szQlhJSQ?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-29T15:03:58+00:00",
+      "tone": -1,
       "political": false
      },
      {
@@ -64433,56 +64324,7 @@
      "The Turnaround watch signals on this page"
     ],
     "news_query": "emerging markets Turkey Indonesia South Africa stocks",
-    "news": [
-     {
-      "title": "WisdomTree Emerging Markets High Dividend UCITS ETF (Acc) | IE00BDF12W49 | A2ARXB",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnMnUtdXdaYVdGbE9Qbkd6aHhKQmdXdnJmMDF5ZkFPWXA5MnY0V1Y4OE1XRU0wblZCTjZ0b2xHZWRfZ0xweGtCVUhwSGNReDVQT0xuR2Z1LUFnR082?oc=5",
-      "source": "extraETF",
-      "published": "2026-12-22T08:00:00+00:00",
-      "tone": 1,
-      "political": false
-     },
-     {
-      "title": "CDC 'Measles Elimination Plan' could take as long as seven years to finish",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaklZLUVJdXFzTUNEUEVReUN5U0JJQzktVS05WDc0ZDEzREZJejhPdWgtdzhmbG04UVBoTTVjYTdQWE03a1plbHFQVjhTelJYNmlxYlViRy1hSld4TW9iZ0lxazYyV3l0bU9yMjBJODdNTnZDMllneElBSTlWWjhvT0E3LTdEMGF0cUhXWnRTLUhBRktYLUlZN3QzbUxURTc0VXRCdWE3Rm02TUZsN1Jj?oc=5",
-      "source": "Seeking Alpha",
-      "published": "2026-12-22T18:57:35+00:00",
-      "tone": 0,
-      "political": false
-     },
-     {
-      "title": "Djibouti, Saudi Arabia renew talks on 12-hectare logistics hub",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHJRTXNvelpCRGpxc09wTmV4czc5REctWEt1cENyUGx5Mkc2eTVzaEYwZ0g1QjNyb19oLTJhSDVWdUZIOTdFQzlVQXZ4cVkzR25VV2ZEeEZBTFpnSEJaNXlYY3BZOWJFcFNyWk5VM3dScWNiWXJoejhtQ2hOc1N6dG1zUF95MzhQYnpFZjhwN0hKUHR3?oc=5",
-      "source": "IntelliNews",
-      "published": "2026-12-27T16:51:46+00:00",
-      "tone": 0,
-      "political": false
-     },
-     {
-      "title": "The FE - The multipolar dynamics emerging from the latest G20 meeting",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNk15TFNxRF9EMUxtUVlVZUFUUWkyS01fdkpDZkZMSUptNl9sTmlWbnFkaVJPWU9aUGZ6bFRlTi1QSklMUTBQTVl2MlpLaGRBc280UVlMcl9maENiYU9STWYzMVE0V3llSVRuV0xUX1FENTM0RDN0UHF3WEswR2x1TXN6aC1lQnhoTkVENjdYYlZaN3Y3NWY1LXZVMldVN25wZ1J6ZlljZnJLTEljTEE?oc=5",
-      "source": "The Financial Express",
-      "published": "2026-12-28T17:35:46+00:00",
-      "tone": 0,
-      "political": false
-     },
-     {
-      "title": "Emerging-market stocks and currencies rose afte...",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNklNMkxISncyaE5mWm5ialVPVFo2T1I3R0V0czFoRUNKdGVGQVI1TGxqM3ItcHdwYW5UVXZnMlB1Y1R6UHdINHR4Zi02cGc2SXpIMWVFMUdEZVgydnhPNXNzMFhTQU5rSG9SMndoSDhpUUh5Q3pwajc1YVRweE8xdklLZ1Roc1FNblVVczJTMnV5RGpNZ0tERnFjaHQxVFQ2?oc=5",
-      "source": "Pluang",
-      "published": "2026-12-25T00:26:31+00:00",
-      "tone": 0,
-      "political": false
-     },
-     {
-      "title": "Russia\u2019s brokers cut 2027 MOEX targets to about 2,700 after missing 2026 by a third",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHJfSGhrWUY1X0wzWmNtdms1aHZRWU5xbVBYdE12MUZnSENJU1FSaWVLX2VjMWFVZ3lGMnVtUTVUWm5kb0NzUndfQ2NIdldfUFJSRHNmWlVYR014WjZSdlVWYWlDQW9CTHJOTUZJeV9wY1loVndCYlhGZ1g4RkdRZjBtZlpockM0THdfZ0F4TEFmU3VBYlo5OFNZOHBBZFYtWGRWWDRFLUZsUkxhWVRJ?oc=5",
-      "source": "IntelliNews",
-      "published": "2026-12-26T13:08:15+00:00",
-      "tone": 1,
-      "political": false
-     }
-    ]
+    "news": []
    },
    {
     "id": "gold-defense",
@@ -64531,10 +64373,18 @@
       "political": false
      },
      {
-      "title": "US stocks end lower as Cuba strikes revive geopolitical concerns",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZDdfM3NfMExTdTZiUUgwcXVxeEFWb09maHVoZzl1c1Y5dE9KYXgtSG9fWWJDdFN6SGlNYlZJY1dYUWtmb0QtQVhIdzR4aktySHlvMGhlY2NBR01fVGI4MG9odklERDI0T01qcGVaTkIxS3VXS2RuWm5QMlA1ZDBlWTBoQjZTczUxb1l0S1E3c04zYk54OHNGRGk4Zmk4N05WM2ZYbFEtYnBtTmRQRDJ0MkxPZzY1Ni16LWJyd3ZDMFlaY01KRXlIeG5peDVqNkVRNDFxMHVSbU9fNlItRGFYWXB0VE5jQUVtamfSAe8BQVVfeXFMUHlGbXNiUG9aY0s2UWZUWHZKNVFjclg4amVDUUNSNzlvS293bmVodWVpclBORnBVSmx5YnFMWU5nTTZRRVdhbzU1a01CbE9TRG9KMVN6NEhLd09OMlliNmJGUXJicHBZUzM2RHhsT2M1NWl2MGptVzdYT3VUaE1kS1Y0d2lpR3U5MEkwdnBKZGNwS2g2REVrb2V3azA1QVlmd01oay1pR0NFaWVIVVVsNUdGbVQ5dkVmVXgzWXFFMmRGT0IySVd6WDU3SjVVWG93bmlKa0p5UXQwc1FZX2ppaEVxZ0hQTDZHdF8xSTAyRHc?oc=5",
-      "source": "The Economic Times",
-      "published": "2026-12-28T21:16:56+00:00",
+      "title": "Alibaba: Soaring AI Cloud Growth Amid Geopolitical Overhangs, Eyes On 2027 AI Capex (BABA)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1pPMnJCQ2xPd29LV2FGamZtSG5MSXVqN2ZybnA0b29sUUxSRUt2Q0NaU25KbnJOU1pnOUppYWVKYjgzX0R1MGtYd1Q3dnhHUGxGczd0SWZIbHdsTkdNN1Y4bVMtaExCWFUzRW9FMGFQcnlpYWVabGNKcS1RU052ODFscTA4ZndQTC0tMGh5SkRWNDhDMGRMUmdTWEE0dllCRExHdmRZMnRsa2dpbWhkOGdUNEIwelB1bkJkYzJ0SQ?oc=5",
+      "source": "Seeking Alpha",
+      "published": "2026-12-29T07:02:11+00:00",
+      "tone": 1,
+      "political": true
+     },
+     {
+      "title": "December 25 Financial Briefing: Thin trading during the Christmas holiday; gold prices record third consecutive weekly decline; geopolitical risk premium on oil prices resurges as Israel reportedly plans military action against Iran.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFZ2VlVoekxYVk9JdVVmU0FTTVFHVHdCQXdON1pHTk40T2pfUmQ2eUd4Vy16WEtUMWdMNHN0ZDNmZ2dhU3ZCVzlzVmhLUzItT3pROGFNUXl1WGVfSG1QZzJTbi1VVWN1bzROV0JPbDVYZkNJWmpVMk82b1prUlZyZnBEQ214QnFETnNhUkZqWkVfb1lldU9Ud3BOdDlTNmFlM3I5YjVOUlJobzBLMVRFalNyakI2UQ?oc=5",
+      "source": "\u5bcc\u9014\u725b\u725b",
+      "published": "2026-12-24T23:23:32+00:00",
       "tone": 0,
       "political": true
      },
@@ -64547,20 +64397,12 @@
       "political": true
      },
      {
-      "title": "Crude oil, gold prices fall in early US trade amid geopolitical tensions following US strike on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHVabGExOGZWdHFVbHVuNENGY1FTMDNXYmN3czZGQWFUQ1EyN2ZWZ2UwX09VdEtFVHJ6ZUt6VVNDdDZWTUpyWXFVU3lTOGhTbzI4TVRDZ1FxZ2N2dERlZGt3bzNXajJpdDItbkpfYW1iaS1COVNJa3hCUzZESG5sejU3eC1UUGF4blhzeG1WRVo5M2doSzNFR3NVa3VldXcyck1GNGZscy1QLUdVX1c0bUVuaHZqSi1aY0xDdmZpd1ZGbzRQVWNFVVNTbVFDZmg0M3c0cWlBZENYUTDSAd8BQVVfeXFMTjFHd0NNdDcxQ0VvODRiVU5RMkJwWG5xZVNNakdEbm9CWXFLenM1cEgyM0NoXzhQZl9vZHBqY2gtVko5Z3ZoUXNOUGpYd25OYkJQNGkyWmNmQWZRMml1Z3o1X09wRkhCdkE1YWYwTEFJRm1UaWxHZXluVUpDMmhEWWJFMXJlemJtS1NGcTRPd2diYkVTc213dGtwMGY3T2RmdnZqd1pOUFp6aVRiZmJ5MkFxWjFuMWFXTThtREdMWUlkaE0tY2pBWlVES0F2T3puWmFJMGMtYThYUXAtX2x2VQ?oc=5",
-      "source": "The Tribune",
-      "published": "2026-12-28T15:27:37+00:00",
-      "tone": -1,
-      "political": true
-     },
-     {
-      "title": "US markets trade lower after US military strikes on Cuba; Nasdaq declines 0.73%",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2tCV2p3M21mSjZ5Uk13UkFWX204T3RYTklGbzh1VHJRSDR0WVFPLVViZ25ycjV3aEhJMkRKcmdNUkxOczhQdkF5ZXVSZVd6Vl9XeDdiMmdDVzNhdDhxWDg0VWdBVXlNdGNoeHpXaC1udEpqWG1HYkZzbnBYNDJTdmQ2QkdkZkRrWTNkTl9DTXRXT2J3dDc4T01CSUNNQm1MbjY1NFczYlJtbXlUSlZBR21DT1hFSlVFLTlhdmpRdldhS1B6UFZj?oc=5",
-      "source": "ANI News",
-      "published": "2026-12-28T14:45:00+00:00",
+      "title": "Global investors turn bullish on China, US remains top pick for CEOs: Survey",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRDdVcGxSNzVfQW10OG5iZ0pOWENKcjNtV2dJNTVDUGZUNENvQXd3YnRReGRUV1I3QkxOM3Q1ZXdaT2YxNVVlRTVvN2VHOGJ1TU5nM2F0QlN1VzBkVWwybjJ5M243RFA5bFNla1NFZ0xwaFU3aTFvS2dKQU9ueGdkWlF6N2FGVFoyU0xBZjMxNHdobzVIZDJoNk5ZM2JBS0FJSzFFV2ZRLUpWaDIxNWY5ejRtdXprUWFlVDROdjFkYm82VXRiOHJnbWIxTVA5WHFiN2RlbkYyaUw2SnBidElELTJRQUltdzktTzVfRDdfdHFwNjM4NmhJ0gH8AUFVX3lxTE1YSmRUdkd1eUhhWjQzRDhNS1FFSjZ0NU1ucVVqVGZJTEVpWW9TNWpoMTlzZnhGMXhRbHVTdWxBN3dhczJtTmROQlM0LWkwc3BUQ2gtZ0hsaGl3NGZ5c0pSWlRmX2VDZjVDQ3RUZDUxUUJnZ090cThJS0MxZ1lvQTNReGtKRnB3dV90REhUZlh2VDVSRl9DWkJvT3VpdkQ2QWJiSEtNb05sb01RNS1tNlZLak80UHBHS0I5eTh0U3dVeU1xeVYxWllHQkFITFBWbkpjTFY1eXJmYk1KQVRwVHNDQ19wS3RZU0c3azlyaGVzOHd5SzBQVjByOU5xSA?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-23T07:14:04+00:00",
       "tone": 0,
-      "political": true
+      "political": false
      }
     ],
     "catalysts": []
